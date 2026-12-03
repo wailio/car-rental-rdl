@@ -55,9 +55,9 @@ const DEFAULT_ORDERS: Order[] = [
     name: 'Walid Bouzid',
     email: 'walid.bouzid@gmail.com',
     phone: '0550 44 21 98',
-    subject: 'Réservation Audi A3 Sportback',
-    message: 'Demande de réservation confirmée via calendrier :\nVéhicule : Audi A3 Sportback\nDates sélectionnées : 1 nov. → 8 nov. 2026\nLieu : Aéroport Houari Boumediene (T4)\nOption : Siège bébé demandé.',
-    product: 'Audi A3 Sportback',
+    subject: 'Réservation Dacia Duster 2024+',
+    message: 'Demande de réservation confirmée via calendrier :\nVéhicule : Dacia Duster 2024+\nDates sélectionnées : 1 nov. → 8 nov. 2026\nLieu : Aéroport Houari Boumediene (T4)\nOption : Siège bébé demandé.',
+    product: 'Dacia Duster 2024+',
     status: 'new',
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 5).toISOString(),
   },
@@ -66,9 +66,9 @@ const DEFAULT_ORDERS: Order[] = [
     name: 'Sofia Amrani',
     email: 'sofia.amrani@outlook.com',
     phone: '0661 72 39 40',
-    subject: 'Réservation MG 7 Fastback',
+    subject: 'Réservation Volkswagen T-Cross',
     message: 'Réservation enregistrée via le calendrier en ligne.\nPériode : 3 nov. → 10 nov. 2026\nRemise : Terminal 1 International Alger.',
-    product: 'MG 7 Fastback',
+    product: 'Volkswagen T-Cross',
     status: 'new',
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 18).toISOString(),
   },
@@ -77,9 +77,9 @@ const DEFAULT_ORDERS: Order[] = [
     name: 'Mehdi Belhadj',
     email: 'mehdi.belhadj@yahoo.fr',
     phone: '0770 19 88 34',
-    subject: 'Demande Volkswagen T-Cross',
+    subject: 'Demande Skoda Fabia',
     message: 'Dates sélectionnées au calendrier : 5 nov. → 12 nov. 2026.\nArrivée vol AH1002 à 14h30.',
-    product: 'Volkswagen T-Cross',
+    product: 'Skoda Fabia',
     status: 'new',
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 36).toISOString(),
   },
@@ -88,9 +88,9 @@ const DEFAULT_ORDERS: Order[] = [
     name: 'Nassim Kaci',
     email: 'nassim.kaci@gmail.com',
     phone: '0555 88 12 04',
-    subject: 'Location Geely Coolray Sport',
+    subject: 'Location SEAT Ibiza',
     message: 'Dates choisies : 2 nov. → 6 nov. 2026.\nPrise en charge directe aéroport.',
-    product: 'Geely Coolray Sport',
+    product: 'SEAT Ibiza',
     status: 'read',
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 48).toISOString(),
   },
@@ -99,9 +99,9 @@ const DEFAULT_ORDERS: Order[] = [
     name: 'Amine Rahmani',
     email: 'amine.rahmani@gmail.com',
     phone: '0770 34 56 78',
-    subject: 'Réservation Kia Sonet Crossover',
+    subject: 'Réservation Fiat Tipo',
     message: 'Réservation confirmée via formulaire.\nDates : 8 nov. → 15 nov. 2026.\nPrise en charge aéroport T4.',
-    product: 'Kia Sonet Crossover',
+    product: 'Fiat Tipo',
     status: 'processing',
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 72).toISOString(),
   },
@@ -110,9 +110,9 @@ const DEFAULT_ORDERS: Order[] = [
     name: 'Yasmine Ouali',
     email: 'yasmine.ouali@hotmail.fr',
     phone: '0561 23 44 88',
-    subject: 'Demande MG 5 Berline',
-    message: 'Dates choisies au calendrier : 10 nov. → 17 nov. 2026.\nLieu de remise : Agence Alger Centre.',
-    product: 'MG 5 Berline',
+    subject: 'Demande Livan X3 Pro',
+    message: 'Dates choisies au calendrier : 10 nov. → 17 nov. 2026.\nLieu de remise : Agence Gué de Constantine.',
+    product: 'Livan X3 Pro',
     status: 'assigned',
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 96).toISOString(),
   },
@@ -121,9 +121,9 @@ const DEFAULT_ORDERS: Order[] = [
     name: 'Farouk Zidane',
     email: 'farouk.zidane@gmail.com',
     phone: '0550 99 87 12',
-    subject: 'Location Geely GX3 Pro',
+    subject: 'Location Fiat 500',
     message: 'Période souhaitée : 12 nov. → 19 nov. 2026.\nVol arrivée : AH 552 à 09h15.',
-    product: 'Geely GX3 Pro',
+    product: 'Fiat 500',
     status: 'closed',
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 120).toISOString(),
   },
@@ -172,17 +172,17 @@ function getReservationDateRange(order: Order): { rangeText: string; isNew: bool
 }
 
 const FLEET_CARS = [
-  'Audi A3 Sportback',
-  'MG 7 Fastback',
+  'Dacia Duster 2024+',
   'Volkswagen T-Cross',
-  'Geely Coolray Sport',
-  'Kia Sonet Crossover',
-  'MG 5 Berline',
-  'Geely GX3 Pro',
+  'Skoda Fabia',
+  'SEAT Ibiza',
+  'Fiat Tipo',
+  'Livan X3 Pro',
+  'Fiat 500',
 ]
 
 function getCarDisplayName(product?: string): string {
-  if (!product || !product.trim()) return 'Audi A3 Sportback'
+  if (!product || !product.trim()) return 'Dacia Duster 2024+'
   const p = product.trim()
 
   const match = FLEET_CARS.find(
@@ -192,7 +192,7 @@ function getCarDisplayName(product?: string): string {
 
   // If legacy furniture template artifact or test
   if (/salon|salle|chambre|meuble|prestige|table/i.test(p)) {
-    return 'Audi A3 Sportback'
+    return 'Dacia Duster 2024+'
   }
 
   return p
@@ -217,7 +217,7 @@ function getWhatsAppUrl(phone: string, name: string, product?: string) {
     clean = '213' + clean
   }
   const text = encodeURIComponent(
-    `Bonjour ${name || 'cher client'},\n\nNous faisons suite à votre demande sur IZEM MOTORS${product ? ` pour le modèle "${product}"` : ''}.\n\nComment pouvons-nous vous accompagner aujourd'hui ?`
+    `Bonjour ${name || 'cher client'},\n\nNous faisons suite à votre demande chez Location voiture RDL${product ? ` pour le modèle "${product}"` : ''}.\n\nComment pouvons-nous vous accompagner aujourd'hui ?`
   )
   return `https://wa.me/${clean}?text=${text}`
 }
@@ -462,7 +462,7 @@ export default function AdminOrdersPage() {
             onMouseEnter={e => (e.currentTarget.style.background = '#1E293B')}
             onMouseLeave={e => (e.currentTarget.style.background = '#0F172A')}
           >
-            <Key className="w-3.5 h-3.5 text-[#38BDF8]" />
+            <Key className="w-3.5 h-3.5 text-[#FF4D4D]" />
             <span>Locations en cours</span>
             <ArrowUpRight className="w-3 h-3 opacity-60" />
           </a>
@@ -1026,7 +1026,7 @@ export default function AdminOrdersPage() {
                               {assigningOrder === order.id ? (
                                 <Loader2 className="w-3.5 h-3.5 animate-spin text-white" />
                               ) : (
-                                <Key className="w-3.5 h-3.5 text-[#38BDF8]" />
+                                <Key className="w-3.5 h-3.5 text-[#FF4D4D]" />
                               )}
                               <span>Associer à un véhicule</span>
                             </button>
@@ -1412,7 +1412,7 @@ export default function AdminOrdersPage() {
                 onMouseEnter={e => (e.currentTarget.style.background = '#1E293B')}
                 onMouseLeave={e => (e.currentTarget.style.background = '#0F172A')}
               >
-                <Key className="w-4 h-4 text-[#38BDF8]" />
+                <Key className="w-4 h-4 text-[#FF4D4D]" />
                 <span>Associer à un véhicule</span>
               </button>
 

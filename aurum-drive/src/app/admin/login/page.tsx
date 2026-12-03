@@ -265,7 +265,7 @@ export default function AdminLoginPage() {
           </form>
 
           <p className="text-[11.5px] text-[#94A3B8] text-center mt-6">
-            Accès sécurisé réservé aux administrateurs de l&apos;agence IZEM MOTORS
+            Accès sécurisé réservé aux administrateurs de l&apos;agence Location voiture RDL
           </p>
         </div>
       </div>

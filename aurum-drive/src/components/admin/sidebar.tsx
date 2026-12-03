@@ -570,7 +570,7 @@ export default function AdminSidebar() {
                   Se déconnecter ?
                 </p>
                 <p style={{ fontSize: 13, color: '#64748B', lineHeight: 1.5 }}>
-                  Vous allez quitter l'espace d'administration de IZEM MOTORS.
+                  Vous allez quitter l&apos;espace d&apos;administration de Location voiture RDL.
                 </p>
               </div>
 

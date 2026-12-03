@@ -17,21 +17,22 @@ export function useSiteConfig(): SiteConfig {
 
     // 1. Instant local storage cache if available
     try {
-      const cached = localStorage.getItem('dzrent_site_config_v2')
+      const cached = localStorage.getItem('rdl_site_config_v2')
       if (cached) {
         setConfig({ ...DEFAULT_SITE_CONFIG, ...JSON.parse(cached) })
       }
     } catch {}
 
-    // 2. Fetch live config from Supabase Storage
-    fetch(`${PUBLIC_SITE_CONFIG_STORAGE_URL}?t=${Date.now()}`)
+    // 2. Fetch live config via API route (falls back cleanly to DEFAULT_SITE_CONFIG with HTTP 200)
+    fetch(`/api/admin/site-config?t=${Date.now()}`)
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
         if (isMounted && data) {
           const merged = { ...DEFAULT_SITE_CONFIG, ...data }
           setConfig(merged)
           try {
-            localStorage.setItem('dzrent_site_config_v2', JSON.stringify(merged))
+            localStorage.setItem('rdl_site_config_v2', JSON.stringify(merged))
+            localStorage.removeItem('rdl_site_config_v1')
           } catch {}
         }
       })

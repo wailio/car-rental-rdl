@@ -14,7 +14,7 @@ function mapDbProduct(item: any): Product {
 
   const imgs = Array.isArray(item.images) && item.images.length > 0 
     ? item.images 
-    : [item.image || '/products/salon/aa.jpg'];
+    : [item.image || '/cars/duster.jpg'];
 
   return {
     id: item.id,
@@ -26,7 +26,7 @@ function mapDbProduct(item: any): Product {
     image: imgs[0],
     images: imgs,
     category: item.category || 'berline',
-    brand: item.brand || "IZEM MOTORS",
+    brand: item.brand || "Location voiture RDL",
     featured: true,
     finishes: DEFAULT_FINISHES,
     features: DEFAULT_FEATURES,
@@ -53,11 +53,20 @@ export async function GET(request: NextRequest) {
     if (res.ok) {
       const data = await res.json();
       if (Array.isArray(data) && data.length > 0) {
-        return NextResponse.json(data.map(mapDbProduct), {
-          headers: {
-            'Cache-Control': 'no-store, no-cache, must-revalidate, proxy-revalidate, max-age=0',
-          },
-        });
+        const mapped = data
+          .filter((item: any) => {
+            const firstImg = Array.isArray(item.images) && item.images.length > 0 ? String(item.images[0]) : String(item.image || '');
+            const isLegacyFurniture = /\/products\//i.test(firstImg) || /salon|armoire|chambre|salle à manger|meuble tv|fauteuil|lampe/i.test(String(item.name || ''));
+            return !isLegacyFurniture;
+          })
+          .map(mapDbProduct);
+        if (mapped.length > 0) {
+          return NextResponse.json(mapped, {
+            headers: {
+              'Cache-Control': 'no-store, no-cache, must-revalidate, proxy-revalidate, max-age=0',
+            },
+          });
+        }
       }
     }
   } catch (err) {
@@ -92,7 +101,7 @@ export async function POST(request: NextRequest) {
 
     const imgList = Array.isArray(images) && images.length > 0 
       ? images 
-      : [image || '/products/salon/aa.jpg'];
+      : [image || '/cars/duster.jpg'];
 
     const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
 

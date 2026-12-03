@@ -220,7 +220,7 @@ function AvailabilityCalendar({ vehicleId, onRangeChange }: CalendarProps) {
         justifyContent: "space-between",
       }}>
         <div>
-          <div style={{ fontSize: 10, fontWeight: 800, letterSpacing: "0.07em", textTransform: "uppercase", color: "#0B7584", marginBottom: 3 }}>
+          <div style={{ fontSize: 10, fontWeight: 800, letterSpacing: "0.07em", textTransform: "uppercase", color: "#FC0001", marginBottom: 3 }}>
             Étape 1
           </div>
           <h3 style={{ margin: 0, fontSize: 16, lineHeight: 1.2, color: "#1D1D1F" }}>
@@ -232,7 +232,7 @@ function AvailabilityCalendar({ vehicleId, onRangeChange }: CalendarProps) {
         <div style={{
           padding: "5px 13px",
           borderRadius: 99,
-          background: startDate && endDate ? "#0B7584" : "rgba(0,0,0,0.07)",
+          background: startDate && endDate ? "#FC0001" : "rgba(0,0,0,0.07)",
           color: startDate && endDate ? "#fff" : "#6E6E73",
           fontSize: 12,
           fontWeight: 700,
@@ -327,21 +327,21 @@ function AvailabilityCalendar({ vehicleId, onRangeChange }: CalendarProps) {
             textDeco = "line-through";
             circleFW = 500;
           } else if (start || end) {
-            circleBg = "#0B7584";
+            circleBg = "#FC0001";
             circleColor = "#FFFFFF";
             circleFW = 800;
-            shadow = "0 4px 12px rgba(11, 117, 132,0.4)";
+            shadow = "0 4px 12px rgba(252, 0, 1,0.4)";
           } else if (inRange) {
-            circleColor = "#0B7584";
+            circleColor = "#FC0001";
             circleFW = 600;
           } else if (isToday) {
-            circleBorder = "2px solid #0B7584";
-            circleColor = "#0B7584";
+            circleBorder = "2px solid #FC0001";
+            circleColor = "#FC0001";
             circleFW = 700;
           }
 
           // Range strip background on wrapper
-          const stripBg = inRange ? "rgba(11, 117, 132,0.09)" : "transparent";
+          const stripBg = inRange ? "rgba(252, 0, 1,0.09)" : "transparent";
           const stripRadius = start ? "50% 0 0 50%" : end ? "0 50% 50% 0" : inRange ? "0" : undefined;
 
           // Dot color
@@ -424,7 +424,7 @@ function AvailabilityCalendar({ vehicleId, onRangeChange }: CalendarProps) {
         </div>
         {/* Sélectionné */}
         <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
-          <div style={{ width: 22, height: 22, borderRadius: "50%", background: "#0B7584", display: "flex", alignItems: "center", justifyContent: "center" }}>
+          <div style={{ width: 22, height: 22, borderRadius: "50%", background: "#FC0001", display: "flex", alignItems: "center", justifyContent: "center" }}>
             <div style={{ width: 8, height: 8, borderRadius: "50%", background: "rgba(255,255,255,0.8)" }} />
           </div>
           <span style={{ fontSize: 11, fontWeight: 600, color: "#6E6E73" }}>Sélectionné</span>
@@ -437,13 +437,13 @@ function AvailabilityCalendar({ vehicleId, onRangeChange }: CalendarProps) {
           margin: "0 12px 12px",
           padding: "12px 16px",
           borderRadius: 12,
-          background: startDate && endDate ? "#FFFFFF" : "rgba(11, 117, 132,0.04)",
-          border: startDate && endDate ? "1px solid rgba(11, 117, 132,0.18)" : "1.5px dashed rgba(11, 117, 132,0.22)",
+          background: startDate && endDate ? "#FFFFFF" : "rgba(252, 0, 1,0.04)",
+          border: startDate && endDate ? "1px solid rgba(252, 0, 1,0.18)" : "1.5px dashed rgba(252, 0, 1,0.22)",
           display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12,
           transition: "all 0.2s ease",
         }}>
           <div>
-            <div style={{ fontSize: 10, fontWeight: 800, color: "#0B7584", letterSpacing: "0.07em", textTransform: "uppercase", marginBottom: 3 }}>
+            <div style={{ fontSize: 10, fontWeight: 800, color: "#FC0001", letterSpacing: "0.07em", textTransform: "uppercase", marginBottom: 3 }}>
               {startDate && endDate ? "Période confirmée" : "Départ sélectionné"}
             </div>
             <div style={{ fontSize: 13.5, color: "#1D1D1F", display: "flex", alignItems: "center", gap: 7, flexWrap: "wrap" }}>
@@ -452,7 +452,7 @@ function AvailabilityCalendar({ vehicleId, onRangeChange }: CalendarProps) {
               </span>
               {endDate ? (
                 <>
-                  <span style={{ color: "#0B7584", fontWeight: 300, fontSize: 18, lineHeight: 1 }}>→</span>
+                  <span style={{ color: "#FC0001", fontWeight: 300, fontSize: 18, lineHeight: 1 }}>→</span>
                   <span style={{ fontWeight: 800 }}>
                     {endDate.toLocaleDateString("fr-DZ", { day: "numeric", month: "short" })}
                   </span>
@@ -577,14 +577,14 @@ export function VehicleModal({ vehicle, onClose }: VehicleModalProps) {
           align-items: center;
           justify-content: center;
           gap: 8px;
-          background: #0B7584;
+          background: #FC0001;
           color: #FFFFFF;
           border-radius: 99px;
           padding: 13px 20px;
           font-weight: 700;
           font-size: 14px;
           text-decoration: none;
-          box-shadow: 0 4px 16px -4px rgba(11, 117, 132, 0.4);
+          box-shadow: 0 4px 16px -4px rgba(252, 0, 1, 0.4);
           cursor: pointer;
           transition: background 0.18s ease, transform 0.15s ease;
           font-family: ${SF};
@@ -689,7 +689,7 @@ export function VehicleModal({ vehicle, onClose }: VehicleModalProps) {
             borderTopRightRadius: "clamp(18px, 3vw, 24px)",
           }}>
             <img
-              src={vehicle.images[0] || "/cars/audi-a3-sportback.jpg"}
+              src={vehicle.images[0] || "/cars/duster.jpg"}
               alt={vehicle.name}
               style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "center", display: "block" }}
             />
@@ -780,12 +780,12 @@ export function VehicleModal({ vehicle, onClose }: VehicleModalProps) {
                   fontSize: "clamp(18px, 2vw, 22px)", fontWeight: 800, color: "#0F172A", lineHeight: 1,
                 }}>
                   {vehicle.pricePerDay.toLocaleString("fr-DZ")}{" "}
-                  <span style={{ fontSize: 12, fontWeight: 600, color: "#0B7584", fontFamily: SF }}>DA</span>
+                  <span style={{ fontSize: 12, fontWeight: 600, color: "#FC0001", fontFamily: SF }}>DA</span>
                 </div>
                 <span style={{ fontSize: 10, color: "#94A3B8", fontWeight: 500 }}>par jour</span>
                 {/* Total if dates selected */}
                 {totalPrice !== null && (
-                  <div style={{ marginTop: 3, fontSize: 10.5, color: "#0B7584", fontWeight: 700 }}>
+                  <div style={{ marginTop: 3, fontSize: 10.5, color: "#FC0001", fontWeight: 700 }}>
                     = {totalPrice.toLocaleString("fr-DZ")} DA ({totalDays}j)
                   </div>
                 )}
@@ -847,7 +847,7 @@ export function VehicleModal({ vehicle, onClose }: VehicleModalProps) {
                   </span>
                 )}
                 <span style={{ display: "inline-flex", alignItems: "center", gap: 4, color: "#0F172A", fontWeight: 600 }}>
-                  <ShieldCheck size={13} style={{ color: "#0B7584" }} /> Caution restituée
+                  <ShieldCheck size={13} style={{ color: "#FC0001" }} /> Caution restituée
                 </span>
               </div>
             )}
@@ -873,7 +873,7 @@ export function VehicleModal({ vehicle, onClose }: VehicleModalProps) {
                     padding: "4px 9px", borderRadius: 8,
                     background: "#F8FAFC", border: "1px solid #E2E8F0",
                   }}>
-                    <Check size={11} strokeWidth={2.6} style={{ color: "#0B7584" }} />
+                    <Check size={11} strokeWidth={2.6} style={{ color: "#FC0001" }} />
                     {feat}
                   </span>
                 ))}
@@ -884,11 +884,11 @@ export function VehicleModal({ vehicle, onClose }: VehicleModalProps) {
             {!pickupDate && (
               <div style={{
                 marginBottom: 12, padding: "9px 12px", borderRadius: 10,
-                background: "#F4F8F9", border: "1px solid rgba(11, 117, 132,0.2)",
+                background: "#FDF3F3", border: "1px solid rgba(252, 0, 1,0.2)",
                 display: "flex", alignItems: "center", gap: 8,
                 fontSize: 12, color: "#92400E",
               }}>
-                <CalendarDays size={14} style={{ color: "#0B7584", flexShrink: 0 }} />
+                <CalendarDays size={14} style={{ color: "#FC0001", flexShrink: 0 }} />
                 <span>Sélectionnez vos dates dans le calendrier pour voir le prix total et procéder à la réservation.</span>
               </div>
             )}
@@ -928,7 +928,7 @@ export function VehicleModal({ vehicle, onClose }: VehicleModalProps) {
                     fontSize: 12, fontWeight: 600, color: "#64748B",
                     textDecoration: "none", transition: "color 0.15s ease",
                   }}
-                  onMouseEnter={(e) => (e.currentTarget.style.color = "#0B7584")}
+                  onMouseEnter={(e) => (e.currentTarget.style.color = "#FC0001")}
                   onMouseLeave={(e) => (e.currentTarget.style.color = "#64748B")}
                 >
                   <span>Consulter la page détaillée &amp; photos de ce modèle</span>

@@ -18,8 +18,12 @@ aurum-drive/.env*
 .DS_Store
 Thumbs.db
 
-# AI agent scratch
+# AI agent scratch & local client imports
 .agents/
 .agent/
 aurum-drive/AGENTS.md
 aurum-drive/CLAUDE.md
+cars.xlsx
+revi.xlsx
+DESIGN-STARTER/
+DESIGN-STARTER.zip

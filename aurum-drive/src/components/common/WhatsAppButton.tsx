@@ -14,9 +14,9 @@ export function WhatsAppButton() {
     return null;
   }
 
-  // Algerian formatted phone number: 213555333316 (0555 33 33 16)
-  const phoneNumber = BRAND.whatsapp; // "213555333316"
-  const defaultMessage = "Bonjour IZEM MOTORS, je souhaite louer une voiture a l'aeroport d'Alger.";
+  // Algerian formatted phone number: 213556584307 (0556 58 43 07)
+  const phoneNumber = BRAND.whatsapp;
+  const defaultMessage = "Bonjour Location voiture RDL, je souhaite louer une voiture à Alger.";
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(defaultMessage)}`;
 
   return (
@@ -58,7 +58,7 @@ export function WhatsAppButton() {
           href={whatsappUrl}
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Contacter IZEM MOTORS sur WhatsApp"
+          aria-label="Contacter Location voiture RDL sur WhatsApp"
           className="relative flex items-center justify-center w-13 h-13 md:w-14 md:h-14 rounded-full bg-[#25D366] text-white shadow-[0_8px_25px_rgba(37,211,102,0.45)] transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-110 group-hover:-translate-y-1 group-hover:shadow-[0_14px_35px_rgba(37,211,102,0.7)] group-active:scale-95 cursor-pointer"
           style={{ width: "3.5rem", height: "3.5rem" }}
         >

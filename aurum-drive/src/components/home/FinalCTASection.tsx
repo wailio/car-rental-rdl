@@ -84,9 +84,9 @@ export function FinalCTASection() {
               fontWeight: 700,
               letterSpacing: "0.08em",
               textTransform: "uppercase",
-              background: "rgba(11, 117, 132,0.07)",
-              border: "1px solid rgba(11, 117, 132,0.18)",
-              color: "#0B7584",
+              background: "rgba(252, 0, 1,0.07)",
+              border: "1px solid rgba(252, 0, 1,0.18)",
+              color: "#FC0001",
               marginBottom: 20,
               fontFamily: SF,
             }}
@@ -141,7 +141,7 @@ export function FinalCTASection() {
                 display: "inline-flex",
                 alignItems: "center",
                 gap: 10,
-                background: "#0B7584",
+                background: "#FC0001",
                 color: "white",
                 fontFamily: SF,
                 fontWeight: 700,
@@ -149,7 +149,7 @@ export function FinalCTASection() {
                 padding: "13px 28px",
                 borderRadius: 99,
                 textDecoration: "none",
-                boxShadow: "0 4px 16px -4px rgba(11, 117, 132,0.35)",
+                boxShadow: "0 4px 16px -4px rgba(252, 0, 1,0.35)",
                 transition: "opacity 0.18s ease, transform 0.18s cubic-bezier(0.16,1,0.3,1)",
               }}
               onMouseEnter={(e) => {

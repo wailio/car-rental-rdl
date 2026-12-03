@@ -31,11 +31,11 @@
    ═══════════════════════════════════════════════════════════════════ */
 
 :root {
-  /* ── Brand Accent: IZEM MOTORS Deep Luxury Mineral Cyan ── */
-  --gold:       #0B7584; /* Deep mineral petroleum cyan matching official emblem */
-  --gold-hi:    #158C9B; /* Satin mineral highlight — calm, zero glare           */
-  --gold-dark:  #054B54; /* Deep rich petroleum base                             */
-  --gold-lo:    rgba(11, 117, 132, 0.08); /* Subtle eye-comfy cyan tint          */
+  /* ── Brand Accent: Location voiture RDL Racing Crimson Red ── */
+  --gold:       #FC0001; /* Exact Location voiture RDL logo red */
+  --gold-hi:    #FF2E2F; /* Satin crimson highlight           */
+  --gold-dark:  #9E0001; /* Deep rich crimson anchor                             */
+  --gold-lo:    rgba(252, 0, 1, 0.08); /* Subtle eye-comfy red tint          */
 
   /* ── Light Page Theme (White & Subtle Grey degradation) ────────── */
   --bg-page:         #FFFFFF;
@@ -57,15 +57,15 @@
   --night-800:       #F3F4F6;
   --night-700:       #E5E7EB;
   --line:            #E5E7EB;
-  --line-gold:       rgba(11, 117, 132, 0.25);
+  --line-gold:       rgba(252, 0, 1, 0.25);
   --ivory:           #111827;
   --ivory-dim:       #4B5563;
   --ivory-mute:      #9CA3AF;
 
-  /* ── Dark Hero Tokens (Luxury Dark Graphite & Cyan Horizon) ─────── */
+  /* ── Dark Hero Tokens (Luxury Dark Graphite & Crimson Horizon) ─────── */
   --hero-bg:         #0C1012;
   --hero-card-bg:    rgba(16, 21, 24, 0.88);
-  --hero-border:     rgba(11, 117, 132, 0.14);
+  --hero-border:     rgba(252, 0, 1, 0.14);
   --hero-text:       #FFFFFF;
   --hero-sub:        #D1D5DB;
 
@@ -91,7 +91,7 @@
   /* ── Shadows ────────────────────────────────────────────────────── */
   --shadow-card:     0 10px 30px -10px rgba(0, 0, 0, 0.07), 0 2px 6px -2px rgba(0, 0, 0, 0.04);
   --shadow-hover:    0 20px 40px -12px rgba(0, 0, 0, 0.12), 0 4px 10px -2px rgba(0, 0, 0, 0.06);
-  --shadow-gold:     0 6px 18px -4px rgba(11, 117, 132, 0.25);
+  --shadow-gold:     0 6px 18px -4px rgba(252, 0, 1, 0.25);
 
   /* ── Motion ─────────────────────────────────────────────────────── */
   --ease-out-strong: cubic-bezier(0.16, 1, 0.3, 1);
@@ -128,14 +128,14 @@ body {
    BUTTONS (NovaRide & Rentgo Dynamic Style)
    ═══════════════════════════════════════════════════════════════════ */
 
-/* Primary Button (Deep Luxury Mineral Cyan pill with white text & dark graphite arrow circle) */
+/* Primary Button (RDL Crimson Red pill with white text & dark graphite arrow circle) */
 .btn-key,
 .btn-rentgo-primary {
   display: inline-flex;
   align-items: center;
   gap: 12px;
   background-color: var(--gold);
-  background-image: linear-gradient(135deg, #107F8F 0%, #0B7584 60%, #054B54 100%);
+  background-image: linear-gradient(135deg, #FF1E1F 0%, #FC0001 60%, #9E0001 100%);
   color: #ffffff;
   font-weight: 700;
   font-size: 0.9375rem;
@@ -148,14 +148,14 @@ body {
   transition: transform var(--dur-hover) var(--ease-out-strong),
               background-color var(--dur-hover) var(--ease-out-strong),
               box-shadow var(--dur-hover) var(--ease-out-strong);
-  box-shadow: 0 4px 14px rgba(11, 117, 132, 0.25);
+  box-shadow: 0 4px 14px rgba(252, 0, 1, 0.25);
 }
 
 .btn-key:hover,
 .btn-rentgo-primary:hover {
-  background-image: linear-gradient(135deg, #158C9B 0%, #0B7584 100%);
+  background-image: linear-gradient(135deg, #FF2E2F 0%, #FC0001 100%);
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(11, 117, 132, 0.32);
+  box-shadow: 0 6px 18px rgba(252, 0, 1, 0.32);
 }
 
 .btn-key:active,
@@ -213,19 +213,19 @@ body {
   transform: translateY(0) scale(0.98);
 }
 
-/* Cyan Variant (Primary Brand CTA) */
+/* Red Variant (Primary Brand CTA) */
 .btn-flip-cyan,
 .btn-flip-orange {
-  background-color: #0B7584;
-  background-image: linear-gradient(135deg, #107F8F 0%, #0B7584 60%, #054B54 100%);
+  background-color: #FC0001;
+  background-image: linear-gradient(135deg, #FF1E1F 0%, #FC0001 60%, #9E0001 100%);
   color: #ffffff;
-  box-shadow: 0 4px 14px rgba(11, 117, 132, 0.25);
+  box-shadow: 0 4px 14px rgba(252, 0, 1, 0.25);
 }
 
 .btn-flip-cyan:hover,
 .btn-flip-orange:hover {
-  background-image: linear-gradient(135deg, #158C9B 0%, #0B7584 100%);
-  box-shadow: 0 6px 18px rgba(11, 117, 132, 0.32);
+  background-image: linear-gradient(135deg, #FF2E2F 0%, #FC0001 100%);
+  box-shadow: 0 6px 18px rgba(252, 0, 1, 0.32);
 }
 
 /* White Variant */
@@ -270,7 +270,7 @@ body {
   left: calc(100% - 4px);
   transform: translate(-100%, -50%);
   background-color: #ffffff;
-  color: #0B7584;
+  color: #FC0001;
 }
 
 .btn-flip-white .btn-flip-circle {
@@ -281,7 +281,7 @@ body {
 .btn-flip-white:hover .btn-flip-circle {
   left: calc(100% - 4px);
   transform: translate(-100%, -50%);
-  background-color: #0B7584;
+  background-color: #FC0001;
   color: #ffffff;
 }
 
@@ -336,14 +336,14 @@ body {
 /* ── Rentgo Booking Capsule (1:1 Exact Replica from media_1792611171103.png) ── */
 .rentgo-booking-card {
   width: 100%;
-  max-width: 1060px;
+  max-width: 1120px;
   margin: 0 auto;
   background-color: rgba(28, 30, 36, 0.82);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 20px;
-  padding: 22px 30px;
+  padding: 20px 26px;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
 }
 
@@ -364,9 +364,9 @@ body {
 }
 
 .rentgo-booking-col-title {
-  width: 185px;
+  width: 168px;
   flex-shrink: 0;
-  padding-right: 24px;
+  padding-right: 18px;
   border-right: 1px solid rgba(255, 255, 255, 0.14);
 }
 
@@ -381,13 +381,18 @@ body {
 }
 
 .rentgo-booking-col {
-  flex: 1;
-  padding: 0 16px;
+  flex: 1 1 0%;
+  min-width: 0;
+  padding: 0 12px;
   border-right: 1px solid rgba(255, 255, 255, 0.14);
   display: flex;
   flex-direction: column;
   justify-content: center;
   text-align: left;
+}
+
+.rentgo-booking-col-wide {
+  flex: 1.45 1 0%;
 }
 
 @media (max-width: 1023px) {
@@ -399,7 +404,7 @@ body {
 }
 
 .rentgo-booking-col-btn {
-  padding-left: 24px;
+  padding-left: 18px;
   flex-shrink: 0;
   display: flex;
   align-items: center;
@@ -597,7 +602,7 @@ body {
 
 .rentgo-bar-btn {
   background-color: var(--gold);
-  background-image: linear-gradient(135deg, #107F8F 0%, #0B7584 60%, #054B54 100%);
+  background-image: linear-gradient(135deg, #FF1E1F 0%, #FC0001 60%, #9E0001 100%);
   color: #ffffff;
   font-weight: 700;
   font-size: 0.9375rem;
@@ -606,14 +611,14 @@ body {
   border: none;
   cursor: pointer;
   transition: all var(--dur-hover) var(--ease-out-strong);
-  box-shadow: 0 4px 14px rgba(11, 117, 132, 0.25);
+  box-shadow: 0 4px 14px rgba(252, 0, 1, 0.25);
   white-space: nowrap;
 }
 
 .rentgo-bar-btn:hover {
-  background-image: linear-gradient(135deg, #158C9B 0%, #0B7584 100%);
+  background-image: linear-gradient(135deg, #FF2E2F 0%, #FC0001 100%);
   transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(11, 117, 132, 0.32);
+  box-shadow: 0 6px 18px rgba(252, 0, 1, 0.32);
 }
 
 /* ═══════════════════════════════════════════════════════════════════

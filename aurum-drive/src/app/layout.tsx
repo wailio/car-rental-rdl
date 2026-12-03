@@ -73,7 +73,7 @@ const fontVars =
 const allFontVars = `${newsreader.variable} ${hanken.variable} ${instrumentSerif.variable} ${instrumentSans.variable} ${sora.variable}`;
 
 export const viewport: Viewport = {
-  themeColor: "#0B7584",
+  themeColor: "#FC0001",
   colorScheme: "dark light",
   width: "device-width",
   initialScale: 1,
@@ -84,22 +84,21 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: {
-    default: `IZEM MOTORS | Location de voitures Aéroport Alger`,
-    template: `%s | IZEM MOTORS`,
+    default: `Location voiture RDL | Location de voitures Alger & Aéroport 24h/24`,
+    template: `%s | Location voiture RDL`,
   },
   description:
-    "Véhicules récents livrés et repris gratuitement à l'Aéroport Houari Boumediene d'Alger. Assistance 24h/24, assurance tous risques. Demande en 3 minutes, sans paiement en ligne.",
+    "Location de voitures récentes à Alger (Gué de Constantine) avec Location voiture RDL. Livraison gratuite à l'Aéroport Houari Boumediene d'Alger 24h/24 et 7j/7. Sans paiement en ligne.",
   keywords: [
+    "location voiture rdl",
+    "location voiture alger",
     "location voiture aeroport alger",
-    "izem motors location voiture",
-    "location voiture alger livraison aeroport",
-    "location voiture automatique alger",
-    "louer une voiture en algerie",
+    "location voiture gue de constantine",
+    "location voiture h24 alger",
     "location voiture houari boumediene",
-    "izem motors alger",
+    "rdl location voiture dz",
   ],
-  authors: [{ name: "IZEM MOTORS" }],
-  metadataBase: new URL("https://izem.autos"),
+  authors: [{ name: "Location voiture RDL" }],
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
@@ -128,14 +127,13 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "IZEM MOTORS",
+    title: "Location voiture RDL",
   },
   openGraph: {
-    title: `IZEM MOTORS | Location de voitures Aéroport Alger`,
+    title: `Location voiture RDL | Location de voitures Alger & Aéroport 24h/24`,
     description:
-      "Véhicules récents livrés et repris gratuitement à l'Aéroport d'Alger. Assistance 24h/24, assurance tous risques.",
-    url: "https://izem.autos",
-    siteName: "IZEM MOTORS",
+      "Véhicules récents livrés gratuitement à l'Aéroport d'Alger. Agence à Gué de Constantine ouverte 24h/24 et 7j/7.",
+    siteName: "Location voiture RDL",
     locale: "fr_DZ",
     type: "website",
     images: [
@@ -143,14 +141,14 @@ export const metadata: Metadata = {
         url: "/images/hero-fleet-poster.jpg",
         width: 1200,
         height: 630,
-        alt: "Flotte IZEM MOTORS devant l'Aéroport Houari Boumediene d'Alger",
+        alt: "Location voiture RDL — Location de voitures à Alger et Aéroport Houari Boumediene",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: `IZEM MOTORS | Location de voitures Aéroport Alger`,
-    description: "Livraison et retour gratuits à l'aéroport d'Alger. Réservez en 3 minutes.",
+    title: `Location voiture RDL | Location de voitures Alger & Aéroport 24h/24`,
+    description: "Livraison et retour gratuits à l'aéroport d'Alger. Ouvert 24h/24, 7j/7.",
     images: ["/images/hero-fleet-poster.jpg"],
   },
 };
@@ -169,11 +167,11 @@ export default function RootLayout({
         <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
         <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/site.webmanifest" />
-        <link rel="preload" as="image" href="/images/bgvidbg-poster.jpg" fetchPriority="high" />
-        <meta name="apple-mobile-web-app-title" content="IZEM MOTORS" />
-        <meta name="application-name" content="IZEM MOTORS" />
-        <meta name="msapplication-TileColor" content="#0B7584" />
-        <meta name="theme-color" content="#0B7584" />
+        <link rel="preload" as="image" href="/images/hero-rdl-poster.jpg" fetchPriority="high" />
+        <meta name="apple-mobile-web-app-title" content="Location voiture RDL" />
+        <meta name="application-name" content="Location voiture RDL" />
+        <meta name="msapplication-TileColor" content="#FC0001" />
+        <meta name="theme-color" content="#FC0001" />
 
         {/*
           Use Instrument Sans for both display and body for the clean,

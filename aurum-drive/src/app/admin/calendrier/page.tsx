@@ -65,86 +65,86 @@ export interface FleetVehicle {
 const FLEET_VEHICLES: FleetVehicle[] = [
   {
     id: 1,
-    name: 'Audi A3 Sportback',
-    brand: 'Audi',
-    category: 'Berline compacte premium',
-    plate: '01892-126-16',
-    pricePerDay: 22000,
-    image: '/cars/audi-a3-sportback.jpg',
-    specs: 'Automatique · Essence · 5 places',
-    gearbox: 'Automatique S-Tronic',
+    name: 'Dacia Duster 2024+',
+    brand: 'Dacia',
+    category: 'SUV',
+    plate: '01892-125-16',
+    pricePerDay: 8000,
+    image: '/cars/duster.jpg',
+    specs: 'Manuelle · Essence · 5 places',
+    gearbox: 'Manuelle 6 rapports',
     status: 'rented',
   },
   {
     id: 2,
-    name: 'MG 7 Fastback',
-    brand: 'MG',
-    category: 'Berline sportive haut de gamme',
-    plate: '04899-126-16',
-    pricePerDay: 26000,
-    image: '/cars/mg-7.png',
+    name: 'Volkswagen T-Cross',
+    brand: 'Volkswagen',
+    category: 'SUV compact',
+    plate: '04899-125-16',
+    pricePerDay: 10000,
+    image: '/cars/vw.png',
     specs: 'Automatique · Essence · 5 places',
-    gearbox: 'Automatique 9 rapports',
+    gearbox: 'Automatique DSG',
     status: 'available',
   },
   {
     id: 3,
-    name: 'Volkswagen T-Cross',
-    brand: 'Volkswagen',
-    category: 'SUV compact',
-    plate: '03411-125-16',
-    pricePerDay: 17000,
-    image: '/cars/volkswagen-t-cross.jpg',
+    name: 'Skoda Fabia',
+    brand: 'Skoda',
+    category: 'Compacte',
+    plate: '03411-124-16',
+    pricePerDay: 7000,
+    image: '/cars/fabia.jpg',
+    specs: 'Manuelle · Essence · 5 places',
+    gearbox: 'Manuelle 5 rapports',
+    status: 'rented',
+  },
+  {
+    id: 4,
+    name: 'SEAT Ibiza',
+    brand: 'SEAT',
+    category: 'Compacte',
+    plate: '08345-124-16',
+    pricePerDay: 7000,
+    image: '/cars/ibiza.png',
     specs: 'Automatique · Essence · 5 places',
     gearbox: 'Automatique DSG',
     status: 'rented',
   },
   {
-    id: 4,
-    name: 'Geely Coolray Sport',
-    brand: 'Geely',
-    category: 'Crossover compact',
-    plate: '02812-124-16',
-    pricePerDay: 15000,
-    image: '/cars/geely-coolray.jpg',
-    specs: 'Automatique · Essence · 5 places',
-    gearbox: 'Double embrayage 7 rapports',
-    status: 'rented',
-  },
-  {
     id: 5,
-    name: 'Kia Sonet Crossover',
-    brand: 'Kia',
-    category: 'Crossover urbain',
-    plate: '05122-125-16',
-    pricePerDay: 12000,
-    image: '/cars/kia-sonet.jpg',
-    specs: 'Automatique · Essence · 5 places',
-    gearbox: 'Automatique IVT',
+    name: 'Fiat Tipo',
+    brand: 'Fiat',
+    category: 'Berline familiale',
+    plate: '05122-124-16',
+    pricePerDay: 7500,
+    image: '/cars/fiat.jpg',
+    specs: 'Manuelle · Essence · 5 places',
+    gearbox: 'Manuelle 6 rapports',
     status: 'available',
   },
   {
     id: 6,
-    name: 'MG 5 Berline',
-    brand: 'MG',
-    category: 'Berline familiale',
+    name: 'Livan X3 Pro',
+    brand: 'Livan',
+    category: 'Crossover urbain',
     plate: '03788-124-16',
-    pricePerDay: 10500,
-    image: '/cars/mg-5.jpg',
+    pricePerDay: 7000,
+    image: '/cars/livan.png',
     specs: 'Automatique · Essence · 5 places',
     gearbox: 'Automatique CVT',
     status: 'rented',
   },
   {
     id: 7,
-    name: 'Geely GX3 Pro',
-    brand: 'Geely',
-    category: 'Crossover économique',
+    name: 'Fiat 500',
+    brand: 'Fiat',
+    category: 'Citadine économique',
     plate: '06214-124-16',
-    pricePerDay: 8500,
-    image: '/cars/geely-gx3-pro.jpg',
-    specs: 'Automatique · Essence · 5 places',
-    gearbox: 'Automatique CVT',
+    pricePerDay: 6500,
+    image: '/cars/fiat500.png',
+    specs: 'Manuelle · Essence · 4 places',
+    gearbox: 'Manuelle 5 rapports',
     status: 'available',
   },
 ]
@@ -271,7 +271,7 @@ function generateSchedule(): CalendarBooking[] {
         carId: car.id,
         clientIndex: isMaint ? 0 : clientIdx++,
         clientName: isMaint ? 'Entretien technique' : clientB.name,
-        phone: isMaint ? 'Atelier Izem' : clientB.phone,
+        phone: isMaint ? 'Atelier RDL' : clientB.phone,
         startDate: `${curYear}-${mStr}-${pad(startDay2)}`,
         endDate: `${curYear}-${mStr}-${pad(endDay2)}`,
         status: isMaint ? 'maintenance' : 'confirmed',
@@ -492,10 +492,10 @@ export default function CalendarPage() {
           background: #F1F5F9;
         }
         .cal-tab-btn.active {
-          background: #0B7584;
+          background: #FC0001;
           color: #FFFFFF;
-          border-color: #0B7584;
-          box-shadow: 0 1px 3px rgba(11, 117, 132, 0.25);
+          border-color: #FC0001;
+          box-shadow: 0 1px 3px rgba(252, 0, 1, 0.25);
         }
         .cal-day-cell {
           position: relative;
@@ -603,7 +603,7 @@ export default function CalendarPage() {
                 transition: 'all 0.15s ease',
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.borderColor = '#0B7584'
+                e.currentTarget.style.borderColor = '#FC0001'
               }}
               onMouseLeave={(e) => {
                 if (!isCarDropdownOpen) e.currentTarget.style.borderColor = '#E2E8F0'
@@ -668,7 +668,7 @@ export default function CalendarPage() {
                 paddingLeft: 8,
                 color: '#64748B',
               }}>
-                <span style={{ fontSize: 11, fontWeight: 600, color: '#0B7584' }}>Changer</span>
+                <span style={{ fontSize: 11, fontWeight: 600, color: '#FC0001' }}>Changer</span>
                 <ChevronDown style={{
                   width: 16,
                   height: 16,
@@ -710,7 +710,7 @@ export default function CalendarPage() {
                         width: '100%',
                         padding: '8px 10px',
                         borderRadius: 10,
-                        background: isSelected ? 'rgba(11, 117, 132, 0.08)' : 'transparent',
+                        background: isSelected ? 'rgba(252, 0, 1, 0.08)' : 'transparent',
                         border: 'none',
                         cursor: 'pointer',
                         textAlign: 'left',
@@ -745,7 +745,7 @@ export default function CalendarPage() {
                           <p style={{
                             fontSize: 12.5,
                             fontWeight: isSelected ? 800 : 700,
-                            color: isSelected ? '#0B7584' : '#0F172A',
+                            color: isSelected ? '#FC0001' : '#0F172A',
                             margin: 0,
                             whiteSpace: 'nowrap',
                           }}>
@@ -758,13 +758,13 @@ export default function CalendarPage() {
                       </div>
 
                       {isSelected ? (
-                        <Check style={{ width: 16, height: 16, color: '#0B7584', flexShrink: 0 }} />
+                        <Check style={{ width: 16, height: 16, color: '#FC0001', flexShrink: 0 }} />
                       ) : (
                         <span style={{
                           width: 6,
                           height: 6,
                           borderRadius: 99,
-                          background: car.status === 'rented' ? '#0B7584' : '#10B981',
+                          background: car.status === 'rented' ? '#FC0001' : '#10B981',
                           flexShrink: 0,
                         }} />
                       )}
@@ -808,7 +808,7 @@ export default function CalendarPage() {
                       borderRadius: 8,
                       border: 'none',
                       background: 'transparent',
-                      color: '#0B7584',
+                      color: '#FC0001',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -878,7 +878,7 @@ export default function CalendarPage() {
                           background: isBooked
                             ? (booking?.status === 'active'
                               ? 'rgba(16, 185, 129, 0.12)'
-                              : 'rgba(11, 117, 132, 0.10)')
+                              : 'rgba(252, 0, 1, 0.10)')
                             : 'transparent',
                           borderTopLeftRadius: cell.isStartOfBooking ? 10 : 0,
                           borderBottomLeftRadius: cell.isStartOfBooking ? 10 : 0,
@@ -904,7 +904,7 @@ export default function CalendarPage() {
                           color: isSelected
                             ? '#FFFFFF'
                             : isBooked
-                            ? (booking?.status === 'active' ? '#047857' : '#0B7584')
+                            ? (booking?.status === 'active' ? '#047857' : '#FC0001')
                             : '#334155',
                           fontWeight: isSelected ? 800 : isBooked ? 700 : 500,
                           boxShadow: isSelected ? '0 3px 8px rgba(234, 179, 8, 0.35)' : 'none',
@@ -919,7 +919,7 @@ export default function CalendarPage() {
                               fontWeight: 800,
                               lineHeight: 1,
                               marginTop: 2,
-                              color: booking?.status === 'active' ? '#059669' : '#0B7584',
+                              color: booking?.status === 'active' ? '#059669' : '#FC0001',
                             }}>
                               N°{booking?.clientIndex}
                             </span>
@@ -962,7 +962,7 @@ export default function CalendarPage() {
                       borderRadius: 8,
                       border: 'none',
                       background: 'transparent',
-                      color: '#0B7584',
+                      color: '#FC0001',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -1019,7 +1019,7 @@ export default function CalendarPage() {
                           background: isBooked
                             ? (booking?.status === 'active'
                               ? 'rgba(16, 185, 129, 0.12)'
-                              : 'rgba(11, 117, 132, 0.10)')
+                              : 'rgba(252, 0, 1, 0.10)')
                             : 'transparent',
                           borderTopLeftRadius: cell.isStartOfBooking ? 10 : 0,
                           borderBottomLeftRadius: cell.isStartOfBooking ? 10 : 0,
@@ -1044,7 +1044,7 @@ export default function CalendarPage() {
                           color: isSelected
                             ? '#FFFFFF'
                             : isBooked
-                            ? (booking?.status === 'active' ? '#047857' : '#0B7584')
+                            ? (booking?.status === 'active' ? '#047857' : '#FC0001')
                             : '#334155',
                           fontWeight: isSelected ? 800 : isBooked ? 700 : 500,
                           boxShadow: isSelected ? '0 3px 8px rgba(234, 179, 8, 0.35)' : 'none',
@@ -1058,7 +1058,7 @@ export default function CalendarPage() {
                               fontWeight: 800,
                               lineHeight: 1,
                               marginTop: 2,
-                              color: booking?.status === 'active' ? '#059669' : '#0B7584',
+                              color: booking?.status === 'active' ? '#059669' : '#FC0001',
                             }}>
                               N°{booking?.clientIndex}
                             </span>
@@ -1090,7 +1090,7 @@ export default function CalendarPage() {
               </div>
 
               <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
-                <span style={{ width: 8, height: 8, borderRadius: 99, background: '#0B7584' }} />
+                <span style={{ width: 8, height: 8, borderRadius: 99, background: '#FC0001' }} />
                 <span>Non disponible (Réservé / Loué)</span>
               </div>
 
@@ -1111,7 +1111,7 @@ export default function CalendarPage() {
           }}>
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 10 }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                <CalendarCheck style={{ width: 18, height: 18, color: '#0B7584' }} />
+                <CalendarCheck style={{ width: 18, height: 18, color: '#FC0001' }} />
                 <div>
                   <span style={{ fontSize: 13, fontWeight: 800, color: '#0F172A', textTransform: 'capitalize' }}>
                     {selectedDateFormatted}
@@ -1131,7 +1131,7 @@ export default function CalendarPage() {
                   borderRadius: 6,
                   border: '1px solid #E2E8F0',
                   background: '#F8FAFC',
-                  color: '#0B7584',
+                  color: '#FC0001',
                   cursor: 'pointer',
                 }}
               >
@@ -1160,7 +1160,7 @@ export default function CalendarPage() {
                     fontWeight: 800,
                     padding: '3px 9px',
                     borderRadius: 6,
-                    background: selectedDateBooking.status === 'active' ? '#059669' : '#0B7584',
+                    background: selectedDateBooking.status === 'active' ? '#059669' : '#FC0001',
                     color: '#FFFFFF',
                     fontFamily: 'monospace',
                   }}>
@@ -1337,7 +1337,7 @@ export default function CalendarPage() {
                     textAlign: 'center',
                     borderRight: '1px solid #E2E8F0',
                     background: d.isToday
-                      ? 'rgba(11, 117, 132, 0.12)'
+                      ? 'rgba(252, 0, 1, 0.12)'
                       : d.isWeekend
                       ? '#F1F5F9'
                       : '#F8FAFC',
@@ -1346,14 +1346,14 @@ export default function CalendarPage() {
                   <div style={{
                     fontSize: 11.5,
                     fontWeight: d.isToday ? 800 : 700,
-                    color: d.isToday ? '#0B7584' : '#0F172A',
+                    color: d.isToday ? '#FC0001' : '#0F172A',
                   }}>
                     {d.dayNum}
                   </div>
                   <div style={{
                     fontSize: 8.5,
                     fontWeight: 600,
-                    color: d.isToday ? '#0B7584' : '#64748B',
+                    color: d.isToday ? '#FC0001' : '#64748B',
                   }}>
                     {d.dayName}
                   </div>
@@ -1452,7 +1452,7 @@ export default function CalendarPage() {
                         style={{
                           borderRight: '1px solid #E2E8F0',
                           height: '100%',
-                          background: d.isToday ? 'rgba(11, 117, 132, 0.05)' : 'transparent',
+                          background: d.isToday ? 'rgba(252, 0, 1, 0.05)' : 'transparent',
                         }}
                       />
                     ))}
@@ -1484,7 +1484,7 @@ export default function CalendarPage() {
                             width: `calc(${(colSpan / daysInCurrentMonth) * 100}% - 4px)`,
                             top: 8,
                             bottom: 8,
-                            background: b.status === 'active' ? '#059669' : '#0B7584',
+                            background: b.status === 'active' ? '#059669' : '#FC0001',
                             borderRadius: 6,
                             display: 'flex',
                             alignItems: 'center',

@@ -35,7 +35,7 @@ import {
 const ACCENT = '#C7CBD1'   // platinum — matches the luxury base
 const LIVE   = '#34D399'   // live green status dot
 const GOLD   = '#d1aa5c'   // luxury gold accent
-const RED_DOT = '#0B7584'  // brand accent dot
+const RED_DOT = '#FC0001'  // brand accent dot
 
 // ── Realistic seed data for Fleet status (Loués vs Disponibles) ───────────────
 export interface FleetVehicleStatus {
@@ -59,11 +59,11 @@ export interface FleetVehicleStatus {
 const INITIAL_FLEET_STATUS: FleetVehicleStatus[] = [
   {
     id: 1,
-    name: 'Audi A3 Sportback',
-    category: 'Berline compacte premium',
-    specs: 'Automatique · Essence · 5 places',
-    pricePerDay: 22000,
-    image: '/cars/audi-a3-sportback.jpg',
+    name: 'Dacia Duster 2024+',
+    category: 'SUV',
+    specs: 'Manuelle · Essence · 5 places',
+    pricePerDay: 8000,
+    image: '/cars/duster.jpg',
     status: 'rented',
     client: {
       name: 'Karim Benali',
@@ -76,20 +76,20 @@ const INITIAL_FLEET_STATUS: FleetVehicleStatus[] = [
   },
   {
     id: 2,
-    name: 'MG 7 Fastback',
-    category: 'Berline sportive haut de gamme',
+    name: 'Volkswagen T-Cross',
+    category: 'SUV compact',
     specs: 'Automatique · Essence · 5 places',
-    pricePerDay: 26000,
-    image: '/cars/mg-7.png',
+    pricePerDay: 10000,
+    image: '/cars/vw.png',
     status: 'available',
   },
   {
     id: 3,
-    name: 'Volkswagen T-Cross',
-    category: 'SUV compact',
-    specs: 'Automatique · Essence · 5 places',
-    pricePerDay: 17000,
-    image: '/cars/volkswagen-t-cross.jpg',
+    name: 'Skoda Fabia',
+    category: 'Compacte',
+    specs: 'Manuelle · Essence · 5 places',
+    pricePerDay: 7000,
+    image: '/cars/fabia.jpg',
     status: 'rented',
     client: {
       name: 'Yacine Mansouri',
@@ -102,11 +102,11 @@ const INITIAL_FLEET_STATUS: FleetVehicleStatus[] = [
   },
   {
     id: 4,
-    name: 'Geely Coolray Sport',
-    category: 'Crossover compact',
+    name: 'SEAT Ibiza',
+    category: 'Compacte',
     specs: 'Automatique · Essence · 5 places',
-    pricePerDay: 15000,
-    image: '/cars/geely-coolray.jpg',
+    pricePerDay: 7000,
+    image: '/cars/ibiza.png',
     status: 'rented',
     client: {
       name: 'Amine Zerrouk',
@@ -114,25 +114,25 @@ const INITIAL_FLEET_STATUS: FleetVehicleStatus[] = [
       pickupDate: '20 oct. 2026',
       returnDate: '27 oct. 2026',
       remainingDays: 7,
-      location: 'Aéroport Houari Boumediene (T4)',
+      location: 'Agence Gué de Constantine',
     },
   },
   {
     id: 5,
-    name: 'Kia Sonet Crossover',
-    category: 'Crossover urbain',
-    specs: 'Automatique · Essence · 5 places',
-    pricePerDay: 12000,
-    image: '/cars/kia-sonet.jpg',
+    name: 'Fiat Tipo',
+    category: 'Berline familiale',
+    specs: 'Manuelle · Essence · 5 places',
+    pricePerDay: 7500,
+    image: '/cars/fiat.jpg',
     status: 'available',
   },
   {
     id: 6,
-    name: 'MG 5 Berline',
-    category: 'Berline familiale',
+    name: 'Livan X3 Pro',
+    category: 'Crossover urbain',
     specs: 'Automatique · Essence · 5 places',
-    pricePerDay: 10500,
-    image: '/cars/mg-5.jpg',
+    pricePerDay: 7000,
+    image: '/cars/livan.png',
     status: 'rented',
     client: {
       name: 'Farid Khelifi',
@@ -145,11 +145,11 @@ const INITIAL_FLEET_STATUS: FleetVehicleStatus[] = [
   },
   {
     id: 7,
-    name: 'Geely GX3 Pro',
-    category: 'Crossover économique',
-    specs: 'Automatique · Essence · 5 places',
-    pricePerDay: 8500,
-    image: '/cars/geely-gx3-pro.jpg',
+    name: 'Fiat 500',
+    category: 'Citadine économique',
+    specs: 'Manuelle · Essence · 4 places',
+    pricePerDay: 6500,
+    image: '/cars/fiat500.png',
     status: 'available',
   },
 ]
@@ -191,7 +191,7 @@ const INITIAL_HANDOVERS: PendingHandover[] = [
     id: 'h-102',
     clientName: 'Dr. Amina Dahmani',
     phone: '0771 99 88 77',
-    carName: 'Audi A3 Sportback',
+    carName: 'Dacia Duster 2024+',
     pickupDate: 'Vendredi 23 oct. 2026',
     pickupTime: '10:00',
     daysCount: 7,
@@ -206,11 +206,11 @@ const INITIAL_HANDOVERS: PendingHandover[] = [
     id: 'h-103',
     clientName: 'Mourad Belkacem',
     phone: '0552 44 66 88',
-    carName: 'MG 5 Berline',
+    carName: 'Fiat Tipo',
     pickupDate: 'Samedi 24 oct. 2026',
     pickupTime: '18:00',
     daysCount: 5,
-    location: 'Livraison Aéroport (Terminal Ouest)',
+    location: 'Agence Gué de Constantine',
     badgeLabel: 'Dans 4 jours',
     badgeColor: '#34D399',
     badgeBg: 'rgba(52, 211, 153, 0.15)',
@@ -221,7 +221,7 @@ const INITIAL_HANDOVERS: PendingHandover[] = [
     id: 'h-104',
     clientName: 'Samir Meziane',
     phone: '0663 55 77 99',
-    carName: 'Geely Coolray Sport',
+    carName: 'Skoda Fabia',
     pickupDate: 'Lundi 26 oct. 2026',
     pickupTime: '11:15',
     daysCount: 3,
@@ -235,7 +235,7 @@ const INITIAL_HANDOVERS: PendingHandover[] = [
 ]
 
 // ── Sparkline SVG Component with subtle translucent area fill (Apple style) ──
-function Sparkline({ data, color = '#0B7584', width = 105, height = 34 }: {
+function Sparkline({ data, color = '#FC0001', width = 105, height = 34 }: {
   data: number[], color?: string, width?: number, height?: number
 }) {
   if (!data || data.length < 2) return null
@@ -505,43 +505,43 @@ export default function AdminDashboard() {
   const fallbackRecentClients = [
     {
       id: 'c-1',
-      cost: '154 000 DA',
+      cost: '56 000 DA',
       name: 'Walid Bouzid',
       startDate: '01-11-2026',
       endDate: '08-11-2026',
-      vehicle: 'Audi A3 Sportback',
+      vehicle: 'Dacia Duster 2024+',
     },
     {
       id: 'c-2',
-      cost: '182 000 DA',
+      cost: '70 000 DA',
       name: 'Sofia Amrani',
       startDate: '03-11-2026',
       endDate: '10-11-2026',
-      vehicle: 'MG 7 Fastback',
-    },
-    {
-      id: 'c-3',
-      cost: '119 000 DA',
-      name: 'Mehdi Belhadj',
-      startDate: '05-11-2026',
-      endDate: '12-11-2026',
       vehicle: 'Volkswagen T-Cross',
     },
     {
+      id: 'c-3',
+      cost: '49 000 DA',
+      name: 'Mehdi Belhadj',
+      startDate: '05-11-2026',
+      endDate: '12-11-2026',
+      vehicle: 'Skoda Fabia',
+    },
+    {
       id: 'c-4',
-      cost: '60 000 DA',
+      cost: '30 000 DA',
       name: 'Nassim Kaci',
       startDate: '02-11-2026',
       endDate: '06-11-2026',
-      vehicle: 'Geely Coolray Sport',
+      vehicle: 'Fiat Tipo',
     },
     {
       id: 'c-5',
-      cost: '84 000 DA',
+      cost: '49 000 DA',
       name: 'Amine Rahmani',
       startDate: '08-11-2026',
       endDate: '15-11-2026',
-      vehicle: 'Kia Sonet Crossover',
+      vehicle: 'SEAT Ibiza',
     },
   ]
 
@@ -733,7 +733,7 @@ export default function AdminDashboard() {
                   {/* Top row: Icon + Label on left (same size across all columns), Timeline toggle on right */}
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', minHeight: 24, marginBottom: 8 }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 7 }}>
-                      <Banknote style={{ width: 16, height: 16, color: '#0B7584', strokeWidth: 2, flexShrink: 0 }} />
+                      <Banknote style={{ width: 16, height: 16, color: '#FC0001', strokeWidth: 2, flexShrink: 0 }} />
                       <span style={{ fontSize: 11, fontWeight: 700, color: '#475569', textTransform: 'uppercase', letterSpacing: '0.07em', whiteSpace: 'nowrap' }}>
                         Revenus
                       </span>
@@ -796,7 +796,7 @@ export default function AdminDashboard() {
 
                     {/* Diagram placed on the right side */}
                     <div style={{ flexShrink: 0 }}>
-                      <Sparkline data={sparklineData} color="#0B7584" width={105} height={32} />
+                      <Sparkline data={sparklineData} color="#FC0001" width={105} height={32} />
                     </div>
                   </div>
                 </div>
@@ -805,7 +805,7 @@ export default function AdminDashboard() {
                 <div style={{ padding: '0 16px', borderRight: '1px solid #F1F5F9' }}>
                   {/* Top row: Icon + Label on exact same horizontal line & 16px size */}
                   <div style={{ display: 'flex', alignItems: 'center', minHeight: 24, gap: 7, marginBottom: 8 }}>
-                    <RotateCcw style={{ width: 16, height: 16, color: '#0B7584', strokeWidth: 2, flexShrink: 0 }} />
+                    <RotateCcw style={{ width: 16, height: 16, color: '#FC0001', strokeWidth: 2, flexShrink: 0 }} />
                     <span style={{ fontSize: 11, fontWeight: 700, color: '#475569', textTransform: 'uppercase', letterSpacing: '0.07em', whiteSpace: 'nowrap' }}>
                       Retours d&apos;aujourd&apos;hui
                     </span>
@@ -843,7 +843,7 @@ export default function AdminDashboard() {
                 <div style={{ paddingLeft: 16 }}>
                   {/* Top row: Icon + Label on exact same horizontal line & 16px size */}
                   <div style={{ display: 'flex', alignItems: 'center', minHeight: 24, gap: 7, marginBottom: 8 }}>
-                    <Globe style={{ width: 16, height: 16, color: '#0B7584', strokeWidth: 2, flexShrink: 0 }} />
+                    <Globe style={{ width: 16, height: 16, color: '#FC0001', strokeWidth: 2, flexShrink: 0 }} />
                     <span style={{ fontSize: 11, fontWeight: 700, color: '#475569', textTransform: 'uppercase', letterSpacing: '0.07em', whiteSpace: 'nowrap' }}>
                       Visiteurs aujourd&apos;hui
                     </span>
@@ -931,7 +931,7 @@ export default function AdminDashboard() {
                         style={{
                           width: 19,
                           height: 19,
-                          color: '#0B7584',
+                          color: '#FC0001',
                           strokeWidth: 1.8,
                           flexShrink: 0,
                         }}

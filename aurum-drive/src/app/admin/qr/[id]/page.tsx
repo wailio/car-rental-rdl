@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation'
 import QRCode from 'qrcode'
 import {
   INITIAL_LIVE_FLEET,
+  FLEET_STORAGE_KEY,
   LiveRentalVehicle,
 } from '@/lib/fleet-state'
 import { CustomerAppView } from '@/components/client/CustomerAppView'
@@ -37,7 +38,7 @@ export default function AdminCarQrPage({
   const [qrDataUrl, setQrDataUrl] = useState<string>('')
   const [copied, setCopied] = useState(false)
   const [isCarDropdownOpen, setIsCarDropdownOpen] = useState(false)
-  const [baseUrl, setBaseUrl] = useState<string>('https://izem-motors.vercel.app')
+  const [baseUrl, setBaseUrl] = useState<string>('')
   const carDropdownRef = useRef<HTMLDivElement>(null)
 
   // Load live fleet from localStorage or API
@@ -45,7 +46,7 @@ export default function AdminCarQrPage({
     if (typeof window !== 'undefined') {
       setBaseUrl(window.location.origin)
       try {
-        const raw = localStorage.getItem('izem_live_fleet')
+        const raw = localStorage.getItem(FLEET_STORAGE_KEY)
         if (raw) {
           const parsed = JSON.parse(raw)
           if (Array.isArray(parsed) && parsed.length > 0) {
@@ -322,13 +323,13 @@ export default function AdminCarQrPage({
               </div>
             </div>
 
-            {/* ── QR CODE FRAME: DIRECTLY ON QRBG, TRANSPARENT PNG, CENTERED, NO TEXT ── */}
+            {/* ── QR CODE FRAME: DIRECTLY ON QRBG-RDL, TRANSPARENT PNG, CENTERED, NO TEXT ── */}
             <div className="flex flex-col sm:flex-row items-center gap-6 sm:gap-7 py-1">
-              {/* Square QR shape with qrbg.webp background and transparent white QR directly in perfect center */}
+              {/* Square 1:1 QR shape with qrbg-rdl.jpg background and transparent white QR directly in perfect center */}
               <div
-                className="relative shrink-0 rounded-3xl shadow-xl overflow-hidden flex items-center justify-center select-none"
+                className="relative shrink-0 rounded-3xl shadow-xl overflow-hidden flex items-center justify-center select-none aspect-square"
                 style={{
-                  backgroundImage: "url('/images/qrbg.webp')",
+                  backgroundImage: "url('/images/qrbg-rdl.jpg')",
                   backgroundSize: 'cover',
                   backgroundPosition: 'center',
                   width: 245,

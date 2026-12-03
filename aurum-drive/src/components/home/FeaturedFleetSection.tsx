@@ -27,7 +27,7 @@ export function FeaturedFleetSection() {
       {/* Subtle ambient radial */}
       <div
         aria-hidden="true"
-        className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[400px] bg-gradient-to-br from-[#0B7584]/4 via-transparent to-transparent rounded-full blur-3xl pointer-events-none"
+        className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[400px] bg-gradient-to-br from-[#FC0001]/4 via-transparent to-transparent rounded-full blur-3xl pointer-events-none"
       />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -37,13 +37,13 @@ export function FeaturedFleetSection() {
             <div
               data-pop="badge"
               className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs tracking-wide uppercase"
-              style={{ background: 'rgba(11, 117, 132,0.08)', color: '#0B7584', fontWeight: 700 }}
+              style={{ background: 'rgba(252, 0, 1,0.08)', color: '#FC0001', fontWeight: 700 }}
             >
               Notre Flotte
             </div>
             <h2 style={{ fontSize: 'clamp(1.7rem,3vw,2.6rem)', color: '#0F172A', lineHeight: 1.2 }}>
               <span style={{ fontWeight: 300 }}>Véhicules disponibles à </span>
-              <span style={{ fontWeight: 800, color: '#0B7584' }}>Alger</span>
+              <span style={{ fontWeight: 800, color: '#FC0001' }}>Alger</span>
             </h2>
             <p style={{ color: '#64748B', fontSize: 14, fontWeight: 400, maxWidth: 460, lineHeight: 1.6 }}>
               Chaque véhicule fait l&apos;objet d&apos;un entretien rigoureux et d&apos;un nettoyage complet avant chaque livraison.
@@ -63,9 +63,9 @@ export function FeaturedFleetSection() {
                   borderRadius: 100,
                   padding: '7px 16px',
                   border: activeTab === c.id ? 'none' : '1px solid rgba(0,0,0,0.12)',
-                  background: activeTab === c.id ? '#0B7584' : 'white',
+                  background: activeTab === c.id ? '#FC0001' : 'white',
                   color: activeTab === c.id ? 'white' : '#374151',
-                  boxShadow: activeTab === c.id ? '0 2px 8px rgba(11, 117, 132,0.25)' : '0 1px 3px rgba(0,0,0,0.04)',
+                  boxShadow: activeTab === c.id ? '0 2px 8px rgba(252, 0, 1,0.25)' : '0 1px 3px rgba(0,0,0,0.04)',
                   cursor: 'pointer',
                   transition: 'background 0.18s ease, color 0.18s ease, box-shadow 0.18s ease',
                   whiteSpace: 'nowrap',
@@ -102,9 +102,9 @@ export function FeaturedFleetSection() {
               onClick={() => setSelectedVehicle(vehicle as Vehicle)}
               onMouseEnter={(e) => {
                 e.currentTarget.style.boxShadow = '0 16px 36px -8px rgba(15,23,42,0.12), 0 4px 12px -2px rgba(15,23,42,0.06)';
-                e.currentTarget.style.borderColor = 'rgba(11, 117, 132,0.35)';
+                e.currentTarget.style.borderColor = 'rgba(252, 0, 1,0.35)';
                 e.currentTarget.style.transform = 'translateY(-3px)';
-                e.currentTarget.style.outline = '2px solid rgba(11, 117, 132,0.4)';
+                e.currentTarget.style.outline = '2px solid rgba(252, 0, 1,0.4)';
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.boxShadow = '0 4px 16px -2px rgba(15,23,42,0.05), 0 1px 3px rgba(15,23,42,0.03)';
@@ -160,7 +160,7 @@ export function FeaturedFleetSection() {
               <div className="p-1.5 sm:p-4 space-y-1.5 sm:space-y-3 flex-1 flex flex-col justify-between">
                 <div className="space-y-1 sm:space-y-2.5">
                   <h3
-                    className="group-hover:text-[#0B7584] transition-colors truncate"
+                    className="group-hover:text-[#FC0001] transition-colors truncate"
                     style={{ fontSize: "clamp(12px, 1.3vw, 17px)", fontWeight: 700, color: '#0F172A', letterSpacing: '-0.01em' }}
                   >
                     {vehicle.name}
@@ -169,9 +169,9 @@ export function FeaturedFleetSection() {
                   {/* Specs chips — Crisp white inset chips */}
                   <div className="grid grid-cols-3 gap-1 sm:gap-1.5">
                     {[
-                      { icon: <Users size={11} style={{ color: '#0B7584' }} />, label: `${vehicle.specs.seats} pl.` },
-                      { icon: <Gauge size={11} style={{ color: '#0B7584' }} />, label: vehicle.specs.gearbox },
-                      { icon: <Fuel size={11} style={{ color: '#0B7584' }} />, label: vehicle.specs.fuel },
+                      { icon: <Users size={11} style={{ color: '#FC0001' }} />, label: `${vehicle.specs.seats} pl.` },
+                      { icon: <Gauge size={11} style={{ color: '#FC0001' }} />, label: vehicle.specs.gearbox },
+                      { icon: <Fuel size={11} style={{ color: '#FC0001' }} />, label: vehicle.specs.fuel },
                     ].map((spec, si) => (
                       <div
                         key={si}
@@ -228,9 +228,9 @@ export function FeaturedFleetSection() {
                     className="hidden sm:inline-flex"
                     style={{
                       alignItems: 'center', gap: 6,
-                      background: '#0B7584', color: 'white',
+                      background: '#FC0001', color: 'white',
                       fontWeight: 600, fontSize: 13, borderRadius: 100,
-                      padding: '9px 18px', boxShadow: '0 2px 8px rgba(11, 117, 132,0.28)',
+                      padding: '9px 18px', boxShadow: '0 2px 8px rgba(252, 0, 1,0.28)',
                       textDecoration: 'none', whiteSpace: 'nowrap',
                       transition: 'background 0.18s ease, transform 0.18s cubic-bezier(0.16,1,0.3,1)',
                     }}

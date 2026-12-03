@@ -57,13 +57,13 @@ const SITE_PAGES: SitePage[] = [
         key: 'coordonnees',
         label: 'Lignes directes & Contact',
         fields: [
-          { key: 'phone', label: "Téléphone d'accueil 24/7", type: 'text', placeholder: '0555 33 33 16', hint: "Numéro principal affiché sur l'en-tête et le pied de page" },
-          { key: 'phone_alt', label: 'Ligne secondaire / Urgences', type: 'text', placeholder: '0561 84 11 58', hint: "Numéro d'astreinte directe 2ème ligne" },
-          { key: 'whatsapp', label: 'Numéro WhatsApp officiel', type: 'text', placeholder: '213555333316', hint: 'Sans le signe + ni espaces (ex: 213555333316)' },
-          { key: 'email', label: 'Courriel officiel', type: 'text', placeholder: 'dzrentcars@gmail.com', hint: 'Pour les devis et confirmations écrites' },
+          { key: 'phone', label: "Téléphone d'accueil 24/7", type: 'text', placeholder: '0556 58 43 07', hint: "Numéro principal affiché sur l'en-tête et le pied de page" },
+          { key: 'phone_alt', label: 'Ligne secondaire / Urgences', type: 'text', placeholder: 'Optionnel', hint: "Numéro d'astreinte directe 2ème ligne" },
+          { key: 'whatsapp', label: 'Numéro WhatsApp officiel', type: 'text', placeholder: '213556584307', hint: 'Sans le signe + ni espaces (ex: 213556584307)' },
+          { key: 'email', label: 'Courriel officiel', type: 'text', placeholder: 'contact@...', hint: 'Pour les devis et confirmations écrites' },
         ],
         imageFields: [
-          { key: 'contact_bg_image', label: 'Arrière-plan bannière contact', hint: 'Image principale affichée dans la bannière supérieure (/images/bbg.jpg)' },
+          { key: 'contact_bg_image', label: 'Arrière-plan bannière contact', hint: 'Image principale affichée dans la bannière supérieure (/images/hero-fleet-poster.jpg)' },
           { key: 'contact_client_image', label: 'Photo service client', hint: 'Visuel du service client affiché à côté des coordonnées (/images/contact-us-image.jpg)' },
         ],
       },
@@ -77,7 +77,7 @@ const SITE_PAGES: SitePage[] = [
           { key: 'maps_embed_url', label: 'Lien Google Maps / Itinéraire', type: 'url', placeholder: 'https://maps.google.com/?q=Aeroport+d+Alger+Houari+Boumediene', hint: 'Lien de géolocalisation pour guider le voyageur' },
         ],
         imageFields: [
-          { key: 'contact_bg_image', label: 'Arrière-plan bannière contact', hint: 'Image principale affichée dans la bannière supérieure (/images/bbg.jpg)' },
+          { key: 'contact_bg_image', label: 'Arrière-plan bannière contact', hint: 'Image principale affichée dans la bannière supérieure (/images/hero-fleet-poster.jpg)' },
           { key: 'contact_client_image', label: 'Photo service client', hint: 'Visuel du service client affiché à côté des coordonnées (/images/contact-us-image.jpg)' },
         ],
       },
@@ -153,10 +153,10 @@ const SITE_PAGES: SitePage[] = [
           { key: 'service_4_desc', label: 'Prestation 4 — Description', type: 'textarea', placeholder: 'Nos SUV et berlines récents sont minutieusement nettoyés et contrôlés pour vos fêtes de famille, cortèges ou rendez-vous importants.' },
         ],
         imageFields: [
-          { key: 'service_1_image', label: 'Photo Prestation 1 (Aéroport)', hint: 'Image affichée sur la carte Prestation 1 (/cars/audi-a3-sportback.jpg)' },
-          { key: 'service_2_image', label: 'Photo Prestation 2 (Durée)', hint: 'Image affichée sur la carte Prestation 2 (/cars/volkswagen-t-cross.jpg)' },
-          { key: 'service_3_image', label: 'Photo Prestation 3 (Assistance)', hint: 'Image affichée sur la carte Prestation 3 (/cars/geely-coolray.jpg)' },
-          { key: 'service_4_image', label: 'Photo Prestation 4 (Événements)', hint: 'Image affichée sur la carte Prestation 4 (/cars/mg-7.png)' },
+          { key: 'service_1_image', label: 'Photo Prestation 1 (Aéroport)', hint: 'Image affichée sur la carte Prestation 1 (/cars/duster.jpg)' },
+          { key: 'service_2_image', label: 'Photo Prestation 2 (Durée)', hint: 'Image affichée sur la carte Prestation 2 (/cars/vw.png)' },
+          { key: 'service_3_image', label: 'Photo Prestation 3 (Assistance)', hint: 'Image affichée sur la carte Prestation 3 (/cars/fabia.jpg)' },
+          { key: 'service_4_image', label: 'Photo Prestation 4 (Événements)', hint: 'Image affichée sur la carte Prestation 4 (/cars/fiat500.png)' },
         ],
       },
     ],
@@ -173,7 +173,7 @@ const SITE_PAGES: SitePage[] = [
         fields: [
           { key: 'about_badge', label: 'Badge de la page', type: 'text', placeholder: 'Notre Engagement' },
           { key: 'about_title', label: 'Titre principal', type: 'text', placeholder: 'Une agence de location humaine, à Alger.' },
-          { key: 'about_intro', label: 'Introduction de la marque', type: 'textarea', placeholder: "IZEM MOTORS est née d'un principe simple : louer un véhicule à Alger doit être clair, rapide et rassurant. Sans frais cachés ni mauvaise surprise." },
+          { key: 'about_intro', label: 'Introduction de la marque', type: 'textarea', placeholder: "Location voiture RDL est née d'un principe simple : louer un véhicule à Alger doit être clair, rapide et disponible à toute heure." },
           { key: 'about_story_h2', label: "Titre de l'histoire", type: 'text', placeholder: "La simplicité dès votre descente d'avion" },
           { key: 'about_story_p1', label: "Histoire de l'agence — §1", type: 'textarea', placeholder: 'Nous avons supprimé les tracas habituels : finies les attentes interminables, les modèles modifiés au dernier moment ou les cautions floues.' },
           { key: 'about_story_p2', label: 'Livraison aéroport — §2', type: 'textarea', placeholder: "Nous livrons et reprenons les véhicules directement à l'Aéroport d'Alger Houari Boumediene sans supplément." },
@@ -205,8 +205,8 @@ const SITE_PAGES: SitePage[] = [
         fields: [
           { key: 'reviews_badge', label: 'Badge de la page avis', type: 'text', placeholder: "Retours d'Expérience" },
           { key: 'reviews_title', label: 'Titre principal', type: 'text', placeholder: 'Avis de nos Clients' },
-          { key: 'reviews_subtitle', label: 'Sous-titre', type: 'textarea', placeholder: "Découvrez les retours d'expérience de conducteurs ayant loué un véhicule avec IZEM MOTORS." },
-          { key: 'reviews_rating', label: 'Note moyenne globale', type: 'text', placeholder: '5.0/5' },
+          { key: 'reviews_subtitle', label: 'Sous-titre', type: 'textarea', placeholder: "Note de 4,4/5 sur Google Maps (9 avis clients vérifiés)." },
+          { key: 'reviews_rating', label: 'Note moyenne globale', type: 'text', placeholder: '4.4/5' },
         ],
       },
     ],
@@ -249,7 +249,7 @@ const SITE_PAGES: SitePage[] = [
           { key: 'condition_1_title', label: 'Article 1 — Titre', type: 'text', placeholder: "1. Conditions d'Éligibilité du Conducteur" },
           { key: 'condition_1_text', label: 'Article 1 — Texte', type: 'textarea', placeholder: "Le locataire et tout conducteur autorisé doivent être âgés au minimum de 21 ans (23 ans pour les Berlines et SUV, 25 ans pour la catégorie Premium) et être titulaires d'un permis de conduire valide depuis au moins 1 à 3 ans selon la catégorie du véhicule loué." },
           { key: 'condition_2_title', label: 'Article 2 — Titre', type: 'text', placeholder: '2. Réservation & Confirmation' },
-          { key: 'condition_2_text', label: 'Article 2 — Texte', type: 'textarea', placeholder: "Toute demande effectuée via le site Internet constitue une pré-réservation sans paiement immédiat. La réservation ne devient définitive qu'après confirmation écrite émise par IZEM MOTORS par e-mail ou WhatsApp." },
+          { key: 'condition_2_text', label: 'Article 2 — Texte', type: 'textarea', placeholder: "Toute demande effectuée via le site Internet constitue une pré-réservation sans paiement immédiat. La réservation ne devient définitive qu'après confirmation écrite émise par Location voiture RDL par téléphone ou WhatsApp." },
           { key: 'condition_3_title', label: 'Article 3 — Titre', type: 'text', placeholder: '3. Caution & Règlement' },
           { key: 'condition_3_text', label: 'Article 3 — Texte', type: 'textarea', placeholder: "Une caution sous forme de chèque certifié, pré-autorisation de carte bancaire ou espèces est déposée au moment de la prise en charge du véhicule. Cette caution est intégralement restituée à la restitution du véhicule après constat contradictoire de l'état des lieux." },
           { key: 'condition_4_title', label: 'Article 4 — Titre', type: 'text', placeholder: '4. Utilisation du Véhicule' },
@@ -268,30 +268,30 @@ const SITE_PAGES: SitePage[] = [
         key: 'reseaux',
         label: 'Réseaux Sociaux & Canaux Directs',
         fields: [
-          { key: 'tiktok', label: 'TikTok — Identifiant officiel', type: 'text', placeholder: '@izem.motors', hint: "Compte officiel TikTok de l'agence" },
-          { key: 'tiktok_url', label: 'TikTok — Lien profil', type: 'url', placeholder: 'https://www.tiktok.com/@izem.motors/' },
-          { key: 'instagram_url', label: 'Instagram — Lien page', type: 'url', placeholder: 'https://www.instagram.com/izem_motors' },
-          { key: 'facebook_url', label: 'Facebook — Lien page', type: 'url', placeholder: 'https://www.facebook.com/profile.php?id=61593687483158' },
+          { key: 'tiktok', label: 'TikTok — Identifiant officiel', type: 'text', placeholder: '@location_voiture_rdl_dz', hint: "Compte officiel TikTok de l'agence" },
+          { key: 'tiktok_url', label: 'TikTok — Lien profil', type: 'url', placeholder: 'https://www.tiktok.com/@location_voiture_rdl_dz' },
+          { key: 'instagram_url', label: 'Instagram — Lien page', type: 'url', placeholder: 'https://www.instagram.com/location_voiture_rdl/' },
+          { key: 'facebook_url', label: 'Facebook — Lien page', type: 'url', placeholder: 'https://www.facebook.com' },
         ],
       },
       {
         key: 'footer',
         label: 'Pied de page & Identité',
         fields: [
-          { key: 'footer_tagline', label: 'Tagline du footer', type: 'text', placeholder: 'IZEM MOTORS · Location de véhicules à Alger et Aéroport Houari Boumediene' },
-          { key: 'footer_brand_desc', label: 'Description de marque', type: 'textarea', placeholder: 'Votre partenaire mobilité de confiance à Alger. Flotte récente, livraison aéroport gratuite et assistance continue 24/7.' },
+          { key: 'footer_tagline', label: 'Tagline du footer', type: 'text', placeholder: 'Location voiture RDL · Gué de Constantine & Aéroport Alger' },
+          { key: 'footer_brand_desc', label: 'Description de marque', type: 'textarea', placeholder: 'Votre agence de location de voitures H24 à Alger. Flotte récente, livraison aéroport gratuite et disponibilité 24h/24, 7j/7.' },
           { key: 'footer_notice', label: 'Mention réservation & règlement', type: 'text', placeholder: 'Zéro paiement en ligne requis · Règlement et caution effectués sur place lors de la prise en charge.' },
         ],
         imageFields: [
-          { key: 'logo_url', label: 'Logo officiel IZEM MOTORS', hint: "Logo affiché dans l'en-tête et le pied de page (/images/izem-emblem.png)" },
+          { key: 'logo_url', label: 'Logo officiel Location voiture RDL', hint: "Logo affiché dans l'en-tête et le pied de page (/images/rdl-logo.png)" },
         ],
       },
       {
         key: 'seo',
         label: 'Référencement Google & Partage Social',
         fields: [
-          { key: 'meta_title', label: 'Titre Google (Meta Title)', type: 'text', placeholder: 'IZEM MOTORS | Location de Voiture Alger & Aéroport Houari Boumediene', hint: 'Idéalement 50 à 65 caractères' },
-          { key: 'meta_description', label: 'Description Google (Meta Description)', type: 'textarea', placeholder: "Location de voitures récentes à Alger avec IZEM MOTORS. Livraison gratuite Aéroport d'Alger 24/7, assurance tous risques et réservation sans prépaiement.", hint: 'Idéalement 140 à 160 caractères' },
+          { key: 'meta_title', label: 'Titre Google (Meta Title)', type: 'text', placeholder: 'Location voiture RDL | Location de voitures Alger & Aéroport 24h/24', hint: 'Idéalement 50 à 65 caractères' },
+          { key: 'meta_description', label: 'Description Google (Meta Description)', type: 'textarea', placeholder: "Location de voitures récentes à Alger (Gué de Constantine) avec Location voiture RDL. Livraison gratuite Aéroport d'Alger 24h/24 et 7j/7.", hint: 'Idéalement 140 à 160 caractères' },
         ],
         imageFields: [
           { key: 'og_image', label: 'Image de partage réseaux sociaux (Open Graph)', hint: 'Format 1200×630 px pour les aperçus WhatsApp, Facebook (/images/hero-fleet-poster.jpg)' },
@@ -471,7 +471,7 @@ function ImageFieldBox({
             </>
           ) : (
             <>
-              <Upload className="w-3.5 h-3.5 text-[#38BDF8]" />
+              <Upload className="w-3.5 h-3.5 text-[#FF4D4D]" />
               {hasImage ? "Remplacer l'image" : "Téléverser depuis l'appareil"}
             </>
           )}
@@ -539,8 +539,10 @@ export default function AdminWebsiteInfoPage() {
   const loadConfig = useCallback(async () => {
     // 1. Instant local cache for seamless refresh without flicker
     try {
+      localStorage.removeItem('dzrent_site_config_v2')
+      localStorage.removeItem('dzrent_site_config')
       const cached = typeof window !== 'undefined'
-        ? (localStorage.getItem('dzrent_site_config_v2') || localStorage.getItem('dzrent_site_config'))
+        ? localStorage.getItem('rdl_site_config_v2')
         : null
       if (cached) {
         setData(prev => ({ ...prev, ...JSON.parse(cached) }))
@@ -554,8 +556,7 @@ export default function AdminWebsiteInfoPage() {
         const merged = { ...DEFAULT_SITE_CONFIG, ...cfg }
         setData(merged)
         try {
-          localStorage.setItem('dzrent_site_config_v2', JSON.stringify(merged))
-          localStorage.setItem('dzrent_site_config', JSON.stringify(merged))
+          localStorage.setItem('rdl_site_config_v2', JSON.stringify(merged))
         } catch {}
       }
     } catch {
@@ -581,8 +582,7 @@ export default function AdminWebsiteInfoPage() {
       if (json.config) {
         setData(prev => ({ ...prev, ...json.config }))
         try {
-          localStorage.setItem('dzrent_site_config_v2', JSON.stringify(json.config))
-          localStorage.setItem('dzrent_site_config', JSON.stringify(json.config))
+          localStorage.setItem('rdl_site_config_v2', JSON.stringify(json.config))
         } catch {}
       }
 
@@ -619,8 +619,7 @@ export default function AdminWebsiteInfoPage() {
 
       // 2. Persist to local caches immediately
       try {
-        localStorage.setItem('dzrent_site_config_v2', JSON.stringify(updatedData))
-        localStorage.setItem('dzrent_site_config', JSON.stringify(updatedData))
+        localStorage.setItem('rdl_site_config_v2', JSON.stringify(updatedData))
       } catch {}
 
       // 3. Auto-save to Supabase Storage backend in background
@@ -967,8 +966,7 @@ export default function AdminWebsiteInfoPage() {
                         const updated = { ...data, [imgField.key]: '' }
                         setData(updated)
                         try {
-                          localStorage.setItem('dzrent_site_config_v2', JSON.stringify(updated))
-                          localStorage.setItem('dzrent_site_config', JSON.stringify(updated))
+                          localStorage.setItem('rdl_site_config_v2', JSON.stringify(updated))
                         } catch {}
                         fetch('/api/admin/site-config', {
                           method: 'PUT',
@@ -1353,7 +1351,7 @@ function ReviewsAccordionManager({
       }
       newList.forEach((r, idx) => {
         next[`review_${idx + 1}_author`] = r.author
-        next[`review_${idx + 1}_vehicle`] = r.vehicle
+        next[`review_${idx + 1}_vehicle`] = r.vehicle || ''
         next[`review_${idx + 1}_text`] = r.text
       })
       return next
@@ -1469,7 +1467,7 @@ function ReviewsAccordionManager({
                   ))}
                 </div>
                 <span className="px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-50 text-amber-900 border border-amber-200">
-                  5,0 / 5
+                  4,4 / 5
                 </span>
               </div>
               <p className="text-xs text-slate-500 font-normal m-0 truncate">
@@ -1535,7 +1533,7 @@ function ReviewsAccordionManager({
                           Gestion des Avis Clients
                         </h2>
                         <span className="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-50 text-amber-900 border border-amber-200/80">
-                          {reviews.length} avis · 5,0/5 ★
+                          {reviews.length} avis · 4,4/5 ★
                         </span>
                       </div>
                       <p className="text-xs text-slate-500 font-normal m-0 truncate">

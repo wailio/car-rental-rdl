@@ -65,8 +65,8 @@ export function FAQSection() {
               fontWeight: 700,
               letterSpacing: "0.06em",
               textTransform: "uppercase",
-              background: "rgba(11, 117, 132, 0.08)",
-              color: "#0B7584",
+              background: "rgba(252, 0, 1, 0.08)",
+              color: "#FC0001",
               fontFamily: SF,
             }}
           >
@@ -155,13 +155,13 @@ export function FAQSection() {
                 style={{
                   borderRadius: 16,
                   border: isExpanded
-                    ? "1px solid rgba(11, 117, 132, 0.38)"
+                    ? "1px solid rgba(252, 0, 1, 0.38)"
                     : "1px solid #E2E8F0",
                   background: isExpanded
                     ? "linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%)"
                     : "linear-gradient(180deg, #F8FAFC 0%, #F1F5F9 100%)",
                   boxShadow: isExpanded
-                    ? "0 18px 36px -8px rgba(15, 23, 42, 0.10), 0 6px 18px -2px rgba(11, 117, 132, 0.14), 0 1px 3px rgba(0, 0, 0, 0.04)"
+                    ? "0 18px 36px -8px rgba(15, 23, 42, 0.10), 0 6px 18px -2px rgba(252, 0, 1, 0.14), 0 1px 3px rgba(0, 0, 0, 0.04)"
                     : "0 4px 16px -2px rgba(15, 23, 42, 0.04), 0 1px 3px rgba(0, 0, 0, 0.02)",
                   transform: isExpanded ? "translateY(-3px) scale(1.008)" : "translateY(0) scale(1)",
                   overflow: "hidden",
@@ -181,7 +181,7 @@ export function FAQSection() {
                     right: "15%",
                     height: 1,
                     background: isExpanded
-                      ? "linear-gradient(90deg, transparent 0%, rgba(11, 117, 132, 0.35) 50%, transparent 100%)"
+                      ? "linear-gradient(90deg, transparent 0%, rgba(252, 0, 1, 0.35) 50%, transparent 100%)"
                       : "linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.8) 50%, transparent 100%)",
                     transition: "background 0.25s ease",
                   }}
@@ -220,8 +220,8 @@ export function FAQSection() {
                           width: 5,
                           height: 5,
                           borderRadius: "50%",
-                          background: "#0B7584",
-                          boxShadow: isExpanded ? "0 0 4px rgba(11, 117, 132, 0.45)" : "none",
+                          background: "#FC0001",
+                          boxShadow: isExpanded ? "0 0 4px rgba(252, 0, 1, 0.45)" : "none",
                           flexShrink: 0,
                           transition: "box-shadow 0.2s ease",
                         }}
@@ -263,14 +263,14 @@ export function FAQSection() {
                       justifyContent: "center",
                       flexShrink: 0,
                       background: isExpanded
-                        ? "linear-gradient(135deg, #158C9B 0%, #0B7584 100%)"
+                        ? "linear-gradient(135deg, #FF2E2F 0%, #FC0001 100%)"
                         : "#FFFFFF",
                       border: isExpanded
-                        ? "1px solid #0B7584"
+                        ? "1px solid #FC0001"
                         : "1px solid #E2E8F0",
                       color: isExpanded ? "white" : "#64748B",
                       boxShadow: isExpanded
-                        ? "0 3px 10px rgba(11, 117, 132, 0.25)"
+                        ? "0 3px 10px rgba(252, 0, 1, 0.25)"
                         : "0 1px 2px rgba(0, 0, 0, 0.04)",
                       transform: isExpanded ? "rotate(180deg)" : "rotate(0deg)",
                       transition: "all 0.26s cubic-bezier(0.16, 1, 0.3, 1)",
@@ -329,17 +329,17 @@ export function FAQSection() {
                       width: "100%",
                       height: "100%",
                       filter: isExpanded
-                        ? "drop-shadow(0 -1px 2px rgba(11, 117, 132, 0.4))"
+                        ? "drop-shadow(0 -1px 2px rgba(252, 0, 1, 0.4))"
                         : "none",
                     }}
                   >
                     <defs>
                       <linearGradient id={`faq-laser-${i}`} x1="0%" y1="0%" x2="100%" y2="0%">
-                        <stop offset="0%" stopColor="#0B7584" stopOpacity="0" />
-                        <stop offset="20%" stopColor="#085A66" stopOpacity="0.8" />
-                        <stop offset="50%" stopColor="#128795" stopOpacity="0.95" />
-                        <stop offset="80%" stopColor="#085A66" stopOpacity="0.8" />
-                        <stop offset="100%" stopColor="#0B7584" stopOpacity="0" />
+                        <stop offset="0%" stopColor="#FC0001" stopOpacity="0" />
+                        <stop offset="20%" stopColor="#D40001" stopOpacity="0.8" />
+                        <stop offset="50%" stopColor="#FF2E2F" stopOpacity="0.95" />
+                        <stop offset="80%" stopColor="#D40001" stopOpacity="0.8" />
+                        <stop offset="100%" stopColor="#FC0001" stopOpacity="0" />
                       </linearGradient>
                     </defs>
                     <path d="M 0 2 Q 50 0 100 2 Q 50 4 0 2 Z" fill={`url(#faq-laser-${i})`} />

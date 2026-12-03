@@ -407,9 +407,9 @@ export default function ComponentsLabPage() {
         {/* ── FLEET CARDS ──────────────────────────────────────────────────── */}
         {section("Carte Véhicule — Ticket", (
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(260px, 1fr))", gap: "1rem" }}>
-            <FleetCard name="Golf 7" brand="Volkswagen" price="3 500" available={true} />
-            <FleetCard name="Picanto" brand="Kia" price="2 200" available={true} />
-            <FleetCard name="T-Cross" brand="Volkswagen" price="17 000" available={true} />
+            <FleetCard name="Duster 2024+" brand="Dacia" price="8 000" available={true} />
+            <FleetCard name="Fiat 500" brand="Fiat" price="6 500" available={true} />
+            <FleetCard name="T-Cross" brand="Volkswagen" price="10 000" available={true} />
           </div>
         ))}
 
@@ -527,7 +527,7 @@ export default function ComponentsLabPage() {
               { name: "--ivory", value: "#F4EFE6" },
               { name: "--ivory-dim", value: "#B5B0A5" },
               { name: "--ivory-mute", value: "#8B8A86" },
-              { name: "--gold", value: "#0B7584" },
+              { name: "--gold", value: "#FC0001" },
               { name: "--gold-hi", value: "#E6CD96" },
               { name: "--gold-lo", value: "#8E7544" },
               { name: "--headlight", value: "#FFF1D0" },

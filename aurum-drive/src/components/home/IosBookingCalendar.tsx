@@ -130,7 +130,7 @@ export function IosBookingCalendar({
       {/* ── 1. Top Month Navigation ── */}
       <div className="flex items-center justify-between pb-3 mb-2 border-b border-white/10">
         <div className="flex items-center gap-2">
-          <CalendarIcon size={14} className="text-[#0B7584]" />
+          <CalendarIcon size={14} className="text-[#FC0001]" />
           <h4 className="text-[14px] font-bold tracking-tight text-white m-0">
             {MONTH_NAMES_FR[currentMonth]} {currentYear}
           </h4>
@@ -194,11 +194,11 @@ export function IosBookingCalendar({
               onClick={() => handleSelectDay(dayNumber)}
               className={`h-8 w-8 sm:h-9 sm:w-9 mx-auto rounded-full flex items-center justify-center text-[12px] font-medium transition-all duration-150 cursor-pointer ${
                 isSelected
-                  ? 'bg-[#0B7584] text-white font-bold shadow-md shadow-[#0B7584]/40 scale-105'
+                  ? 'bg-[#FC0001] text-white font-bold shadow-md shadow-[#FC0001]/40 scale-105'
                   : isPast
                   ? 'text-white/20 cursor-not-allowed'
                   : isCurrentToday
-                  ? 'text-[#0B7584] border border-[#0B7584]/50 hover:bg-white/10 font-bold'
+                  ? 'text-[#FC0001] border border-[#FC0001]/50 hover:bg-white/10 font-bold'
                   : 'text-white/85 hover:bg-white/10 hover:text-white'
               }`}
             >
@@ -211,7 +211,7 @@ export function IosBookingCalendar({
       {/* ── 4. Pickup Time Selector (iOS Segmented Pills) ── */}
       <div className="pt-2.5 pb-3 border-t border-white/10">
         <div className="flex items-center gap-1.5 mb-2">
-          <Clock size={12} className="text-[#0B7584]" />
+          <Clock size={12} className="text-[#FC0001]" />
           <span className="text-[11px] font-semibold text-white/70 tracking-tight">
             Heure estimée de prise en charge
           </span>
@@ -226,7 +226,7 @@ export function IosBookingCalendar({
                 onClick={() => setActiveTimeStr(t)}
                 className={`py-1.5 rounded-lg text-[11px] font-semibold transition-all duration-150 cursor-pointer ${
                   isTimeSelected
-                    ? 'bg-[#0B7584] text-white shadow-sm'
+                    ? 'bg-[#FC0001] text-white shadow-sm'
                     : 'bg-white/5 hover:bg-white/10 text-white/75 border border-white/10'
                 }`}
               >
@@ -249,7 +249,7 @@ export function IosBookingCalendar({
         <button
           type="button"
           onClick={handleConfirm}
-          className="flex-[2] py-2 rounded-xl bg-[#0B7584] hover:bg-[#0c8697] text-white text-xs font-bold transition-all shadow-md shadow-[#0B7584]/30 active:scale-[0.98] flex items-center justify-center gap-1.5 cursor-pointer"
+          className="flex-[2] py-2 rounded-xl bg-[#FC0001] hover:bg-[#E00001] text-white text-xs font-bold transition-all shadow-md shadow-[#FC0001]/30 active:scale-[0.98] flex items-center justify-center gap-1.5 cursor-pointer"
         >
           <Check size={13} strokeWidth={2.5} />
           <span>Confirmer</span>

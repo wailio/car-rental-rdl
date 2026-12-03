@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState, use } from 'react'
 import Link from 'next/link'
-import { INITIAL_LIVE_FLEET, LiveRentalVehicle } from '@/lib/fleet-state'
+import { INITIAL_LIVE_FLEET, FLEET_STORAGE_KEY, LiveRentalVehicle } from '@/lib/fleet-state'
 import { CustomerAppView } from '@/components/client/CustomerAppView'
 import { Car } from 'lucide-react'
 
@@ -25,7 +25,7 @@ export default function CustomerCarInterfacePage({
 
     const syncCarData = () => {
       try {
-        const raw = localStorage.getItem('izem_live_fleet')
+        const raw = localStorage.getItem(FLEET_STORAGE_KEY)
         if (raw) {
           const fleet: LiveRentalVehicle[] = JSON.parse(raw)
           const found = fleet.find((c) => c.id === carId)
@@ -63,7 +63,7 @@ export default function CustomerCarInterfacePage({
           <Car className="w-10 h-10 text-slate-400 mx-auto mb-3" />
           <h2 className="text-xl font-bold mb-1">Véhicule introuvable</h2>
           <p className="text-sm text-slate-500 mb-4">Ce QR code ne correspond à aucun véhicule de la flotte.</p>
-          <Link href="/" className="text-xs text-[#0D6D70] font-bold underline">
+          <Link href="/" className="text-xs text-[#D40001] font-bold underline">
             Retour à l&apos;accueil
           </Link>
         </div>

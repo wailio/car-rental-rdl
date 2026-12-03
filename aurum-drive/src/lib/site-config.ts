@@ -2,7 +2,7 @@ import { REVIEWS_DATA } from '@/content/reviews-data';
 export interface ReviewItem {
   id: string
   author: string
-  vehicle: string
+  vehicle?: string
   rating: number
   date?: string
   text: string
@@ -129,25 +129,25 @@ export const DEFAULT_REVIEWS: ReviewItem[] = REVIEWS_DATA;
 
 export const DEFAULT_SITE_CONFIG: SiteConfig = {
   // ── 1. Contact & Agence (/contact) ──────────────────────────────────────────
-  phone: '0555 33 33 16',
-  phone_alt: '0561 84 11 58',
-  whatsapp: '213555333316',
-  email: 'izemmotors@gmail.com',
-  address: "Aéroport d'Alger Houari Boumediene (Terminal 1, Ouest & Agence Alger)",
-  airport_terminal: 'Terminal 1 (National) & Terminal 4 (Ouest International)',
-  hours: '7j/7, 24h/24 pour les arrivées aéroport · Lun–Sam 08h00–19h00',
-  maps_embed_url: 'https://maps.google.com/?q=Aeroport+d+Alger+Houari+Boumediene',
-  contact_bg_image: '/images/bbg.jpg',
+  phone: '0556 58 43 07',
+  phone_alt: '',
+  whatsapp: '213556584307',
+  email: '',
+  address: "Gué de Constantine, Alger · Livraison Aéroport d'Alger",
+  airport_terminal: 'Aéroport Houari Boumediene (Livraison gratuite H24)',
+  hours: 'Ouvert 24h/24, 7j/7',
+  maps_embed_url: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51179.32261030744!2d3.0091378486328146!3d36.70556220000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128fad0079786853%3A0x6b258bc6e12e593e!2sLocation%20voiture%20RDL!5e0!3m2!1sfr!2sdz!4v1796150526053!5m2!1sfr!2sdz',
+  contact_bg_image: '/images/hero-fleet-poster.jpg',
   contact_client_image: '/images/contact-us-image.jpg',
 
   // ── 2. Accueil & Hero (/) ───────────────────────────────────────────────────
   hero_eyebrow: "Prise en charge à l'Aéroport d'Alger",
   hero_heading: 'Louez le véhicule idéal pour chaque trajet à Alger',
-  hero_subtitle: "Trouvez la voiture idéale pour chaque trajet parmi notre sélection de véhicules récents et parfaitement entretenus. Livraison gratuite à l'Aéroport d'Alger, assistance 24h/24, assurance tous risques et sans paiement en ligne préalable.",
+  hero_subtitle: "Trouvez la voiture idéale pour chaque trajet parmi notre sélection de véhicules récents et parfaitement entretenus. Livraison gratuite à l'Aéroport d'Alger, disponibilité 24h/24 et 7j/7, et réservation sans paiement en ligne préalable.",
   hero_cta: 'Réserver un véhicule',
   hero_cta_secondary: 'Voir la flotte',
   hero_booking_title: 'Besoin de louer un véhicule ?',
-  promo_bar: "Livraison & retour gratuits à l'aéroport · Assistance 24h/24, 7j/7 · Assurance tous risques · Zéro frais cachés",
+  promo_bar: "Livraison & retour gratuits à l'aéroport · Ouvert 24h/24, 7j/7 · Gué de Constantine, Alger · Zéro frais cachés",
   reassurance_badge: 'Sélectionnez vos dates pour afficher les disponibilités exactes et les tarifs dégressifs. Sans paiement en ligne.',
 
   // ── 3. Flotte & Catalogue (/vehicules) ──────────────────────────────────────
@@ -160,50 +160,59 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
   service_1_title: "Livraison & retour à l'Aéroport d'Alger",
   service_1_tagline: "Vos clés vous attendent à l'arrivée au terminal.",
   service_1_desc: "Finie l'attente après le vol. Dès votre sortie du terminal de l'Aéroport Houari Boumediene, notre équipe vous remet le véhicule réservé avec les papiers prêts. Au retour, nous récupérons la voiture au même endroit. Service gratuit 24h/24 et 7j/7.",
-  service_1_image: '/cars/audi-a3-sportback.jpg',
+  service_1_image: '/cars/duster.jpg',
 
   service_2_title: 'Location courte, moyenne et longue durée',
   service_2_tagline: 'Des formules souples avec tarifs dégressifs transparents.',
   service_2_desc: 'Que vous restiez quelques jours pour affaires ou plusieurs semaines en famille, profitez de tarifs dégressifs clairs. Pas de frais cachés, un kilométrage adapté et une transparence totale sur le dépôt de garantie.',
-  service_2_image: '/cars/volkswagen-t-cross.jpg',
+  service_2_image: '/cars/vw.png',
 
-  service_3_title: 'Assistance routière 24h/24 et 7j/7',
-  service_3_tagline: 'Une équipe locale joignable à tout moment.',
-  service_3_desc: "Parce qu'un imprévu peut arriver sur la route, notre assistance téléphonique et WhatsApp reste active 24h/24 et 7j/7. Nous coordonnons rapidement l'aide nécessaire pour que vous puissiez poursuivre votre trajet sereinement.",
-  service_3_image: '/cars/geely-coolray.jpg',
+  service_3_title: 'Disponibilité & assistance 24h/24 et 7j/7',
+  service_3_tagline: 'Une équipe locale joignable à toute heure, même de nuit.',
+  service_3_desc: "Parce que vos vols arrivent ou repartent à toute heure, notre agence à Gué de Constantine et notre ligne WhatsApp restent disponibles 24h/24 et 7j/7 pour la remise, la restitution et l'assistance.",
+  service_3_image: '/cars/fabia.jpg',
 
-  service_4_title: 'Véhicules pour événements et déplacements familiaux',
+  service_4_title: 'Véhicules pour événements, mariages et séjours',
   service_4_tagline: 'Des voitures impeccables pour vos moments importants.',
-  service_4_desc: 'Nos SUV et berlines récents sont minutieusement nettoyés et contrôlés pour vos fêtes de famille, cortèges ou rendez-vous importants. Contactez-nous pour réserver les modèles de votre choix.',
-  service_4_image: '/cars/mg-7.png',
+  service_4_desc: 'Nos SUV, citadines et berlines récents sont minutieusement nettoyés et contrôlés pour vos mariages, cortèges, sorties en famille ou rendez-vous professionnels. Contactez-nous pour réserver.',
+  service_4_image: '/cars/fiat500.png',
 
   // ── 5. À Propos (/a-propos) ─────────────────────────────────────────────────
   about_badge: 'Notre Engagement',
   about_title: 'Une agence de location humaine, à Alger.',
-  about_intro: "IZEM MOTORS est née d'un principe simple : louer un véhicule à Alger doit être clair, rapide et rassurant. Sans frais cachés ni mauvaise surprise.",
+  about_intro: "Location voiture RDL est née d'un principe simple : louer un véhicule à Alger doit être clair, rapide et disponible à toute heure. Sans frais cachés ni mauvaise surprise.",
   about_story_h2: "La simplicité dès votre descente d'avion",
-  about_story_p1: "Nous avons supprimé les tracas habituels : finies les attentes interminables, les modèles modifiés au dernier moment ou les cautions floues. Chez IZEM MOTORS, vous conduisez le modèle que vous avez réservé, aux conditions convenues.",
-  about_story_p2: "Nous livrons et reprenons les véhicules directement à l'Aéroport d'Alger Houari Boumediene sans supplément. Notre équipe est sur place 7j/7 pour vous remettre les clés dès votre atterrissage.",
-  about_image: '/images/wee.png',
-  stats_vehicles: '17',
+  about_story_p1: "Nous avons supprimé les tracas habituels : finies les attentes interminables, les horaires contraignants ou les mauvaises surprises. Chez Location voiture RDL, notre équipe reste disponible 24h/24 et 7j/7 pour s'adapter à votre vol.",
+  about_story_p2: "Basés à Gué de Constantine à Alger, nous livrons et reprenons les véhicules directement à l'Aéroport d'Alger Houari Boumediene gratuitement et sans supplément.",
+  about_image: '/images/hero-fleet-poster.jpg',
+  stats_vehicles: '7',
   stats_assistance: '24h/24',
   stats_delivery: '100%',
 
   // ── 6. Avis Clients (/avis) ─────────────────────────────────────────────────
   reviews_badge: 'Avis Vérifiés Google',
   reviews_title: 'Avis de nos Clients',
-  reviews_subtitle: '70 avis clients vérifiés sur Google Maps avec une note parfaite de 5,0/5.',
-  reviews_rating: '5.0/5',
+  reviews_subtitle: 'Note de 4,4/5 sur Google Maps (9 avis clients vérifiés).',
+  reviews_rating: '4.4/5',
   reviews_items_json: JSON.stringify(DEFAULT_REVIEWS),
-  review_1_author: 'Abderrahim ZEMMOUR',
-  review_1_vehicle: 'Volkswagen T-Cross',
-  review_1_text: "Très bonne expérience ! Service sérieux, voiture propre et en très bon état. Équipe sympathique et professionnelle. Merci pour votre accueil et votre confiance, je recommande à 100% !",
-  review_2_author: 'Chimene',
-  review_2_vehicle: 'Geely Coolray',
-  review_2_text: "Très bonne expérience chez Izem motors. Service rapide et efficace je recommande fortement !! Les voitures sont parfaites et le personnel super gentil et professionnel. Je suis très satisfaite de la voiture j’ai pu renouveler pleins de fois mon contrat de location grâce a leur réactivité . Merci bcp !!",
-  review_3_author: 'Nadia Bouzid',
-  review_3_vehicle: 'Audi A3 Sportback',
-  review_3_text: "Je suis très satisfaite de cette location. Tout s’est très bien passé du début à la fin. Le véhicule était propre, confortable, en très bon état et parfaitement conforme à la description. La prise en charge s’est déroulée avec ponctualité et courtoisie.",
+  review_1_author: 'Houssam Boumghar',
+  review_1_vehicle: 'Service H24',
+  review_1_text: "J'ai loué une voiture et je l'ai rendue à 3h du matin : le loueur s'est montré très disponible et s'est adapté à mon horaire sans aucun souci. Très professionnel, sérieux et de confiance. Je recommande vivement, et je reviendrai sans hésiter.",
+  review_2_author: 'Kahina hmc',
+  review_2_vehicle: 'Location Alger',
+  review_2_text: "Service rapide et efficace les prix sont raisonnables.",
+  review_3_author: 'Assia bourib',
+  review_3_vehicle: 'Location Alger',
+  review_3_text: "Un excellent service, une voiture propre et en très bon état, et une équipe professionnelle et accueillante. Merci pour votre sérieux et votre gentillesse.",
+  review_4_author: 'Cannon Dz',
+  review_4_vehicle: 'Location Alger',
+  review_4_text: "Excellent service, good price, easy and car available.",
+  review_5_author: 'Mohamed Nas mellah',
+  review_5_vehicle: 'Location Alger',
+  review_5_text: "Rabi barek service rapide les prix machalh rebi yawf9kom bonne continuation nnsahkom tt3mlo m3hom.",
+  review_6_author: 'Mohamed Mansori',
+  review_6_vehicle: 'Location Alger',
+  review_6_text: "alh ya rk mo3mla",
 
   // ── 7. Centre d'Aide & FAQ (/faq) ───────────────────────────────────────────
   faq_badge: "Centre d'Aide & FAQ",
@@ -222,28 +231,28 @@ export const DEFAULT_SITE_CONFIG: SiteConfig = {
   condition_1_title: "1. Conditions d'Éligibilité du Conducteur",
   condition_1_text: "Le locataire et tout conducteur autorisé doivent être âgés au minimum de 21 ans (23 ans pour les Berlines et SUV, 25 ans pour la catégorie Premium) et être titulaires d'un permis de conduire valide depuis au moins 1 à 3 ans selon la catégorie du véhicule loué.",
   condition_2_title: '2. Réservation & Confirmation',
-  condition_2_text: 'Toute demande effectuée via le site Internet constitue une pré-réservation sans paiement immédiat. La réservation ne devient définitive qu\'après confirmation écrite émise par IZEM MOTORS par e-mail ou WhatsApp.',
+  condition_2_text: 'Toute demande effectuée via le site Internet constitue une pré-réservation sans paiement immédiat. La réservation ne devient définitive qu\'après confirmation écrite émise par Location voiture RDL par téléphone ou WhatsApp.',
   condition_3_title: '3. Caution & Règlement',
   condition_3_text: "Une caution sous forme de chèque certifié, pré-autorisation de carte bancaire ou espèces est déposée au moment de la prise en charge du véhicule. Cette caution est intégralement restituée à la restitution du véhicule après constat contradictoire de l'état des lieux.",
   condition_4_title: '4. Utilisation du Véhicule',
   condition_4_text: 'Le véhicule doit être conduit sur les voies carrossables autorisées et dans le strict respect du Code de la Route en vigueur en République Algérienne Démocratique et Populaire.',
 
   // ── 9. Pied de page, Réseaux Sociaux & SEO ──────────────────────────────────
-  tiktok: '@izem.motors',
-  tiktok_url: 'https://www.tiktok.com/@izem.motors/',
-  instagram_url: 'https://www.instagram.com/dz_rent_car/',
-  facebook_url: 'https://www.facebook.com/people/Dz-rent-car/100069505853486/',
-  footer_tagline: 'IZEM MOTORS · Location de véhicules à Alger et Aéroport Houari Boumediene',
-  footer_brand_desc: 'Votre partenaire mobilité de confiance à Alger. Flotte récente, livraison aéroport gratuite et assistance continue 24/7.',
+  tiktok: '@location_voiture_rdl_dz',
+  tiktok_url: 'https://www.tiktok.com/@location_voiture_rdl_dz',
+  instagram_url: 'https://www.instagram.com/location_voiture_rdl/',
+  facebook_url: 'https://www.facebook.com',
+  footer_tagline: 'Location voiture RDL · Alger (Gué de Constantine) & Aéroport Houari Boumediene',
+  footer_brand_desc: 'Votre agence de location de voitures H24 à Alger. Véhicules récents, livraison gratuite à l’aéroport et assistance 24h/24, 7j/7.',
   footer_notice: 'Zéro paiement en ligne requis · Règlement et caution effectués sur place lors de la prise en charge.',
-  logo_url: '/images/izem-emblem.png',
-  meta_title: 'IZEM MOTORS | Location de voitures Aeroport Alger & Aéroport Houari Boumediene',
-  meta_description: "Location de voitures récentes à Alger avec IZEM MOTORS. Livraison gratuite Aéroport d'Alger 24/7, assurance tous risques et réservation sans prépaiement.",
+  logo_url: '/images/rdl-logo.png',
+  meta_title: 'Location voiture RDL | Location de voitures Alger & Aéroport 24h/24',
+  meta_description: "Location de voitures récentes à Alger (Gué de Constantine) avec Location voiture RDL. Livraison gratuite Aéroport d'Alger 24h/24 et 7j/7, réservation sans prépaiement.",
   og_image: '/images/hero-fleet-poster.jpg',
 }
 
 export const PUBLIC_SITE_CONFIG_STORAGE_URL =
-  'https://vhzgasepkcdhnpcinntb.supabase.co/storage/v1/object/public/products/site-config.json'
+  'https://vhzgasepkcdhnpcinntb.supabase.co/storage/v1/object/public/products/rdl-site-config.json'
 
 export function parseReviews(config?: Partial<SiteConfig>): ReviewItem[] {
   if (config?.reviews_items_json) {

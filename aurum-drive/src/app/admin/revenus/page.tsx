@@ -24,19 +24,19 @@ interface SaleRow {
 const SEED_PAYMENTS: SaleRow[] = [
   {
     id: 'pay-01',
-    amount: 44000,
+    amount: 24000,
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 3).toISOString(), // 3 hours ago
     customer_name: 'Karim Benali',
     phone: '0550 12 34 56',
-    vehicle_name: 'Audi A3 Sportback',
+    vehicle_name: 'Dacia Duster 2024+',
     pickup_date: '18 oct. 2026',
-    return_date: '20 oct. 2026',
+    return_date: '21 oct. 2026',
     booking_time: '14:20',
     status: 'paid',
   },
   {
     id: 'pay-02',
-    amount: 51000,
+    amount: 30000,
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 18).toISOString(), // yesterday
     customer_name: 'Yacine Mansouri',
     phone: '0661 88 92 14',
@@ -48,11 +48,11 @@ const SEED_PAYMENTS: SaleRow[] = [
   },
   {
     id: 'pay-03',
-    amount: 60000,
+    amount: 28000,
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 36).toISOString(), // 2 days ago
     customer_name: 'Amine Zerrouk',
     phone: '0662 33 44 55',
-    vehicle_name: 'Geely Coolray Sport',
+    vehicle_name: 'SEAT Ibiza',
     pickup_date: '20 oct. 2026',
     return_date: '24 oct. 2026',
     booking_time: '17:10',
@@ -60,11 +60,11 @@ const SEED_PAYMENTS: SaleRow[] = [
   },
   {
     id: 'pay-04',
-    amount: 31500,
+    amount: 21000,
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 60).toISOString(), // 3 days ago
     customer_name: 'Farid Khelifi',
     phone: '0770 45 67 89',
-    vehicle_name: 'MG 5 Berline',
+    vehicle_name: 'Skoda Fabia',
     pickup_date: '17 oct. 2026',
     return_date: '20 oct. 2026',
     booking_time: '09:30',
@@ -72,7 +72,7 @@ const SEED_PAYMENTS: SaleRow[] = [
   },
   {
     id: 'pay-05',
-    amount: 51000,
+    amount: 30000,
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 96).toISOString(), // 4 days ago
     customer_name: 'Sofiane Kaci',
     phone: '0560 11 22 33',
@@ -84,11 +84,11 @@ const SEED_PAYMENTS: SaleRow[] = [
   },
   {
     id: 'pay-06',
-    amount: 88000,
+    amount: 32000,
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 150).toISOString(), // 6 days ago
     customer_name: 'Dr. Amina Dahmani',
     phone: '0771 99 88 77',
-    vehicle_name: 'Audi A3 Sportback',
+    vehicle_name: 'Dacia Duster 2024+',
     pickup_date: '23 oct. 2026',
     return_date: '27 oct. 2026',
     booking_time: '16:00',
@@ -96,11 +96,11 @@ const SEED_PAYMENTS: SaleRow[] = [
   },
   {
     id: 'pay-07',
-    amount: 42000,
+    amount: 30000,
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 240).toISOString(), // 10 days ago
     customer_name: 'Mourad Belkacem',
     phone: '0552 44 66 88',
-    vehicle_name: 'MG 5 Berline',
+    vehicle_name: 'Fiat Tipo',
     pickup_date: '24 oct. 2026',
     return_date: '28 oct. 2026',
     booking_time: '13:50',
@@ -108,11 +108,11 @@ const SEED_PAYMENTS: SaleRow[] = [
   },
   {
     id: 'pay-08',
-    amount: 25500,
+    amount: 19500,
     created_at: new Date(Date.now() - 1000 * 60 * 60 * 360).toISOString(), // 15 days ago
     customer_name: 'Samir Meziane',
     phone: '0663 55 77 99',
-    vehicle_name: 'Geely GX3 Pro',
+    vehicle_name: 'Fiat 500',
     pickup_date: '26 oct. 2026',
     return_date: '29 oct. 2026',
     booking_time: '18:30',
@@ -277,8 +277,8 @@ export default function RevenusPage() {
         <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
           <Link href="/admin/dashboard" style={{
             display: 'flex', alignItems: 'center', gap: 6,
-            fontSize: 12.5, color: '#0B7584', fontWeight: 600, textDecoration: 'none',
-            background: 'rgba(11, 117, 132, 0.08)',
+            fontSize: 12.5, color: '#FC0001', fontWeight: 600, textDecoration: 'none',
+            background: 'rgba(252, 0, 1, 0.08)',
             padding: '5px 12px',
             borderRadius: 99,
             transition: 'background 0.15s ease',

@@ -122,8 +122,8 @@ function FleetContent() {
         <div className="mb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
             <div className="flex items-center gap-2 mb-1.5">
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#0B7584]/10 text-[#0B7584] border border-[#0B7584]/25">
-                <Sparkles className="w-3 h-3 text-[#0B7584]" />
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider bg-[#FC0001]/10 text-[#FC0001] border border-[#FC0001]/25">
+                <Sparkles className="w-3 h-3 text-[#FC0001]" />
                 Catalogue officiel
               </span>
               <span className="text-xs text-slate-500 font-medium">· Alger & Aéroport</span>
@@ -151,10 +151,10 @@ function FleetContent() {
               className="lg:hidden flex items-center gap-1.5 px-4 py-2 text-xs font-bold rounded-xl bg-slate-900 text-white shadow-sm hover:bg-slate-800 transition-colors"
               aria-label="Ouvrir les filtres"
             >
-              <Filter className="w-3.5 h-3.5 text-[#0B7584]" />
+              <Filter className="w-3.5 h-3.5 text-[#FC0001]" />
               <span>Filtres</span>
               {activeFiltersCount > 0 && (
-                <span className="w-4 h-4 rounded-full bg-[#0B7584] text-white text-[10px] font-extrabold flex items-center justify-center">
+                <span className="w-4 h-4 rounded-full bg-[#FC0001] text-white text-[10px] font-extrabold flex items-center justify-center">
                   {activeFiltersCount}
                 </span>
               )}
@@ -177,7 +177,7 @@ function FleetContent() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-2.5 items-center">
             {/* Location */}
             <div className="lg:col-span-4 flex items-center gap-2.5 rounded-xl px-3 py-2 text-xs bg-[#F8FAFC] border border-slate-200 hover:border-slate-300 transition-colors">
-              <MapPin className="w-4 h-4 shrink-0 text-[#0B7584]" />
+              <MapPin className="w-4 h-4 shrink-0 text-[#FC0001]" />
               <div className="w-full min-w-0">
                 <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider leading-none mb-0.5">
                   Lieu de prise
@@ -204,7 +204,7 @@ function FleetContent() {
 
             {/* Pickup date */}
             <div className="lg:col-span-3 flex items-center gap-2.5 rounded-xl px-3 py-2 text-xs bg-[#F8FAFC] border border-slate-200 hover:border-slate-300 transition-colors">
-              <Calendar className="w-4 h-4 shrink-0 text-[#0B7584]" />
+              <Calendar className="w-4 h-4 shrink-0 text-[#FC0001]" />
               <div className="w-full min-w-0">
                 <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider leading-none mb-0.5">
                   Départ
@@ -222,7 +222,7 @@ function FleetContent() {
 
             {/* Return date */}
             <div className="lg:col-span-3 flex items-center gap-2.5 rounded-xl px-3 py-2 text-xs bg-[#F8FAFC] border border-slate-200 hover:border-slate-300 transition-colors">
-              <Calendar className="w-4 h-4 shrink-0 text-[#0B7584]" />
+              <Calendar className="w-4 h-4 shrink-0 text-[#FC0001]" />
               <div className="w-full min-w-0">
                 <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider leading-none mb-0.5">
                   Retour
@@ -240,7 +240,7 @@ function FleetContent() {
 
             {/* Duration pill */}
             <div className="lg:col-span-2 flex items-center justify-between sm:justify-end gap-2">
-              <div className="w-full sm:w-auto rounded-xl px-3.5 py-2.5 text-center text-xs font-extrabold tabular-nums bg-[#0B7584]/10 border border-[#0B7584]/25 text-[#0B7584]">
+              <div className="w-full sm:w-auto rounded-xl px-3.5 py-2.5 text-center text-xs font-extrabold tabular-nums bg-[#FC0001]/10 border border-[#FC0001]/25 text-[#FC0001]">
                 {rentalDays}&nbsp;jour{rentalDays > 1 ? "s" : ""}
               </div>
             </div>
@@ -265,7 +265,7 @@ function FleetContent() {
                   Filtres
                 </span>
                 {activeFiltersCount > 0 && (
-                  <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-[#0B7584]/10 text-[#0B7584] border border-[#0B7584]/25">
+                  <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-[#FC0001]/10 text-[#FC0001] border border-[#FC0001]/25">
                     {activeFiltersCount} actif{activeFiltersCount > 1 ? "s" : ""}
                   </span>
                 )}
@@ -274,7 +274,7 @@ function FleetContent() {
                 <button
                   type="button"
                   onClick={resetFilters}
-                  className="text-[11px] font-bold flex items-center gap-1 text-slate-500 hover:text-[#0B7584] transition-colors cursor-pointer"
+                  className="text-[11px] font-bold flex items-center gap-1 text-slate-500 hover:text-[#FC0001] transition-colors cursor-pointer"
                   aria-label="Réinitialiser tous les filtres"
                 >
                   <RotateCcw className="w-3 h-3" />
@@ -305,7 +305,7 @@ function FleetContent() {
                 {/* Custom toggle pill */}
                 <div
                   className={`w-9 h-5 rounded-full transition-colors relative cursor-pointer ${
-                    onlyAvailable ? "bg-[#0B7584]" : "bg-slate-300"
+                    onlyAvailable ? "bg-[#FC0001]" : "bg-slate-300"
                   }`}
                   onClick={(e) => {
                     e.preventDefault();
@@ -375,6 +375,7 @@ function FleetContent() {
                   [
                     { value: "all", label: "Toutes" },
                     { value: "Automatique", label: "Auto" },
+                    { value: "Manuelle", label: "Manuelle" },
                   ] as const
                 ).map(({ value, label }) => {
                   const active = selectedGearbox === value;
@@ -405,7 +406,7 @@ function FleetContent() {
                 >
                   Budget journalier max
                 </label>
-                <span className="font-extrabold tabular-nums text-xs text-[#0B7584]">
+                <span className="font-extrabold tabular-nums text-xs text-[#FC0001]">
                   {priceMax.toLocaleString("fr-DZ")}&nbsp;DA/j
                 </span>
               </div>
@@ -417,7 +418,7 @@ function FleetContent() {
                 step="1000"
                 value={priceMax}
                 onChange={(e) => setPriceMax(Number(e.target.value))}
-                className="w-full cursor-pointer accent-[#0B7584]"
+                className="w-full cursor-pointer accent-[#FC0001]"
                 aria-label={`Budget maximum : ${priceMax.toLocaleString("fr-DZ")} DA`}
               />
               <div className="flex justify-between text-[10px] text-slate-400 font-medium">
@@ -462,7 +463,7 @@ function FleetContent() {
                 onClick={() => setSelectedCategory("all")}
                 className={`shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
                   selectedCategory === "all"
-                    ? "bg-[#0B7584] text-white shadow-xs"
+                    ? "bg-[#FC0001] text-white shadow-xs"
                     : "bg-white text-slate-700 border border-slate-200 hover:border-slate-300"
                 }`}
               >
@@ -478,7 +479,7 @@ function FleetContent() {
                     onClick={() => setSelectedCategory(c.id)}
                     className={`shrink-0 px-3.5 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
                       active
-                        ? "bg-[#0B7584] text-white shadow-xs"
+                        ? "bg-[#FC0001] text-white shadow-xs"
                         : "bg-white text-slate-700 border border-slate-200 hover:border-slate-300"
                     }`}
                   >
@@ -538,7 +539,7 @@ function FleetContent() {
                 <button
                   type="button"
                   onClick={resetFilters}
-                  className="text-xs text-[#0B7584] font-bold hover:underline ml-1"
+                  className="text-xs text-[#FC0001] font-bold hover:underline ml-1"
                 >
                   Tout effacer
                 </button>
@@ -548,7 +549,7 @@ function FleetContent() {
             {filteredVehicles.length === 0 ? (
               /* Empty state */
               <div className="rounded-3xl p-12 text-center space-y-4 bg-white border border-slate-200 shadow-xs">
-                <div className="w-14 h-14 rounded-full flex items-center justify-center mx-auto bg-[#0B7584]/10 text-[#0B7584] border border-[#0B7584]/20">
+                <div className="w-14 h-14 rounded-full flex items-center justify-center mx-auto bg-[#FC0001]/10 text-[#FC0001] border border-[#FC0001]/20">
                   <Filter className="w-6 h-6" />
                 </div>
                 <h3 className="text-xl font-bold text-slate-900" style={{ fontFamily: "var(--font-heading, inherit)" }}>
@@ -561,7 +562,7 @@ function FleetContent() {
                   <button
                     type="button"
                     onClick={resetFilters}
-                    className="px-5 py-2.5 rounded-full text-xs font-bold bg-[#0B7584] hover:bg-[#085A66] text-white shadow-xs transition-colors cursor-pointer"
+                    className="px-5 py-2.5 rounded-full text-xs font-bold bg-[#FC0001] hover:bg-[#D40001] text-white shadow-xs transition-colors cursor-pointer"
                   >
                     Réinitialiser les filtres
                   </button>
@@ -594,7 +595,7 @@ function FleetContent() {
                       }}
                       className={`relative group flex flex-col justify-between rounded-2xl overflow-hidden bg-white border cursor-pointer select-none transition-all duration-200 ease-out hover:-translate-y-1 hover:shadow-[0_16px_36px_-8px_rgba(0,0,0,0.10)] active:scale-[0.99] ${
                         isSelected
-                          ? "border-[#0B7584] ring-2 ring-[#0B7584] shadow-[0_12px_28px_-6px_rgba(11, 117, 132,0.20)]"
+                          ? "border-[#FC0001] ring-2 ring-[#FC0001] shadow-[0_12px_28px_-6px_rgba(252, 0, 1,0.20)]"
                           : "border-slate-200 hover:border-slate-300 shadow-2xs"
                       }`}
                     >
@@ -645,7 +646,7 @@ function FleetContent() {
                       <div className="p-4 sm:p-5 space-y-3.5 flex-1 flex flex-col justify-between">
                         <div className="space-y-2.5">
                           {/* Title with thin brand + bold model split */}
-                          <h3 className="text-base sm:text-lg tracking-tight text-slate-900 group-hover:text-[#0B7584] transition-colors" style={{ fontFamily: "var(--font-heading, inherit)" }}>
+                          <h3 className="text-base sm:text-lg tracking-tight text-slate-900 group-hover:text-[#FC0001] transition-colors" style={{ fontFamily: "var(--font-heading, inherit)" }}>
                             <span className="font-light text-slate-600">{vehicle.brand}&nbsp;</span>
                             <span className="font-extrabold text-slate-950">
                               {vehicle.name.replace(vehicle.brand, "").trim()}
@@ -655,15 +656,15 @@ function FleetContent() {
                           {/* Inset Specs Chips */}
                           <div className="grid grid-cols-3 gap-1.5 py-0.5 text-xs text-slate-700 font-semibold">
                             <div className="flex items-center justify-center gap-1.5 py-1.5 px-1 rounded-xl bg-[#F8FAFC] border border-slate-200/80">
-                              <Users size={12} className="text-[#0B7584] shrink-0" />
+                              <Users size={12} className="text-[#FC0001] shrink-0" />
                               <span className="truncate text-[11px]">{vehicle.specs.seats}&nbsp;places</span>
                             </div>
                             <div className="flex items-center justify-center gap-1.5 py-1.5 px-1 rounded-xl bg-[#F8FAFC] border border-slate-200/80">
-                              <Gauge size={12} className="text-[#0B7584] shrink-0" />
+                              <Gauge size={12} className="text-[#FC0001] shrink-0" />
                               <span className="truncate text-[11px]">{vehicle.specs.gearbox}</span>
                             </div>
                             <div className="flex items-center justify-center gap-1.5 py-1.5 px-1 rounded-xl bg-[#F8FAFC] border border-slate-200/80">
-                              <Fuel size={12} className="text-[#0B7584] shrink-0" />
+                              <Fuel size={12} className="text-[#FC0001] shrink-0" />
                               <span className="truncate text-[11px]">{vehicle.specs.fuel}</span>
                             </div>
                           </div>
@@ -675,7 +676,7 @@ function FleetContent() {
                                 key={fi}
                                 className="text-[10.5px] px-2 py-0.5 rounded-lg bg-slate-50 border border-slate-200/80 text-slate-600 font-medium flex items-center gap-1"
                               >
-                                <CheckCircle2 className="w-3 h-3 text-[#0B7584]" />
+                                <CheckCircle2 className="w-3 h-3 text-[#FC0001]" />
                                 {feat}
                               </span>
                             ))}
@@ -690,7 +691,7 @@ function FleetContent() {
                             </div>
                             <div className="text-xl sm:text-2xl font-black text-slate-950 tracking-tight" style={{ fontFamily: "var(--font-heading, inherit)" }}>
                               {vehicle.pricePerDay.toLocaleString("fr-DZ")}{" "}
-                              <span className="text-xs font-bold text-[#0B7584]">
+                              <span className="text-xs font-bold text-[#FC0001]">
                                 DA/j
                               </span>
                             </div>
@@ -708,7 +709,7 @@ function FleetContent() {
                             <Link
                               href={ROUTES.vehicle(vehicle.slug)}
                               onClick={(e) => e.stopPropagation()}
-                              className="p-2 rounded-full bg-[#F8FAFC] hover:bg-[#0B7584] text-slate-700 hover:text-white border border-slate-200 transition-colors shadow-2xs"
+                              className="p-2 rounded-full bg-[#F8FAFC] hover:bg-[#FC0001] text-slate-700 hover:text-white border border-slate-200 transition-colors shadow-2xs"
                               aria-label={`Détails ${vehicle.name}`}
                             >
                               <ArrowUpRight className="w-4 h-4" />
@@ -717,7 +718,7 @@ function FleetContent() {
                             <Link
                               href={ROUTES.reserve(vehicle.id, pickupAt, returnAt)}
                               onClick={(e) => e.stopPropagation()}
-                              className="bg-[#0B7584] hover:bg-[#085A66] text-white font-bold text-xs px-4.5 py-2 rounded-full shadow-xs hover:shadow-sm transition-all active:scale-95 shrink-0"
+                              className="bg-[#FC0001] hover:bg-[#D40001] text-white font-bold text-xs px-4.5 py-2 rounded-full shadow-xs hover:shadow-sm transition-all active:scale-95 shrink-0"
                             >
                               Réserver
                             </Link>
@@ -759,7 +760,7 @@ function FleetContent() {
                     Filtres
                   </span>
                   {activeFiltersCount > 0 && (
-                    <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-[#0B7584]/10 text-[#0B7584] border border-[#0B7584]/25">
+                    <span className="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-[#FC0001]/10 text-[#FC0001] border border-[#FC0001]/25">
                       {activeFiltersCount}
                     </span>
                   )}
@@ -787,7 +788,7 @@ function FleetContent() {
                   </div>
                   <div
                     className={`w-9 h-5 rounded-full transition-colors relative ${
-                      onlyAvailable ? "bg-[#0B7584]" : "bg-slate-300"
+                      onlyAvailable ? "bg-[#FC0001]" : "bg-slate-300"
                     }`}
                     onClick={(e) => {
                       e.preventDefault();
@@ -880,7 +881,7 @@ function FleetContent() {
                   <span className="uppercase tracking-wider font-bold text-[10.5px] text-slate-400">
                     Budget max
                   </span>
-                  <span className="font-extrabold tabular-nums text-xs text-[#0B7584]">
+                  <span className="font-extrabold tabular-nums text-xs text-[#FC0001]">
                     {priceMax.toLocaleString("fr-DZ")}&nbsp;DA/j
                   </span>
                 </div>
@@ -891,7 +892,7 @@ function FleetContent() {
                   step="1000"
                   value={priceMax}
                   onChange={(e) => setPriceMax(Number(e.target.value))}
-                  className="w-full cursor-pointer accent-[#0B7584]"
+                  className="w-full cursor-pointer accent-[#FC0001]"
                   aria-label={`Budget maximum : ${priceMax.toLocaleString("fr-DZ")} DA`}
                 />
               </div>
@@ -921,7 +922,7 @@ function FleetContent() {
               <button
                 type="button"
                 onClick={() => setMobileFiltersOpen(false)}
-                className="w-full py-2.5 rounded-full text-xs font-bold bg-[#0B7584] hover:bg-[#085A66] text-white shadow-xs transition-colors cursor-pointer"
+                className="w-full py-2.5 rounded-full text-xs font-bold bg-[#FC0001] hover:bg-[#D40001] text-white shadow-xs transition-colors cursor-pointer"
               >
                 Afficher ({filteredVehicles.length}) véhicules
               </button>

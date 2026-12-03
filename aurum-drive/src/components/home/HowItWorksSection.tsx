@@ -85,7 +85,7 @@ export function HowItWorksSection() {
         margin: "clamp(48px, 6vw, 64px) auto clamp(60px, 8vw, 84px) auto",
         backgroundColor: "#FFFFFF",
         borderRadius: 28,
-        border: "1px solid rgba(11, 117, 132, 0.14)",
+        border: "1px solid rgba(252, 0, 1, 0.14)",
         boxShadow: "0 1px 2px rgba(15,23,42,0.04), 0 20px 40px -20px rgba(15,23,42,0.10)",
         padding: "clamp(32px, 4vw, 52px) clamp(22px, 4vw, 40px) clamp(32px, 4vw, 48px) clamp(22px, 4vw, 40px)",
       }}
@@ -96,7 +96,7 @@ export function HowItWorksSection() {
         className="absolute top-0 left-0 right-0 h-[1px] pointer-events-none z-20"
         style={{
           background:
-            "linear-gradient(90deg, transparent 0%, rgba(11, 117, 132, 0.5) 50%, transparent 100%)",
+            "linear-gradient(90deg, transparent 0%, rgba(252, 0, 1, 0.5) 50%, transparent 100%)",
         }}
       />
 
@@ -106,18 +106,18 @@ export function HowItWorksSection() {
         className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[260px] rounded-full pointer-events-none z-0"
         style={{
           background:
-            "radial-gradient(ellipse at center, rgba(11, 117, 132, 0.06) 0%, transparent 70%)",
+            "radial-gradient(ellipse at center, rgba(252, 0, 1, 0.06) 0%, transparent 70%)",
         }}
       />
 
       {/* Absolutely positioned corner link on Desktop: 'Faire ma demande →' */}
       <Link
         href="#booking-box"
-        className="hidden md:inline-flex items-center gap-1.5 absolute top-[22px] right-[28px] text-[14px] font-semibold text-[#0B7584] group/corner z-20 no-underline"
+        className="hidden md:inline-flex items-center gap-1.5 absolute top-[22px] right-[28px] text-[14px] font-semibold text-[#FC0001] group/corner z-20 no-underline"
       >
         <span className="relative">
           Faire ma demande
-          <span className="absolute bottom-0 left-0 w-full h-[1.5px] bg-[#0B7584] scale-x-0 group-hover/corner:scale-x-100 transition-transform duration-250 origin-left" />
+          <span className="absolute bottom-0 left-0 w-full h-[1.5px] bg-[#FC0001] scale-x-0 group-hover/corner:scale-x-100 transition-transform duration-250 origin-left" />
         </span>
         <span className="group-hover/corner:translate-x-1 transition-transform duration-200">
           →
@@ -131,7 +131,7 @@ export function HowItWorksSection() {
       >
         <div
           data-pop="badge"
-          className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold tracking-[0.08em] uppercase bg-[#0B7584]/[0.08] text-[#0B7584]"
+          className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold tracking-[0.08em] uppercase bg-[#FC0001]/[0.08] text-[#FC0001]"
           style={{ marginBottom: 14 }}
         >
           PROCESSUS SIMPLE
@@ -162,11 +162,11 @@ export function HowItWorksSection() {
               >
                 {/* 48px Circle Node (Accent border, white bg, halo on active/hover) */}
                 <div
-                  className="w-12 h-12 rounded-full flex items-center justify-center shrink-0 mx-auto relative z-10 transition-all duration-400 group-hover:shadow-[0_0_0_9px_rgba(11,117,132,0.12)] cursor-default select-none"
+                  className="w-12 h-12 rounded-full flex items-center justify-center shrink-0 mx-auto relative z-10 transition-all duration-400 group-hover:shadow-[0_0_0_9px_rgba(252, 0, 1,0.12)] cursor-default select-none"
                   style={{
-                    border: "1.5px solid #0B7584",
-                    backgroundColor: isStepActive ? "rgba(11, 117, 132, 0.10)" : "#FFFFFF",
-                    boxShadow: isStepActive ? "0 0 0 6px rgba(11, 117, 132, 0.08)" : "none",
+                    border: "1.5px solid #FC0001",
+                    backgroundColor: isStepActive ? "rgba(252, 0, 1, 0.10)" : "#FFFFFF",
+                    boxShadow: isStepActive ? "0 0 0 6px rgba(252, 0, 1, 0.08)" : "none",
                   }}
                 >
                   <span
@@ -174,7 +174,7 @@ export function HowItWorksSection() {
                       fontFamily: "ui-monospace, 'SF Mono', monospace",
                       fontSize: 14,
                       fontWeight: 700,
-                      color: "#0B7584",
+                      color: "#FC0001",
                       letterSpacing: "0.06em",
                       lineHeight: 1,
                     }}
@@ -199,7 +199,7 @@ export function HowItWorksSection() {
                       className="w-full h-[1px] absolute top-1/2 -translate-y-1/2 left-0"
                       style={{
                         background:
-                          "linear-gradient(90deg, rgba(11,117,132,0.18), rgba(11,117,132,0.35), rgba(11,117,132,0.18))",
+                          "linear-gradient(90deg, rgba(252, 0, 1,0.18), rgba(252, 0, 1,0.35), rgba(252, 0, 1,0.18))",
                       }}
                     />
 
@@ -207,7 +207,7 @@ export function HowItWorksSection() {
                     <div
                       className="w-full h-[1.5px] absolute top-1/2 -translate-y-1/2 left-0 origin-left"
                       style={{
-                        backgroundColor: "#0B7584",
+                        backgroundColor: "#FC0001",
                         transform:
                           activeStep >= i + 2
                             ? "scaleX(1)"
@@ -224,8 +224,8 @@ export function HowItWorksSection() {
                     <div
                       className="absolute top-1/2 -mt-[3px] -ml-[3px] w-1.5 h-1.5 rounded-full pointer-events-none"
                       style={{
-                        backgroundColor: "#0B7584",
-                        boxShadow: "0 0 0 5px rgba(11, 117, 132, 0.14)",
+                        backgroundColor: "#FC0001",
+                        boxShadow: "0 0 0 5px rgba(252, 0, 1, 0.14)",
                         left:
                           activeStep >= i + 2
                             ? "100%"
@@ -312,9 +312,9 @@ export function HowItWorksSection() {
                   <div
                     className="w-10 h-10 rounded-full flex items-center justify-center relative z-10 transition-all duration-300"
                     style={{
-                      border: "1.5px solid #0B7584",
-                      backgroundColor: isStepActive ? "rgba(11, 117, 132, 0.10)" : "#FFFFFF",
-                      boxShadow: isStepActive ? "0 0 0 5px rgba(11, 117, 132, 0.08)" : "none",
+                      border: "1.5px solid #FC0001",
+                      backgroundColor: isStepActive ? "rgba(252, 0, 1, 0.10)" : "#FFFFFF",
+                      boxShadow: isStepActive ? "0 0 0 5px rgba(252, 0, 1, 0.08)" : "none",
                     }}
                   >
                     <span
@@ -322,7 +322,7 @@ export function HowItWorksSection() {
                         fontFamily: "ui-monospace, 'SF Mono', monospace",
                         fontSize: 13,
                         fontWeight: 700,
-                        color: "#0B7584",
+                        color: "#FC0001",
                         letterSpacing: "0.06em",
                         lineHeight: 1,
                       }}
@@ -345,13 +345,13 @@ export function HowItWorksSection() {
                         className="w-full h-full"
                         style={{
                           background:
-                            "linear-gradient(180deg, rgba(11,117,132,0.18), rgba(11,117,132,0.35), rgba(11,117,132,0.18))",
+                            "linear-gradient(180deg, rgba(252, 0, 1,0.18), rgba(252, 0, 1,0.35), rgba(252, 0, 1,0.18))",
                         }}
                       />
                       <div
                         className="w-full h-full origin-top"
                         style={{
-                          backgroundColor: "#0B7584",
+                          backgroundColor: "#FC0001",
                           transform:
                             activeStep >= i + 2
                               ? "scaleY(1)"
@@ -391,11 +391,11 @@ export function HowItWorksSection() {
         <div className="mt-6 text-center">
           <Link
             href="#booking-box"
-            className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-[#0B7584] group/corner no-underline"
+            className="inline-flex items-center gap-1.5 text-[14px] font-semibold text-[#FC0001] group/corner no-underline"
           >
             <span className="relative">
               Faire ma demande
-              <span className="absolute bottom-0 left-0 w-full h-[1.5px] bg-[#0B7584] scale-x-0 group-hover/corner:scale-x-100 transition-transform duration-250 origin-left" />
+              <span className="absolute bottom-0 left-0 w-full h-[1.5px] bg-[#FC0001] scale-x-0 group-hover/corner:scale-x-100 transition-transform duration-250 origin-left" />
             </span>
             <span className="group-hover/corner:translate-x-1 transition-transform duration-200">
               →

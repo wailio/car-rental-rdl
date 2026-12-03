@@ -27,22 +27,20 @@ export function CategoriesSection() {
   };
 
   const categoryImages: Record<string, string> = {
-    economique: "/cars/geely-gx3-pro.jpg",
-    compacte: "/cars/kia-sonet.jpg",
-    berline: "/cars/mg-5.jpg",
-    suv: "/cars/geely-coolray.jpg",
-    premium: "/cars/audi-a3-sportback.jpg",
-    utilitaire: "/cars/volkswagen-t-cross.jpg",
+    economique: "/cars/fiat500.png",
+    compacte: "/cars/fabia.jpg",
+    berline: "/cars/fiat.jpg",
+    utilitaire: "/cars/livan.png",
+    suv: "/cars/duster.jpg",
   };
 
   // Map category to representative fleet car
   const categoryVehicleMap: Record<string, number> = {
-    economique: 7, // Geely GX3 Pro
-    compacte: 5,   // Kia Sonet
-    berline: 6,    // MG 5
-    suv: 4,        // Geely Coolray
-    premium: 1,    // Audi A3 Sportback
-    utilitaire: 3, // Volkswagen T-Cross
+    economique: 7, // Fiat 500
+    compacte: 3,   // Skoda Fabia
+    berline: 5,    // Fiat Tipo
+    utilitaire: 6, // Livan X3 Pro
+    suv: 1,        // Dacia Duster 2024+
   };
 
   const handleSelectCategory = (categoryId: string) => {
@@ -90,8 +88,8 @@ export function CategoriesSection() {
               fontWeight: 700,
               letterSpacing: "0.08em",
               textTransform: "uppercase",
-              background: "rgba(11, 117, 132,0.08)",
-              color: "#0B7584",
+              background: "rgba(252, 0, 1,0.08)",
+              color: "#FC0001",
               width: "fit-content",
             }}
           >
@@ -108,7 +106,7 @@ export function CategoriesSection() {
             }}
           >
             <span style={{ fontWeight: 300 }}>Choisissez votre </span>
-            <span style={{ fontWeight: 800, color: "#0B7584" }}>catégorie</span>
+            <span style={{ fontWeight: 800, color: "#FC0001" }}>catégorie</span>
           </h2>
           <p
             style={{
@@ -248,7 +246,7 @@ function CategoryCard({
         flexShrink: 0,
         scrollSnapAlign: "start",
         background: "#FFFFFF",
-        border: cardHovered ? "1px solid rgba(11, 117, 132,0.35)" : "1px solid rgba(0,0,0,0.06)",
+        border: cardHovered ? "1px solid rgba(252, 0, 1,0.35)" : "1px solid rgba(0,0,0,0.06)",
         borderRadius: 22,
         padding: 14,
         display: "flex",
@@ -258,7 +256,7 @@ function CategoryCard({
         userSelect: "none",
         outline: "none",
         boxShadow: cardHovered
-          ? "0 20px 42px -10px rgba(15,23,42,0.14), 0 6px 16px -4px rgba(15,23,42,0.06), 0 0 0 1.5px rgba(11, 117, 132,0.4)"
+          ? "0 20px 42px -10px rgba(15,23,42,0.14), 0 6px 16px -4px rgba(15,23,42,0.06), 0 0 0 1.5px rgba(252, 0, 1,0.4)"
           : "0 8px 24px -6px rgba(15,23,42,0.08), 0 2px 6px -1px rgba(15,23,42,0.04), 0 0 0 1px rgba(0,0,0,0.06)",
         transform: cardHovered ? "translateY(-4px)" : "translateY(0)",
         transition: "box-shadow 0.25s cubic-bezier(0.16,1,0.3,1), transform 0.25s cubic-bezier(0.16,1,0.3,1), border-color 0.2s ease",
@@ -308,7 +306,7 @@ function CategoryCard({
           }}
         >
           Dès{" "}
-          <span style={{ color: "#0B7584", fontWeight: 700 }}>
+          <span style={{ color: "#FC0001", fontWeight: 700 }}>
             {cat.priceFrom.toLocaleString("fr-DZ")} DA
           </span>
           <span style={{ fontSize: 10, color: "rgba(255,255,255,0.7)", fontWeight: 400 }}>
@@ -338,8 +336,8 @@ function CategoryCard({
               width: 30,
               height: 30,
               borderRadius: "50%",
-              background: arrowHovered || cardHovered ? "#0B7584" : "rgba(11, 117, 132,0.08)",
-              color: arrowHovered || cardHovered ? "#FFFFFF" : "#0B7584",
+              background: arrowHovered || cardHovered ? "#FC0001" : "rgba(252, 0, 1,0.08)",
+              color: arrowHovered || cardHovered ? "#FFFFFF" : "#FC0001",
               display: "flex",
               alignItems: "center",
               justifyContent: "center",

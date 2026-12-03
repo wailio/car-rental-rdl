@@ -29,10 +29,10 @@ export interface LiveRentalVehicle {
 export const INITIAL_LIVE_FLEET: LiveRentalVehicle[] = [
   {
     id: 1,
-    name: 'Audi A3 Sportback',
-    plate: '01892-126-16',
-    image: '/cars/audi-a3-sportback.jpg',
-    pricePerDay: 22000,
+    name: 'Dacia Duster 2024+',
+    plate: '01892-125-16',
+    image: '/cars/duster.jpg',
+    pricePerDay: 8000,
     status: 'rented',
     rental: {
       clientName: 'Karim Benali',
@@ -47,18 +47,18 @@ export const INITIAL_LIVE_FLEET: LiveRentalVehicle[] = [
   },
   {
     id: 2,
-    name: 'MG 7 Fastback',
-    plate: '04899-126-16',
-    image: '/cars/mg-7.png',
-    pricePerDay: 26000,
+    name: 'Volkswagen T-Cross',
+    plate: '04899-125-16',
+    image: '/cars/vw.png',
+    pricePerDay: 10000,
     status: 'available',
   },
   {
     id: 3,
-    name: 'Volkswagen T-Cross',
-    plate: '03411-125-16',
-    image: '/cars/volkswagen-t-cross.jpg',
-    pricePerDay: 17000,
+    name: 'Skoda Fabia',
+    plate: '03411-124-16',
+    image: '/cars/fabia.jpg',
+    pricePerDay: 7000,
     status: 'rented',
     rental: {
       clientName: 'Yacine Mansouri',
@@ -73,10 +73,10 @@ export const INITIAL_LIVE_FLEET: LiveRentalVehicle[] = [
   },
   {
     id: 4,
-    name: 'Geely Coolray Sport',
-    plate: '08345-125-16',
-    image: '/cars/geely-coolray.jpg',
-    pricePerDay: 15000,
+    name: 'SEAT Ibiza',
+    plate: '08345-124-16',
+    image: '/cars/ibiza.png',
+    pricePerDay: 7000,
     status: 'rented',
     rental: {
       clientName: 'Amine Zerrouk',
@@ -86,23 +86,23 @@ export const INITIAL_LIVE_FLEET: LiveRentalVehicle[] = [
       totalHours: 168,
       remainingHours: 164,
       remainingText: '6j 20h',
-      pickupLocation: 'Aéroport Houari Boumediene (T4)',
+      pickupLocation: 'Agence Gué de Constantine',
     },
   },
   {
     id: 5,
-    name: 'Kia Sonet Crossover',
-    plate: '05122-125-16',
-    image: '/cars/kia-sonet.jpg',
-    pricePerDay: 12000,
+    name: 'Fiat Tipo',
+    plate: '05122-124-16',
+    image: '/cars/fiat.jpg',
+    pricePerDay: 7500,
     status: 'available',
   },
   {
     id: 6,
-    name: 'MG 5 Berline',
+    name: 'Livan X3 Pro',
     plate: '03788-124-16',
-    image: '/cars/mg-5.jpg',
-    pricePerDay: 10500,
+    image: '/cars/livan.png',
+    pricePerDay: 7000,
     status: 'rented',
     rental: {
       clientName: 'Farid Khelifi',
@@ -117,15 +117,15 @@ export const INITIAL_LIVE_FLEET: LiveRentalVehicle[] = [
   },
   {
     id: 7,
-    name: 'Geely GX3 Pro',
+    name: 'Fiat 500',
     plate: '06214-124-16',
-    image: '/cars/geely-gx3-pro.jpg',
-    pricePerDay: 8500,
+    image: '/cars/fiat500.png',
+    pricePerDay: 6500,
     status: 'available',
   },
 ]
 
-export const FLEET_STORAGE_KEY = 'izem_live_fleet'
+export const FLEET_STORAGE_KEY = 'rdl_live_fleet'
 
 /**
  * Returns current fleet by reading localStorage in client, or falling back to default master data.

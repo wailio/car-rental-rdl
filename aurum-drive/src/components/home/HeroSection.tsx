@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef } from "react";
+import { useState, useRef, useEffect, useCallback } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { ArrowRight, Menu, MapPin, Calendar as CalendarIcon, ChevronDown } from "lucide-react";
@@ -12,7 +12,7 @@ import { IosBookingCalendar } from "./IosBookingCalendar";
 
 const LOCATIONS = [
   "Aéroport d'Alger (ALG)",
-  "Alger Centre — Agence",
+  "Gué de Constantine — Agence RDL",
   "Livraison sur Alger",
 ];
 
@@ -27,9 +27,56 @@ export function HeroSection() {
   const [isCalendarOpen, setIsCalendarOpen] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [mobileStep, setMobileStep] = useState<1 | 2 | 3>(1);
+  const [activeVideo, setActiveVideo] = useState<1 | 2>(1);
 
   const nameInputRef = useRef<HTMLInputElement>(null);
   const phoneInputRef = useRef<HTMLInputElement>(null);
+  const video1Ref = useRef<HTMLVideoElement>(null);
+  const video2Ref = useRef<HTMLVideoElement>(null);
+  const switchingRef = useRef(false);
+  const resetTimerRef = useRef<number | null>(null);
+
+  const switchToVideo = useCallback((nextIdx: 1 | 2) => {
+    if (switchingRef.current) return;
+    switchingRef.current = true;
+
+    const incoming = nextIdx === 1 ? video1Ref.current : video2Ref.current;
+    const outgoing = nextIdx === 1 ? video2Ref.current : video1Ref.current;
+
+    if (incoming) {
+      try {
+        if (incoming.readyState >= 1) {
+          incoming.currentTime = 0;
+        }
+        const p = incoming.play();
+        if (p && typeof p.catch === "function") p.catch(() => {});
+      } catch {}
+    }
+
+    setActiveVideo(nextIdx);
+
+    if (resetTimerRef.current) window.clearTimeout(resetTimerRef.current);
+    resetTimerRef.current = window.setTimeout(() => {
+      if (outgoing) {
+        try {
+          outgoing.pause();
+          if (outgoing.readyState >= 1) outgoing.currentTime = 0;
+        } catch {}
+      }
+      switchingRef.current = false;
+    }, 550);
+  }, []);
+
+  useEffect(() => {
+    const v1 = video1Ref.current;
+    if (v1) {
+      const p = v1.play();
+      if (p && typeof p.catch === "function") p.catch(() => {});
+    }
+    return () => {
+      if (resetTimerRef.current) window.clearTimeout(resetTimerRef.current);
+    };
+  }, []);
 
   const formatDisplayDate = (dStr: string, tStr: string) => {
     if (!dStr) return "Choisir date & heure";
@@ -75,23 +122,55 @@ export function HeroSection() {
       {/* ── Framed Hero Container (Exact 67% Zoom Shape) ── */}
       <div className="relative w-full rounded-[20px] sm:rounded-[28px] overflow-hidden bg-[#0A0D12] min-h-[640px] lg:h-[clamp(650px,90vh,880px)] flex flex-col justify-between shadow-2xl border border-white/10">
         
-        {/* Background Video — IZEM MOTORS footage */}
-        <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden">
+        {/* Background Videos — Seamless loop herovid1 -> herovid2 */}
+        <div className="absolute inset-0 pointer-events-none z-0 overflow-hidden bg-[#0A0D12]">
           <video
+            ref={video1Ref}
             autoPlay
             muted
-            loop
             playsInline
             preload="auto"
-            poster="/images/bgvidbg-poster.jpg"
-            className="w-full h-full object-cover object-center"
+            poster="/images/hero-rdl-poster.jpg"
+            onTimeUpdate={(e) => {
+              const v = e.currentTarget;
+              if (activeVideo === 1 && v.duration > 1 && v.currentTime >= v.duration - 0.5) {
+                switchToVideo(2);
+              }
+            }}
+            onEnded={() => {
+              if (activeVideo === 1) switchToVideo(2);
+            }}
+            className={`absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-500 ease-out ${
+              activeVideo === 1 ? "opacity-100 z-[2]" : "opacity-0 z-[1]"
+            }`}
           >
-            <source src="/videos/bgvidbg.mp4" type="video/mp4" />
+            <source src="/videos/herovid1.mp4" type="video/mp4" />
+          </video>
+
+          <video
+            ref={video2Ref}
+            muted
+            playsInline
+            preload="auto"
+            onTimeUpdate={(e) => {
+              const v = e.currentTarget;
+              if (activeVideo === 2 && v.duration > 1 && v.currentTime >= v.duration - 0.5) {
+                switchToVideo(1);
+              }
+            }}
+            onEnded={() => {
+              if (activeVideo === 2) switchToVideo(1);
+            }}
+            className={`absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-500 ease-out ${
+              activeVideo === 2 ? "opacity-100 z-[2]" : "opacity-0 z-[1]"
+            }`}
+          >
+            <source src="/videos/herovid2.mp4" type="video/mp4" />
           </video>
 
           {/* Cinematic Scrims (Balanced for clear video car visibility + high text contrast) */}
-          <div className="absolute inset-0 bg-gradient-to-b from-[#0A0D12]/80 via-black/35 to-[#0A0D12]/90" />
-          <div className="absolute inset-0 bg-radial-at-c from-transparent via-transparent to-[#0A0D12]/50" />
+          <div className="absolute inset-0 z-[3] bg-gradient-to-b from-[#0A0D12]/80 via-black/35 to-[#0A0D12]/90" />
+          <div className="absolute inset-0 z-[3] bg-radial-at-c from-transparent via-transparent to-[#0A0D12]/50" />
         </div>
 
         {/* ── 1. Embedded Navigation Header ─────────────────────────────── */}
@@ -103,22 +182,22 @@ export function HeroSection() {
 
           {/* Desktop Nav Links */}
           <nav className="hidden md:flex items-center gap-8 text-[15px] font-sora font-medium text-white/90">
-            <Link href="/" className="text-[#0B7584] font-semibold hover:text-white transition-colors">
+            <Link href="/" className="text-[#FC0001] font-semibold hover:text-white transition-colors">
               Accueil
             </Link>
-            <Link href={ROUTES.fleet} className="hover:text-[#0B7584] transition-colors">
+            <Link href={ROUTES.fleet} className="hover:text-[#FC0001] transition-colors">
               Flotte
             </Link>
-            <Link href={ROUTES.services} className="hover:text-[#0B7584] transition-colors">
+            <Link href={ROUTES.services} className="hover:text-[#FC0001] transition-colors">
               Prestations
             </Link>
-            <Link href={ROUTES.about} className="hover:text-[#0B7584] transition-colors">
+            <Link href={ROUTES.about} className="hover:text-[#FC0001] transition-colors">
               À Propos
             </Link>
-            <Link href={ROUTES.faq} className="hover:text-[#0B7584] transition-colors">
+            <Link href={ROUTES.faq} className="hover:text-[#FC0001] transition-colors">
               FAQ
             </Link>
-            <Link href={ROUTES.contact} className="hover:text-[#0B7584] transition-colors">
+            <Link href={ROUTES.contact} className="hover:text-[#FC0001] transition-colors">
               Contact
             </Link>
           </nav>
@@ -128,7 +207,7 @@ export function HeroSection() {
             <div className="hidden md:inline-flex">
               <Link
                 href={ROUTES.fleet}
-                className="btn-flip btn-flip-orange btn-flip-sm shadow-md shadow-[#0B7584]/30"
+                className="btn-flip btn-flip-orange btn-flip-sm shadow-md shadow-[#FC0001]/30"
               >
                 <span className="btn-flip-circle">
                   <ArrowRight size={13} strokeWidth={2.5} />
@@ -156,7 +235,7 @@ export function HeroSection() {
             data-pop="badge"
             className="inline-flex items-center gap-2 px-3.5 py-1 mb-2.5 rounded-full bg-white/[0.06] border border-white/15 backdrop-blur-md shadow-sm"
           >
-            <span className="w-1.5 h-1.5 rounded-full bg-[#0B7584] animate-pulse shrink-0 shadow-[0_0_10px_rgba(11, 117, 132,0.85)]" />
+            <span className="w-1.5 h-1.5 rounded-full bg-[#FC0001] animate-pulse shrink-0 shadow-[0_0_10px_rgba(252, 0, 1,0.85)]" />
             <span className="font-sora text-[11px] sm:text-xs font-medium text-white/90 tracking-normal">
               Prise en charge à l&apos;Aéroport d&apos;Alger
             </span>
@@ -308,7 +387,7 @@ export function HeroSection() {
                   setIsLocationOpen((prev) => !prev);
                   setIsCalendarOpen(false);
                 }}
-                className="rentgo-booking-col group cursor-pointer relative"
+                className="rentgo-booking-col rentgo-booking-col-wide group cursor-pointer relative"
                 title="Cliquer pour choisir le lieu de retrait"
               >
                 <div className="rounded-xl py-1.5 px-3 transition-colors duration-200 group-hover:bg-white/[0.06] -mx-1">
@@ -319,12 +398,12 @@ export function HeroSection() {
                     <ChevronDown
                       size={13}
                       className={`text-white/50 transition-transform duration-300 ${
-                        isLocationOpen ? "rotate-180 text-[#0B7584]" : "group-hover:text-white/80"
+                        isLocationOpen ? "rotate-180 text-[#FC0001]" : "group-hover:text-white/80"
                       }`}
                     />
                   </div>
                   <div className="rentgo-booking-input truncate font-medium text-white flex items-center gap-1.5 select-none pt-0.5">
-                    <MapPin size={13} className="text-[#0B7584] shrink-0" />
+                    <MapPin size={13} className="text-[#FC0001] shrink-0" />
                     <span className="truncate">{location}</span>
                   </div>
                 </div>
@@ -359,7 +438,7 @@ export function HeroSection() {
                     <CalendarIcon
                       size={14}
                       className={`text-white/50 transition-colors shrink-0 ${
-                        isCalendarOpen ? "text-[#0B7584]" : "group-hover:text-white/80"
+                        isCalendarOpen ? "text-[#FC0001]" : "group-hover:text-white/80"
                       }`}
                     />
                   </div>
@@ -378,16 +457,21 @@ export function HeroSection() {
                 />
               </div>
 
-              {/* Col 5: Submit / Envoyer Button (Interactive Directional Flip in Brand Orange) */}
+              {/* Col 5: Submit / Envoyer Button (Clean Normal Button inside Frame) */}
               <div className="rentgo-booking-col-btn">
                 <button
                   type="submit"
-                  className="btn-flip btn-flip-orange shadow-md shadow-[#0B7584]/30 shrink-0"
+                  className="group/btn inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 font-sora text-[13px] font-semibold text-white whitespace-nowrap shrink-0 cursor-pointer shadow-[0_4px_14px_rgba(252,0,1,0.28)] hover:shadow-[0_6px_20px_rgba(252,0,1,0.4)] hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.97] transition-[transform,box-shadow,filter] duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/80"
+                  style={{
+                    backgroundImage: "linear-gradient(135deg, #FF1E1F 0%, #FC0001 58%, #A80001 100%)",
+                  }}
                 >
-                  <span className="btn-flip-circle">
-                    <ArrowRight size={13} strokeWidth={2.5} />
-                  </span>
-                  <span className="btn-flip-text">Envoyer</span>
+                  <span>Envoyer</span>
+                  <ArrowRight
+                    size={14}
+                    strokeWidth={2.5}
+                    className="transition-transform duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/btn:translate-x-0.5"
+                  />
                 </button>
               </div>
             </div>
@@ -405,7 +489,7 @@ export function HeroSection() {
               {/* Header row with step indicator */}
               <div className="flex items-center justify-between pb-2 mb-2 border-b border-white/10">
                 <div className="flex items-center gap-1.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#0B7584] animate-pulse" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#FC0001] animate-pulse" />
                   <span className="text-[11px] font-bold text-white tracking-tight">
                     {mobileStep === 1 && "1/3 · Lieu de retrait"}
                     {mobileStep === 2 && "2/3 · Date de retrait"}
@@ -419,7 +503,7 @@ export function HeroSection() {
                       key={s}
                       className={`h-1 rounded-full transition-all duration-300 ${
                         mobileStep === s
-                          ? "w-4 bg-[#0B7584]"
+                          ? "w-4 bg-[#FC0001]"
                           : mobileStep > s
                           ? "w-2 bg-emerald-500"
                           : "w-2 bg-white/20"
@@ -436,7 +520,7 @@ export function HeroSection() {
                     <select
                       value={location}
                       onChange={(e) => setLocation(e.target.value)}
-                      className="w-full bg-white/10 border border-white/20 rounded-xl px-3 py-2 text-xs font-semibold text-white focus:outline-none focus:border-[#0B7584] appearance-none cursor-pointer [&>option]:text-slate-900 [&>option]:bg-white"
+                      className="w-full bg-white/10 border border-white/20 rounded-xl px-3 py-2 text-xs font-semibold text-white focus:outline-none focus:border-[#FC0001] appearance-none cursor-pointer [&>option]:text-slate-900 [&>option]:bg-white"
                     >
                       {LOCATIONS.map((loc) => (
                         <option key={loc} value={loc}>
@@ -452,7 +536,7 @@ export function HeroSection() {
                   <button
                     type="button"
                     onClick={() => setMobileStep(2)}
-                    className="w-full flex items-center justify-center gap-1.5 py-2 rounded-xl bg-[#0B7584] text-white text-xs font-bold shadow-md shadow-[#0B7584]/30 active:scale-[0.98] transition-transform cursor-pointer"
+                    className="w-full flex items-center justify-center gap-1.5 py-2 rounded-xl bg-[#FC0001] text-white text-xs font-bold shadow-md shadow-[#FC0001]/30 active:scale-[0.98] transition-transform cursor-pointer"
                   >
                     <span>Continuer</span>
                     <ArrowRight size={12} strokeWidth={2.5} />
@@ -467,7 +551,7 @@ export function HeroSection() {
                     type="date"
                     value={date}
                     onChange={(e) => setDate(e.target.value)}
-                    className="w-full bg-white/10 border border-white/20 rounded-xl px-3 py-2 text-xs font-semibold text-white focus:outline-none focus:border-[#0B7584] cursor-pointer [color-scheme:dark]"
+                    className="w-full bg-white/10 border border-white/20 rounded-xl px-3 py-2 text-xs font-semibold text-white focus:outline-none focus:border-[#FC0001] cursor-pointer [color-scheme:dark]"
                   />
 
                   <div className="flex items-center gap-2">
@@ -481,7 +565,7 @@ export function HeroSection() {
                     <button
                       type="button"
                       onClick={() => setMobileStep(3)}
-                      className="flex-[2] flex items-center justify-center gap-1.5 py-2 rounded-xl bg-[#0B7584] text-white text-xs font-bold shadow-md shadow-[#0B7584]/30 active:scale-[0.98] transition-transform cursor-pointer"
+                      className="flex-[2] flex items-center justify-center gap-1.5 py-2 rounded-xl bg-[#FC0001] text-white text-xs font-bold shadow-md shadow-[#FC0001]/30 active:scale-[0.98] transition-transform cursor-pointer"
                     >
                       <span>Continuer</span>
                       <ArrowRight size={12} strokeWidth={2.5} />
@@ -499,14 +583,14 @@ export function HeroSection() {
                       value={fullName}
                       onChange={(e) => setFullName(e.target.value)}
                       placeholder="Votre nom"
-                      className="w-full bg-white/10 border border-white/20 rounded-xl px-2.5 py-2 text-xs text-white placeholder-white/40 focus:outline-none focus:border-[#0B7584]"
+                      className="w-full bg-white/10 border border-white/20 rounded-xl px-2.5 py-2 text-xs text-white placeholder-white/40 focus:outline-none focus:border-[#FC0001]"
                     />
                     <input
                       type="tel"
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder="0550 12 34 56"
-                      className="w-full bg-white/10 border border-white/20 rounded-xl px-2.5 py-2 text-xs text-white placeholder-white/40 focus:outline-none focus:border-[#0B7584]"
+                      className="w-full bg-white/10 border border-white/20 rounded-xl px-2.5 py-2 text-xs text-white placeholder-white/40 focus:outline-none focus:border-[#FC0001]"
                     />
                   </div>
 
@@ -520,7 +604,7 @@ export function HeroSection() {
                     </button>
                     <button
                       type="submit"
-                      className="flex-[2] flex items-center justify-center gap-1.5 py-2 rounded-xl bg-[#0B7584] text-white text-xs font-bold shadow-md shadow-[#0B7584]/30 active:scale-[0.98] transition-transform cursor-pointer"
+                      className="flex-[2] flex items-center justify-center gap-1.5 py-2 rounded-xl bg-[#FC0001] text-white text-xs font-bold shadow-md shadow-[#FC0001]/30 active:scale-[0.98] transition-transform cursor-pointer"
                     >
                       <span>Envoyer</span>
                       <ArrowRight size={12} strokeWidth={2.5} />

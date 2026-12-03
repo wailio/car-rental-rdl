@@ -59,7 +59,7 @@ export function ReviewsModal({
         r.author.toLowerCase().includes(q) ||
         r.text.toLowerCase().includes(q) ||
         (r.vehicle &&
-          r.vehicle !== "IZEM MOTORS Alger" &&
+          r.vehicle !== "Location voiture RDL Alger" &&
           r.vehicle.toLowerCase().includes(q))
     );
   }, [reviews, searchQuery]);
@@ -86,13 +86,13 @@ export function ReviewsModal({
             <div>
               <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-50 text-amber-800 border border-amber-200/80 mb-2">
                 <Star size={12} className="fill-amber-500 text-amber-500" />
-                <span>5,0 / 5 · {reviews.length} avis vérifiés</span>
+                <span>4,4 / 5 · 9 avis Google</span>
               </div>
               <h2
                 id="modal-title"
                 className="text-xl sm:text-2xl font-black text-slate-900 tracking-tight m-0"
               >
-                Avis Clients IZEM MOTORS
+                Avis Clients Location voiture RDL
               </h2>
               <p className="text-xs sm:text-sm text-slate-500 font-normal m-0 mt-0.5">
                 Retours d&apos;expérience authentiques issus de notre fiche Google Maps officielle.
@@ -203,7 +203,7 @@ export function ReviewsModal({
 
                   {/* Full review text without cut */}
                   <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal m-0 whitespace-pre-line">
-                    {rev.text}
+                    {rev.text?.trim() ? rev.text : "Évaluation vérifiée sur Google Maps."}
                   </p>
                 </div>
               );
@@ -214,7 +214,7 @@ export function ReviewsModal({
         {/* ── Modal Footer ────────────────────────────────────────── */}
         <div className="p-4 sm:p-5 border-t border-slate-100 bg-white flex flex-wrap items-center justify-between gap-3">
           <div className="text-[11px] sm:text-xs text-slate-500">
-            Fiche officielle vérifiée sur Google Maps ({reviews.length} avis · 5,0/5).
+            Fiche officielle vérifiée sur Google Maps (9 avis · 4,4/5).
           </div>
           <div className="flex items-center gap-2">
             <a

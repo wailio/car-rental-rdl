@@ -104,7 +104,7 @@ export function ReviewsSection() {
               {titleText.includes("Clients") ? (
                 <>
                   {titleText.replace("Clients", "")}
-                  <span className="text-[#044E54]">Clients</span>
+                  <span className="text-[#B80001]">Clients</span>
                 </>
               ) : (
                 titleText
@@ -113,7 +113,7 @@ export function ReviewsSection() {
 
             <p className="text-sm sm:text-base text-slate-500 font-normal max-w-xl mx-auto mt-2 leading-relaxed">
               {config.reviews_subtitle ||
-                `${allReviews.length} avis clients vérifiés sur Google Maps avec une note parfaite de 5,0/5.`}
+                "Note de 4,4/5 sur Google Maps (9 avis clients vérifiés)."}
             </p>
 
             {/* Google aggregate chip */}
@@ -124,7 +124,7 @@ export function ReviewsSection() {
                 ))}
               </div>
               <span className="text-xs font-bold text-slate-900">
-                5,0 / 5 · {allReviews.length} avis Google
+                4,4 / 5 · 9 avis Google
               </span>
               <span className="text-slate-300 hidden sm:inline">|</span>
               <a
@@ -233,7 +233,7 @@ export function ReviewsSection() {
 
                       {/* Review text with truncation dots '.....' */}
                       <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal m-0 min-h-[4.5rem]">
-                        &ldquo;{displayText}&rdquo;
+                        {displayText.trim() ? `“${displayText}”` : "Évaluation vérifiée sur Google Maps."}
                       </p>
 
                       {/* Hint to expand in modal */}

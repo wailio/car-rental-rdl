@@ -1,11 +1,11 @@
 {
-  "name": "IZEM MOTORS",
-  "short_name": "IZEM",
-  "description": "Location de voitures Aéroport Alger — Livraison Aéroport Houari Boumediene",
+  "name": "Location voiture RDL",
+  "short_name": "RDL",
+  "description": "Location de voitures Alger (Gué de Constantine) — Livraison gratuite Aéroport Houari Boumediene H24",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0A0D12",
-  "theme_color": "#0B7584",
+  "theme_color": "#FC0001",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",

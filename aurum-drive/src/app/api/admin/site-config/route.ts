@@ -54,8 +54,8 @@ export async function PUT(request: NextRequest) {
       ...updates,
     } as SiteConfig
 
-    // 3. Upload to Supabase storage bucket `products` as `site-config.json`
-    const uploadUrl = `${supabaseUrl}/storage/v1/object/products/site-config.json`
+    // 3. Upload to Supabase storage bucket `products` as `rdl-site-config.json`
+    const uploadUrl = `${supabaseUrl}/storage/v1/object/products/rdl-site-config.json`
     const uploadRes = await fetch(uploadUrl, {
       method: 'POST',
       headers: {

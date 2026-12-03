@@ -24,7 +24,7 @@ export default function ReviewsPage() {
   const titleText = config.reviews_title || "Avis de nos Clients";
   const subtitleText =
     config.reviews_subtitle ||
-    `${allReviews.length} avis clients vérifiés sur Google Maps avec une note parfaite de 5,0/5.`;
+    "Note de 4,4/5 sur Google Maps (9 avis clients vérifiés).";
 
   const openReviewModal = (reviewId?: string) => {
     setSelectedReviewId(reviewId || null);
@@ -39,7 +39,7 @@ export default function ReviewsPage() {
         r.author.toLowerCase().includes(q) ||
         r.text.toLowerCase().includes(q) ||
         (r.vehicle &&
-          r.vehicle !== "IZEM MOTORS Alger" &&
+          r.vehicle !== "Location voiture RDL Alger" &&
           r.vehicle.toLowerCase().includes(q))
     );
   }, [allReviews, searchQuery]);
@@ -64,7 +64,7 @@ export default function ReviewsPage() {
               {titleText.includes("Clients") ? (
                 <>
                   {titleText.replace("Clients", "")}
-                  <span className="text-[#044E54]">Clients</span>
+                  <span className="text-[#B80001]">Clients</span>
                 </>
               ) : (
                 titleText
@@ -79,7 +79,7 @@ export default function ReviewsPage() {
           <div className="bg-white border border-slate-200/90 rounded-3xl p-5 sm:p-6 shadow-sm flex flex-col gap-3 shrink-0">
             <div className="flex items-center gap-4">
               <div className="text-3xl sm:text-4xl font-black text-slate-900 leading-none">
-                5,0
+                4,4
                 <span className="text-sm font-normal text-slate-400">/5</span>
               </div>
               <div>
@@ -89,10 +89,10 @@ export default function ReviewsPage() {
                   ))}
                 </div>
                 <p className="text-xs font-bold text-slate-900 m-0">
-                  {allReviews.length} avis Google vérifiés
+                  9 avis Google vérifiés
                 </p>
                 <p className="text-[11px] text-slate-400 m-0">
-                  Fiche officielle IZEM MOTORS Alger
+                  Fiche officielle Location voiture RDL
                 </p>
               </div>
             </div>
@@ -195,7 +195,7 @@ export default function ReviewsPage() {
 
                     {/* Review text with truncation */}
                     <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal m-0 min-h-[4rem]">
-                      &ldquo;{displayText}&rdquo;
+                      {displayText.trim() ? `“${displayText}”` : "Évaluation vérifiée sur Google Maps."}
                     </p>
 
                     {/* Hint to open modal */}

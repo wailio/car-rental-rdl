@@ -1,4 +1,4 @@
-// ─── IZEM MOTORS · Data Layer ──────────────────────────────────────────────────
+// ─── Location voiture RDL · Data Layer ─────────────────────────────────────────
 // Bridged to single source of truth in @/content/
 
 import { categories as rawCategories, type Category } from "@/content/categories";
@@ -42,13 +42,14 @@ export const vehicles = rawFleet;
 
 export const agencies: Agency[] = [
   {
-    id: "alger-aeroport",
-    name: "IZEM MOTORS – Livraison Aéroport Alger",
-    address: "Aéroport d'Alger Houari Boumediene, 16000 Alger",
+    id: "gue-de-constantine-aeroport",
+    name: "Location voiture RDL – Gué de Constantine & Aéroport Alger",
+    address: "Gué de Constantine, Alger · Livraison Aéroport Houari Boumediene",
     phone: facts.phoneFormatted.value,
     whatsapp: facts.whatsapp.value,
     email: facts.email.value,
     hours: facts.openingHours.value,
+    mapUrl: facts.googleMaps.value,
   },
 ];
 

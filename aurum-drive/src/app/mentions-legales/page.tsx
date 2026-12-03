@@ -25,12 +25,16 @@ export default function MentionsLegalesPage() {
         <section>
           <h2 style={H2}>1. Éditeur de la Plateforme</h2>
           <p style={S}>
-            Le site web <strong style={{ color: "var(--ivory)" }}>{BRAND.name}</strong> est édité par la société IZEM MOTORS SARL, immatriculée au Registre du Commerce d&apos;Alger sous le numéro RC-16/00-1234567B.
+            Le site web <strong style={{ color: "var(--ivory)" }}>{BRAND.name}</strong> est édité par l&apos;agence {BRAND.name}, basée à Gué de Constantine, Alger.
           </p>
           <p style={{ ...S, marginTop: ".75rem" }}>
-            Siège social : {BRAND.address}<br />
-            Téléphone : {BRAND.phone}<br />
-            E-mail : {BRAND.email}
+            Adresse : {BRAND.address}<br />
+            Téléphone / WhatsApp : {BRAND.phone}
+            {BRAND.email ? (
+              <>
+                <br />E-mail : {BRAND.email}
+              </>
+            ) : null}
           </p>
         </section>
 
@@ -44,7 +48,7 @@ export default function MentionsLegalesPage() {
         <section>
           <h2 style={H2}>3. Propriété Intellectuelle</h2>
           <p style={S}>
-            L&apos;ensemble des contenus, marques, logos, photographies et éléments graphiques figurant sur ce site sont la propriété exclusive de IZEM MOTORS ou font l&apos;objet d&apos;une licence d&apos;exploitation. Toute reproduction totale ou partielle sans accord préalable écrit est formellement prohibée.
+            L&apos;ensemble des contenus, marques, logos, photographies et éléments graphiques figurant sur ce site sont la propriété exclusive de {BRAND.name} ou font l&apos;objet d&apos;une autorisation d&apos;exploitation. Toute reproduction totale ou partielle sans accord préalable écrit est formellement prohibée.
           </p>
         </section>
       </div>

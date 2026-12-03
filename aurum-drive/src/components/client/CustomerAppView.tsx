@@ -150,8 +150,8 @@ export function CustomerAppView({ car, isMockup = false }: CustomerAppViewProps)
           {/* Top Hero Image bringing the whole page up into the space */}
           <div className="relative w-full h-[255px] flex-shrink-0 overflow-hidden bg-[#F7F5F0]">
             <img
-              src="/images/fleet-sunset.jpg"
-              alt="Flotte IZEM MOTORS au coucher du soleil"
+              src="/images/hero-fleet-poster.jpg"
+              alt="Flotte Location voiture RDL"
               className="w-full h-full object-cover object-center"
             />
             {/* Top and Bottom gentle transitions into #F7F5F0 */}
@@ -166,21 +166,21 @@ export function CustomerAppView({ car, isMockup = false }: CustomerAppViewProps)
 
           {/* Body Content below the fade */}
           <div className="px-6 -mt-8 relative z-10">
-            {/* Official IZEM MOTORS Brand Lockup with Teal Squircle and Chrome Lion Emblem */}
+            {/* Official RDL Brand Lockup */}
             <div className="flex items-center gap-3 mb-3.5">
-              <div className="w-12 h-12 rounded-2xl bg-[#0D6D70] border border-[#0D6D70]/20 flex items-center justify-center shadow-md p-1.5 overflow-hidden flex-shrink-0">
+              <div className="w-12 h-12 rounded-2xl bg-white border border-black/[0.08] flex items-center justify-center shadow-md p-1 overflow-hidden flex-shrink-0">
                 <img
-                  src="/images/izem-emblem.png"
-                  alt="IZEM MOTORS"
-                  className="w-full h-full object-contain filter drop-shadow-[0_2px_4px_rgba(0,0,0,0.3)]"
+                  src="/images/rdl-logo.png"
+                  alt="Location voiture RDL"
+                  className="w-full h-full object-contain"
                 />
               </div>
               <div>
                 <h2 className="text-[16px] font-black tracking-tight text-[#111827] leading-none mb-0.5">
-                  IZEM MOTORS
+                  Location voiture RDL
                 </h2>
-                <p className="text-[11px] font-medium text-[#0D6D70] tracking-wide">
-                  Location de Voitures · Alger
+                <p className="text-[11px] font-medium text-[#D40001] tracking-wide">
+                  Gué de Constantine · Aéroport d&apos;Alger
                 </p>
               </div>
             </div>
@@ -201,7 +201,7 @@ export function CustomerAppView({ car, isMockup = false }: CustomerAppViewProps)
                 <span className="text-[10px] uppercase tracking-wider font-semibold text-[#8E8E93]">
                   Conducteur enregistré
                 </span>
-                <span className="inline-flex items-center gap-1 text-[10px] font-semibold text-[#0D6D70] bg-[#E6F4F4] px-2 py-0.5 rounded-full">
+                <span className="inline-flex items-center gap-1 text-[10px] font-semibold text-[#D40001] bg-[#FDECEC] px-2 py-0.5 rounded-full">
                   <Check className="w-2.5 h-2.5 stroke-[3]" />
                   Contrat actif
                 </span>
@@ -237,19 +237,19 @@ export function CustomerAppView({ car, isMockup = false }: CustomerAppViewProps)
           <button
             type="button"
             onClick={() => setScreen('dashboard')}
-            className="w-full py-3.5 px-6 rounded-2xl bg-[#2DD4BF] hover:bg-[#14B8A6] active:scale-[0.98] text-[#042F2E] font-bold text-[15px] tracking-tight transition-all duration-200 flex items-center justify-center gap-2 shadow-[0_4px_16px_rgba(45,212,191,0.35)] cursor-pointer"
+            className="w-full py-3.5 px-6 rounded-2xl bg-[#FC0001] hover:bg-[#D40001] active:scale-[0.98] text-white font-bold text-[15px] tracking-tight transition-all duration-200 flex items-center justify-center gap-2 shadow-[0_4px_16px_rgba(252,0,1,0.35)] cursor-pointer"
           >
             <span>C&apos;est moi</span>
             <ArrowRight className="w-4 h-4 stroke-[2.5]" />
           </button>
 
           <div className="flex items-center justify-center gap-2 text-[11.5px] text-[#4B5563] font-medium py-1">
-            <ShieldCheck className="w-4 h-4 text-[#0D6D70]" />
+            <ShieldCheck className="w-4 h-4 text-[#D40001]" />
             <span>Session sécurisée · Clé digitale vérifiée</span>
           </div>
 
           <p className="text-[10px] text-center text-[#9CA3AF] leading-tight">
-            IZEM MOTORS · Remise aéroportuaire 24/7 sans formalité d&apos;attente.
+            Location voiture RDL · Remise aéroportuaire 24/7 sans formalité d&apos;attente.
           </p>
         </div>
       </div>
@@ -280,29 +280,29 @@ export function CustomerAppView({ car, isMockup = false }: CustomerAppViewProps)
               <button
                 type="button"
                 onClick={() => setScreen('welcome')}
-                className="w-10 h-10 rounded-2xl bg-[#0D6D70] border border-[#0D6D70]/20 flex items-center justify-center shadow-sm p-1 cursor-pointer hover:opacity-90 active:scale-95 transition-all flex-shrink-0"
+                className="w-10 h-10 rounded-2xl bg-white border border-black/[0.08] flex items-center justify-center shadow-sm p-1 cursor-pointer hover:opacity-90 active:scale-95 transition-all flex-shrink-0"
                 title="Revenir à l'accueil"
               >
                 <img
-                  src="/images/izem-emblem.png"
-                  alt="IZEM MOTORS"
-                  className="w-full h-full object-contain filter drop-shadow-[0_1px_3px_rgba(0,0,0,0.3)]"
+                  src="/images/rdl-logo.png"
+                  alt="Location voiture RDL"
+                  className="w-full h-full object-contain"
                 />
               </button>
               <div>
                 <div className="text-[13px] font-black text-[#111827] leading-none mb-0.5">
-                  IZEM MOTORS
+                  Location voiture RDL
                 </div>
                 <div className="text-[10.5px] font-medium text-[#6B7280]">
-                  Aéroport d&apos;Alger
+                  Alger &amp; Aéroport
                 </div>
               </div>
             </div>
 
             {/* Right: "Véhicule prêt" Pill + Client Avatar Initials */}
             <div className="flex items-center gap-2">
-              <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#E2F4F4] border border-[#0D6D70]/20 text-[#0D6D70] text-[11px] font-semibold tracking-tight shadow-xs">
-                <ShieldCheck className="w-3.5 h-3.5 text-[#0D6D70]" />
+              <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#FDECEC] border border-[#D40001]/20 text-[#D40001] text-[11px] font-semibold tracking-tight shadow-xs">
+                <ShieldCheck className="w-3.5 h-3.5 text-[#D40001]" />
                 <span>Véhicule prêt</span>
               </div>
               <div className="w-8 h-8 rounded-full bg-[#111827] text-white flex items-center justify-center text-[11px] font-bold tracking-tight shadow-sm flex-shrink-0">
@@ -411,9 +411,9 @@ export function CustomerAppView({ car, isMockup = false }: CustomerAppViewProps)
                 <button
                   type="button"
                   onClick={() => setIsTrackingExpanded(!isTrackingExpanded)}
-                  className="w-full py-2.5 px-4 rounded-xl bg-[#2DD4BF] hover:bg-[#14B8A6] active:scale-[0.98] text-[#042F2E] font-bold text-[13px] tracking-tight transition-all duration-200 flex items-center justify-center gap-2 shadow-sm cursor-pointer"
+                  className="w-full py-2.5 px-4 rounded-xl bg-[#FC0001] hover:bg-[#D40001] active:scale-[0.98] text-white font-bold text-[13px] tracking-tight transition-all duration-200 flex items-center justify-center gap-2 shadow-sm cursor-pointer"
                 >
-                  <Gauge className="w-4 h-4 text-[#042F2E]" />
+                  <Gauge className="w-4 h-4 text-white" />
                   <span>Suivi de cette location</span>
                   <ChevronDown
                     className="w-4 h-4 transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)]"
@@ -464,7 +464,7 @@ export function CustomerAppView({ car, isMockup = false }: CustomerAppViewProps)
                         cx="40"
                         cy="40"
                         r="34"
-                        stroke="#14B8A6"
+                        stroke="#FC0001"
                         strokeWidth="7"
                         fill="transparent"
                         strokeDasharray="213.6"
@@ -488,11 +488,11 @@ export function CustomerAppView({ car, isMockup = false }: CustomerAppViewProps)
                       Restitution prévue
                     </div>
                     <div className="text-[11px] text-[#4B5563] flex items-center gap-1.5 mb-1">
-                      <Clock className="w-3.5 h-3.5 text-[#0D6D70] flex-shrink-0" />
+                      <Clock className="w-3.5 h-3.5 text-[#D40001] flex-shrink-0" />
                       <span>{car.rental?.endDate || '24 oct. 2026 à 18:00'}</span>
                     </div>
                     <div className="text-[11px] text-[#4B5563] flex items-center gap-1.5">
-                      <MapPin className="w-3.5 h-3.5 text-[#0D6D70] flex-shrink-0" />
+                      <MapPin className="w-3.5 h-3.5 text-[#D40001] flex-shrink-0" />
                       <span className="truncate">{returnLocation}</span>
                     </div>
                   </div>
@@ -511,7 +511,7 @@ export function CustomerAppView({ car, isMockup = false }: CustomerAppViewProps)
 
                 <div className="bg-white rounded-xl p-3 border border-black/[0.06] shadow-sm">
                   <div className="flex items-center gap-2 mb-1">
-                    <ShieldCheck className="w-4 h-4 text-[#0D6D70]" />
+                    <ShieldCheck className="w-4 h-4 text-[#D40001]" />
                     <span className="text-[11px] font-bold text-[#111827]">Assurance</span>
                   </div>
                   <div className="text-[11px] text-[#4B5563]">Tous risques incluse</div>
@@ -551,10 +551,10 @@ export function CustomerAppView({ car, isMockup = false }: CustomerAppViewProps)
                     {/* Brand & Rating Details */}
                     <div>
                       <div className="text-[13px] font-bold text-[#111827] leading-none mb-1">
-                        Avis Google · IZEM MOTORS
+                        Avis Google · Location voiture RDL
                       </div>
                       <div className="flex items-center gap-1.5 text-[11.5px]">
-                        <span className="font-extrabold text-[#111827]">4,9</span>
+                        <span className="font-extrabold text-[#111827]">4,4</span>
                         <div className="flex items-center text-[#F59E0B]">
                           {[1, 2, 3, 4, 5].map((s) => (
                             <Star
@@ -563,13 +563,13 @@ export function CustomerAppView({ car, isMockup = false }: CustomerAppViewProps)
                             />
                           ))}
                         </div>
-                        <span className="text-[#6B7280] font-medium">(142 avis vérifiés)</span>
+                        <span className="text-[#6B7280] font-medium">(9 avis vérifiés)</span>
                       </div>
                     </div>
                   </div>
 
                   {/* Right button pill */}
-                  <span className="px-2.5 py-1 rounded-full bg-[#E6F4F4] text-[#0D6D70] font-bold text-[11px] flex items-center gap-1">
+                  <span className="px-2.5 py-1 rounded-full bg-[#FDECEC] text-[#D40001] font-bold text-[11px] flex items-center gap-1">
                     <Edit3 className="w-3 h-3" />
                     <span>Noter</span>
                   </span>
@@ -578,7 +578,7 @@ export function CustomerAppView({ car, isMockup = false }: CustomerAppViewProps)
 
               {/* 4. Direct 24/7 Assistance Call Button */}
               <a
-                href="tel:+213772233664"
+                href="tel:+213556584307"
                 className="w-full py-3 px-4 rounded-xl bg-white hover:bg-slate-50 border border-black/[0.08] shadow-sm flex items-center justify-between text-[#111827] active:scale-[0.98] transition-transform"
               >
                 <div className="flex items-center gap-2.5">
@@ -587,10 +587,10 @@ export function CustomerAppView({ car, isMockup = false }: CustomerAppViewProps)
                   </div>
                   <div className="text-left">
                     <div className="text-[12px] font-bold leading-none mb-0.5">
-                      Assistance 24/7 IZEM MOTORS
+                      Assistance 24/7 Location voiture RDL
                     </div>
                     <div className="text-[10px] text-[#6B7280]">
-                      Agent dédié à l&apos;Aéroport d&apos;Alger
+                      0556 58 43 07 · Alger &amp; Aéroport
                     </div>
                   </div>
                 </div>
@@ -648,10 +648,10 @@ export function CustomerAppView({ car, isMockup = false }: CustomerAppViewProps)
                 </div>
                 <div>
                   <h3 className="text-[15px] font-bold text-[#111827] leading-tight">
-                    Votre avis sur IZEM MOTORS
+                    Votre avis sur Location voiture RDL
                   </h3>
                   <p className="text-[11.5px] text-[#6B7280]">
-                    Partagez votre séjour à l&apos;Aéroport d&apos;Alger
+                    Partagez votre expérience à Alger
                   </p>
                 </div>
               </div>
@@ -699,7 +699,7 @@ export function CustomerAppView({ car, isMockup = false }: CustomerAppViewProps)
               onChange={(e) => setReviewText(e.target.value)}
               rows={4}
               placeholder="Écrivez votre avis ici (accueil à l'aéroport d'Alger, propreté de la voiture, ponctualité...)..."
-              className="w-full rounded-2xl p-3.5 bg-[#F9FAFB] border border-black/[0.08] text-[13px] text-[#111827] placeholder:text-[#9CA3AF] focus:outline-none focus:border-[#2DD4BF] focus:bg-white transition-all resize-none mb-3"
+              className="w-full rounded-2xl p-3.5 bg-[#F9FAFB] border border-black/[0.08] text-[13px] text-[#111827] placeholder:text-[#9CA3AF] focus:outline-none focus:border-[#FC0001] focus:bg-white transition-all resize-none mb-3"
             />
 
             {/* Confirmation Toast Alert */}
@@ -715,7 +715,7 @@ export function CustomerAppView({ car, isMockup = false }: CustomerAppViewProps)
               <button
                 type="button"
                 onClick={handlePublishGoogleReview}
-                className="w-full py-3.5 px-4 rounded-2xl bg-[#2DD4BF] hover:bg-[#14B8A6] active:scale-[0.98] text-[#042F2E] font-bold text-[14px] transition-all flex items-center justify-center gap-2 shadow-[0_4px_16px_rgba(45,212,191,0.35)] cursor-pointer"
+                className="w-full py-3.5 px-4 rounded-2xl bg-[#FC0001] hover:bg-[#D40001] active:scale-[0.98] text-white font-bold text-[14px] transition-all flex items-center justify-center gap-2 shadow-[0_4px_16px_rgba(252,0,1,0.35)] cursor-pointer"
               >
                 <Copy className="w-4 h-4" />
                 <span>Publier sur Google</span>

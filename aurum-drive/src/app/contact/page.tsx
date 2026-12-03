@@ -71,7 +71,7 @@ export default function ContactPage() {
   };
 
   const waUrl = `https://wa.me/${BRAND.whatsapp}?text=${encodeURIComponent(
-    "Bonjour IZEM MOTORS, je souhaite des renseignements sur la location d'un véhicule à l'aéroport d'Alger."
+    "Bonjour Location voiture RDL, je souhaite des renseignements sur la location d'un véhicule à Alger."
   )}`;
 
   return (
@@ -90,7 +90,7 @@ export default function ContactPage() {
             <div
               className="absolute inset-x-0 w-full h-[145%] -top-[20%] bg-cover bg-no-repeat"
               style={{
-                backgroundImage: `url('${siteConfig.contact_bg_image || "/images/bbg.jpg"}')`,
+                backgroundImage: `url('${siteConfig.contact_bg_image || "/images/hero-fleet-poster.jpg"}')`,
                 backgroundPosition: "center 48%",
               }}
             />
@@ -109,22 +109,22 @@ export default function ContactPage() {
 
             {/* Desktop Nav Links */}
             <nav className="hidden md:flex items-center gap-7 text-sm font-medium text-white/90">
-              <Link href="/" className="hover:text-[#0B7584] transition-colors">
+              <Link href="/" className="hover:text-[#FC0001] transition-colors">
                 Accueil
               </Link>
-              <Link href={ROUTES.fleet} className="hover:text-[#0B7584] transition-colors">
+              <Link href={ROUTES.fleet} className="hover:text-[#FC0001] transition-colors">
                 Flotte
               </Link>
-              <Link href={ROUTES.services} className="hover:text-[#0B7584] transition-colors">
+              <Link href={ROUTES.services} className="hover:text-[#FC0001] transition-colors">
                 Prestations
               </Link>
-              <Link href={ROUTES.about} className="hover:text-[#0B7584] transition-colors">
+              <Link href={ROUTES.about} className="hover:text-[#FC0001] transition-colors">
                 À Propos
               </Link>
-              <Link href={ROUTES.faq} className="hover:text-[#0B7584] transition-colors">
+              <Link href={ROUTES.faq} className="hover:text-[#FC0001] transition-colors">
                 FAQ
               </Link>
-              <Link href={ROUTES.contact} className="text-[#0B7584] font-semibold hover:text-white transition-colors">
+              <Link href={ROUTES.contact} className="text-[#FC0001] font-semibold hover:text-white transition-colors">
                 Contact
               </Link>
             </nav>
@@ -143,7 +143,7 @@ export default function ContactPage() {
                   transition: "background var(--dur-hover, 180ms) ease-out, color var(--dur-hover, 180ms) ease-out",
                 }}
               >
-                <span className="w-5 h-5 rounded-full bg-[#0B7584] text-white flex items-center justify-center shrink-0">
+                <span className="w-5 h-5 rounded-full bg-[#FC0001] text-white flex items-center justify-center shrink-0">
                   <ArrowRight size={12} strokeWidth={2.5} />
                 </span>
                 <span>Réserver</span>
@@ -185,7 +185,7 @@ export default function ContactPage() {
                   padding: "8px 18px",
                 }}
               >
-                <Link href="/" className="text-white hover:text-[#0B7584] transition-colors">
+                <Link href="/" className="text-white hover:text-[#FC0001] transition-colors">
                   Accueil
                 </Link>
                 <span className="mx-2 text-white/70">/</span>
@@ -208,7 +208,7 @@ export default function ContactPage() {
             <div className="relative aspect-[4/3] w-full rounded-2xl overflow-hidden shadow-sm bg-gray-100">
               <Image
                 src={siteConfig.contact_client_image || "/images/contact-us-image.jpg"}
-                alt="Service client IZEM MOTORS"
+                alt="Service client Location voiture RDL"
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 40vw"
@@ -221,7 +221,7 @@ export default function ContactPage() {
               <h2 className="text-lg font-bold text-gray-950 tracking-tight">
                 Coordonnées de l&apos;agence :
               </h2>
-              <div className="w-12 h-0.5 bg-[#0B7584] mt-1.5 mb-5 rounded-full" />
+              <div className="w-12 h-0.5 bg-[#FC0001] mt-1.5 mb-5 rounded-full" />
 
               {/* Clean inline contact rows (Rentgo style, no bulky cards) */}
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
@@ -230,36 +230,38 @@ export default function ContactPage() {
                   href={`tel:${BRAND.phone}`}
                   className="flex items-center gap-3.5 group p-1"
                 >
-                  <div className="w-10 h-10 rounded-full bg-[#0B7584]/10 text-[#0B7584] group-hover:bg-[#0B7584] group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
+                  <div className="w-10 h-10 rounded-full bg-[#FC0001]/10 text-[#FC0001] group-hover:bg-[#FC0001] group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
                     <Phone size={17} />
                   </div>
                   <div>
                     <div className="text-[11px] text-gray-500 font-medium">
-                      Téléphone direct 24/7 :
+                      Téléphone direct 24h/24, 7j/7 :
                     </div>
-                    <div className="text-sm font-bold text-gray-950 group-hover:text-[#0B7584] transition-colors">
+                    <div className="text-sm font-bold text-gray-950 group-hover:text-[#FC0001] transition-colors">
                       {BRAND.phone}
                     </div>
                   </div>
                 </a>
 
-                {/* Email */}
-                <a
-                  href={`mailto:${BRAND.email}`}
-                  className="flex items-center gap-3.5 group p-1"
-                >
-                  <div className="w-10 h-10 rounded-full bg-[#0B7584]/10 text-[#0B7584] group-hover:bg-[#0B7584] group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
-                    <Mail size={17} />
-                  </div>
-                  <div>
-                    <div className="text-[11px] text-gray-500 font-medium">
-                      Courriel officiel :
+                {/* Email (only if configured) */}
+                {BRAND.email && (
+                  <a
+                    href={`mailto:${BRAND.email}`}
+                    className="flex items-center gap-3.5 group p-1"
+                  >
+                    <div className="w-10 h-10 rounded-full bg-[#FC0001]/10 text-[#FC0001] group-hover:bg-[#FC0001] group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
+                      <Mail size={17} />
                     </div>
-                    <div className="text-sm font-bold text-gray-950 group-hover:text-[#0B7584] transition-colors">
-                      {BRAND.email}
+                    <div>
+                      <div className="text-[11px] text-gray-500 font-medium">
+                        Courriel officiel :
+                      </div>
+                      <div className="text-sm font-bold text-gray-950 group-hover:text-[#FC0001] transition-colors">
+                        {BRAND.email}
+                      </div>
                     </div>
-                  </div>
-                </a>
+                  </a>
+                )}
 
                 {/* WhatsApp */}
                 <a
@@ -273,29 +275,34 @@ export default function ContactPage() {
                   </div>
                   <div>
                     <div className="text-[11px] text-gray-500 font-medium flex items-center gap-1.5">
-                      <span>WhatsApp prioritaire :</span>
+                      <span>WhatsApp prioritaire 24/7 :</span>
                       <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
                     </div>
                     <div className="text-sm font-bold text-gray-950 group-hover:text-emerald-600 transition-colors">
-                      Discuter sur WhatsApp
+                      Discuter sur WhatsApp ({BRAND.phone})
                     </div>
                   </div>
                 </a>
 
                 {/* Showroom & Airport */}
-                <div className="flex items-center gap-3.5 p-1">
-                  <div className="w-10 h-10 rounded-full bg-[#0B7584]/10 text-[#0B7584] flex items-center justify-center shrink-0">
+                <a
+                  href={BRAND.googleMaps}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-3.5 group p-1"
+                >
+                  <div className="w-10 h-10 rounded-full bg-[#FC0001]/10 text-[#FC0001] group-hover:bg-[#FC0001] group-hover:text-white flex items-center justify-center shrink-0 transition-colors">
                     <MapPin size={17} />
                   </div>
                   <div>
                     <div className="text-[11px] text-gray-500 font-medium">
-                      Showroom & Aéroport Alger :
+                      Agence &amp; Aéroport Alger :
                     </div>
-                    <div className="text-sm font-bold text-gray-950">
-                      Terminal 1, Ouest & Kouba
+                    <div className="text-sm font-bold text-gray-950 group-hover:text-[#FC0001] transition-colors">
+                      Gué de Constantine &amp; Aéroport d&apos;Alger
                     </div>
                   </div>
-                </div>
+                </a>
               </div>
             </div>
           </div>
@@ -304,7 +311,7 @@ export default function ContactPage() {
           <div data-pop="right" className="lg:col-span-7 bg-[#F7F8FA] border border-gray-200/80 rounded-2xl sm:rounded-3xl p-6 sm:p-9 shadow-xs">
             <div className="space-y-2 mb-6">
               <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full text-[11px] font-semibold bg-white border border-gray-200 text-gray-700 shadow-2xs">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#0B7584]" />
+                <span className="w-1.5 h-1.5 rounded-full bg-[#FC0001]" />
                 <span>Contactez-nous</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-950 tracking-tight">
@@ -331,7 +338,7 @@ export default function ContactPage() {
                 <div className="pt-1">
                   <button
                     onClick={() => setSubmitted(false)}
-                    className="text-xs font-bold text-[#0B7584] hover:underline"
+                    className="text-xs font-bold text-[#FC0001] hover:underline"
                   >
                     Envoyer un autre message
                   </button>
@@ -350,7 +357,7 @@ export default function ContactPage() {
                       onChange={(e) =>
                         setFormData({ ...formData, firstName: e.target.value })
                       }
-                      className="w-full bg-[#ECEEF2]/70 hover:bg-[#ECEEF2] focus:bg-white border border-transparent focus:border-[#0B7584] rounded-xl px-4 py-2.5 text-xs sm:text-sm text-gray-950 placeholder:text-gray-400 outline-none transition-colors"
+                      className="w-full bg-[#ECEEF2]/70 hover:bg-[#ECEEF2] focus:bg-white border border-transparent focus:border-[#FC0001] rounded-xl px-4 py-2.5 text-xs sm:text-sm text-gray-950 placeholder:text-gray-400 outline-none transition-colors"
                     />
                   </div>
                   <div>
@@ -362,7 +369,7 @@ export default function ContactPage() {
                       onChange={(e) =>
                         setFormData({ ...formData, lastName: e.target.value })
                       }
-                      className="w-full bg-[#ECEEF2]/70 hover:bg-[#ECEEF2] focus:bg-white border border-transparent focus:border-[#0B7584] rounded-xl px-4 py-2.5 text-xs sm:text-sm text-gray-950 placeholder:text-gray-400 outline-none transition-colors"
+                      className="w-full bg-[#ECEEF2]/70 hover:bg-[#ECEEF2] focus:bg-white border border-transparent focus:border-[#FC0001] rounded-xl px-4 py-2.5 text-xs sm:text-sm text-gray-950 placeholder:text-gray-400 outline-none transition-colors"
                     />
                   </div>
                 </div>
@@ -378,7 +385,7 @@ export default function ContactPage() {
                       onChange={(e) =>
                         setFormData({ ...formData, phone: e.target.value })
                       }
-                      className="w-full bg-[#ECEEF2]/70 hover:bg-[#ECEEF2] focus:bg-white border border-transparent focus:border-[#0B7584] rounded-xl px-4 py-2.5 text-xs sm:text-sm text-gray-950 placeholder:text-gray-400 outline-none transition-colors"
+                      className="w-full bg-[#ECEEF2]/70 hover:bg-[#ECEEF2] focus:bg-white border border-transparent focus:border-[#FC0001] rounded-xl px-4 py-2.5 text-xs sm:text-sm text-gray-950 placeholder:text-gray-400 outline-none transition-colors"
                     />
                   </div>
                   <div>
@@ -390,7 +397,7 @@ export default function ContactPage() {
                       onChange={(e) =>
                         setFormData({ ...formData, email: e.target.value })
                       }
-                      className="w-full bg-[#ECEEF2]/70 hover:bg-[#ECEEF2] focus:bg-white border border-transparent focus:border-[#0B7584] rounded-xl px-4 py-2.5 text-xs sm:text-sm text-gray-950 placeholder:text-gray-400 outline-none transition-colors"
+                      className="w-full bg-[#ECEEF2]/70 hover:bg-[#ECEEF2] focus:bg-white border border-transparent focus:border-[#FC0001] rounded-xl px-4 py-2.5 text-xs sm:text-sm text-gray-950 placeholder:text-gray-400 outline-none transition-colors"
                     />
                   </div>
                 </div>
@@ -402,7 +409,7 @@ export default function ContactPage() {
                     onChange={(e) =>
                       setFormData({ ...formData, subject: e.target.value })
                     }
-                    className="w-full bg-[#ECEEF2]/70 hover:bg-[#ECEEF2] focus:bg-white border border-transparent focus:border-[#0B7584] rounded-xl px-4 py-2.5 text-xs sm:text-sm text-gray-950 outline-none transition-colors cursor-pointer"
+                    className="w-full bg-[#ECEEF2]/70 hover:bg-[#ECEEF2] focus:bg-white border border-transparent focus:border-[#FC0001] rounded-xl px-4 py-2.5 text-xs sm:text-sm text-gray-950 outline-none transition-colors cursor-pointer"
                   >
                     <option value="Location standard">Location de courte durée</option>
                     <option value="Location longue durée">Location moyenne ou longue durée</option>
@@ -422,7 +429,7 @@ export default function ContactPage() {
                     onChange={(e) =>
                       setFormData({ ...formData, message: e.target.value })
                     }
-                    className="w-full bg-[#ECEEF2]/70 hover:bg-[#ECEEF2] focus:bg-white border border-transparent focus:border-[#0B7584] rounded-xl px-4 py-2.5 text-xs sm:text-sm text-gray-950 placeholder:text-gray-400 outline-none transition-colors resize-y"
+                    className="w-full bg-[#ECEEF2]/70 hover:bg-[#ECEEF2] focus:bg-white border border-transparent focus:border-[#FC0001] rounded-xl px-4 py-2.5 text-xs sm:text-sm text-gray-950 placeholder:text-gray-400 outline-none transition-colors resize-y"
                   />
                 </div>
 
@@ -431,7 +438,7 @@ export default function ContactPage() {
                   <button
                     type="submit"
                     disabled={sending}
-                    className="inline-flex items-center gap-2.5 bg-[#0B7584] hover:bg-[#085A66] text-white font-bold text-xs sm:text-sm px-7 py-3 rounded-full shadow-md shadow-[#0B7584]/25 transition-transform hover:scale-[1.02] cursor-pointer disabled:opacity-50"
+                    className="inline-flex items-center gap-2.5 bg-[#FC0001] hover:bg-[#D40001] text-white font-bold text-xs sm:text-sm px-7 py-3 rounded-full shadow-md shadow-[#FC0001]/25 transition-transform hover:scale-[1.02] cursor-pointer disabled:opacity-50"
                   >
                     <span>{sending ? "Envoi en cours..." : "Envoyer le message"}</span>
                     <span className="w-5 h-5 rounded-full bg-black/70 text-white flex items-center justify-center shrink-0">
@@ -451,7 +458,7 @@ export default function ContactPage() {
           {/* Centered Heading */}
           <div className="text-center max-w-2xl mx-auto mb-10 space-y-2">
             <div className="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full text-[11px] font-semibold bg-white border border-gray-200 text-gray-700 shadow-2xs">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#0B7584]" />
+              <span className="w-1.5 h-1.5 rounded-full bg-[#FC0001]" />
               <span>Nos Points de Retrait</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-950 tracking-tight">
@@ -464,11 +471,11 @@ export default function ContactPage() {
 
           {/* Interactive Map & Locations Box */}
           <div className="rounded-2xl sm:rounded-3xl overflow-hidden border border-gray-200/90 shadow-sm bg-white grid grid-cols-1 lg:grid-cols-12">
-            {/* Embedded Google Map — IZEM MOTORS exact location */}
+            {/* Embedded Google Map — Location voiture RDL exact location */}
             <div className="lg:col-span-8 min-h-[340px] relative bg-gray-100">
               <iframe
-                title="Carte IZEM MOTORS Aéroport Alger"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12790.564220029748!2d3.1556189871582028!3d36.73118100000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128e5360434cb055%3A0x8f62ecf6fd289b6f!2sIZEM%20MOTORS%20%7C%20Location%20de%20voitures%20A%C3%A9roport%20Alger!5e0!3m2!1sfr!2sdz!4v1793465814167!5m2!1sfr!2sdz"
+                title="Carte Location voiture RDL Gué de Constantine Alger"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51179.32261030744!2d3.0091378486328146!3d36.70556220000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128fad0079786853%3A0x6b258bc6e12e593e!2sLocation%20voiture%20RDL!5e0!3m2!1sfr!2sdz!4v1796150526053!5m2!1sfr!2sdz"
                 className="w-full h-full min-h-[340px] border-0"
                 allowFullScreen
                 loading="lazy"
@@ -486,40 +493,49 @@ export default function ContactPage() {
                 <div className="space-y-3.5">
                   <div className="space-y-1">
                     <div className="flex items-center gap-2 text-xs font-bold text-gray-950">
-                      <Navigation size={13} className="text-[#0B7584]" />
+                      <Navigation size={13} className="text-[#FC0001]" />
                       <span>Aéroport Houari Boumediene</span>
                     </div>
                     <p className="text-[11px] text-gray-500 pl-5">
-                      Terminaux 1 & Ouest — Livraison & reprise 24h/24, 7j/7 sans attente
+                      Livraison &amp; retour gratuits 24h/24, 7j/7 directement à votre arrivée
                     </p>
                   </div>
 
                   <div className="space-y-1">
                     <div className="flex items-center gap-2 text-xs font-bold text-gray-950">
-                      <MapPin size={13} className="text-[#0B7584]" />
-                      <span>Agence IZEM MOTORS</span>
+                      <MapPin size={13} className="text-[#FC0001]" />
+                      <span>Agence Location voiture RDL</span>
                     </div>
                     <p className="text-[11px] text-gray-500 pl-5">
-                      Alger — Ouvert 7j/7 de 09h00 à 19h00
+                      Gué de Constantine, Alger — Ouvert 24h/24, 7j/7
                     </p>
                   </div>
 
                   <div className="space-y-1">
                     <div className="flex items-center gap-2 text-xs font-bold text-gray-950">
-                      <Clock size={13} className="text-[#0B7584]" />
-                      <span>Livraison personnalisée</span>
+                      <Clock size={13} className="text-[#FC0001]" />
+                      <span>Horaires &amp; disponibilité H24</span>
                     </div>
                     <p className="text-[11px] text-gray-500 pl-5">
-                      Dépose directe à votre hôtel ou résidence sur rendez-vous
+                      Remise et restitution adaptées à votre horaire de vol, même de nuit
                     </p>
                   </div>
                 </div>
               </div>
 
-              <div className="pt-3 border-t border-gray-200">
+              <div className="pt-3 border-t border-gray-200 space-y-2">
+                <a
+                  href={BRAND.googleMaps}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-between w-full text-xs font-bold text-[#FC0001] bg-[#FC0001]/10 hover:bg-[#FC0001]/15 px-4 py-2 rounded-xl transition-colors"
+                >
+                  <span>Ouvrir l&apos;itinéraire Google Maps</span>
+                  <ArrowRight size={13} />
+                </a>
                 <Link
                   href={ROUTES.fleet}
-                  className="inline-flex items-center justify-between w-full text-xs font-bold text-white bg-[#14181F] hover:bg-[#0B7584] px-4 py-2.5 rounded-xl transition-colors"
+                  className="inline-flex items-center justify-between w-full text-xs font-bold text-white bg-[#14181F] hover:bg-[#FC0001] px-4 py-2.5 rounded-xl transition-colors"
                 >
                   <span>Choisir un véhicule</span>
                   <ArrowRight size={13} />

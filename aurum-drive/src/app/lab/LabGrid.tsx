@@ -36,7 +36,7 @@ export function LabGrid() {
       <div style={{ maxWidth: "var(--container)", margin: "0 auto" }}>
         <div style={{ marginBottom: "3rem" }}>
           <p style={{ color: "var(--ivory-mute)", fontSize: "var(--fs-micro)", letterSpacing: ".1em", textTransform: "uppercase", marginBottom: ".5rem" }}>
-            IZEM MOTORS — Redesign
+            Location voiture RDL — Design System
           </p>
           <h1 style={{ fontFamily: "var(--font-display)", fontSize: "var(--fs-h2)", color: "var(--ivory)", marginBottom: ".75rem" }}>
             Lab

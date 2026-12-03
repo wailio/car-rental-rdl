@@ -1,6 +1,5 @@
-// ─── IZEM MOTORS · Categories Register ──────────────────────────────────────────
-// Governed by docs/redesign/03-BRAND-AND-CONTENT.md & 06-PAGE-SPECS.md
-// Clean French copy, no banned luxury clichés.
+// ─── Location voiture RDL · Categories Register ──────────────────────────────────
+// Clean French copy tailored to the RDL fleet.
 
 export interface Category {
   id: string;
@@ -21,18 +20,8 @@ export const categories: Category[] = [
     minAge: 21,
     licenceYears: 1,
     deposit: 30000,
-    priceFrom: 8500,
-    description: "Crossover citadin surélevé, sobre et agile pour manœuvrer facilement dans Alger.",
-  },
-  {
-    id: "berline",
-    name: "Berline",
-    slug: "berline",
-    minAge: 23,
-    licenceYears: 2,
-    deposit: 60000,
-    priceFrom: 10500,
-    description: "Grand coffre de 512 L et confort soigné pour les familles et longs trajets autoroutiers.",
+    priceFrom: 6500,
+    description: "Citadine maniable et sobre pour circuler et stationner facilement en ville.",
   },
   {
     id: "compacte",
@@ -41,18 +30,18 @@ export const categories: Category[] = [
     minAge: 21,
     licenceYears: 1,
     deposit: 40000,
-    priceFrom: 12000,
-    description: "Conduite fluide, format polyvalent et connectivité moderne pour vos déplacements pro.",
+    priceFrom: 7000,
+    description: "Skoda Fabia et SEAT Ibiza : format polyvalent et conduite fluide au quotidien.",
   },
   {
-    id: "suv",
-    name: "SUV",
-    slug: "suv",
+    id: "berline",
+    name: "Berline",
+    slug: "berline",
     minAge: 23,
     licenceYears: 2,
-    deposit: 80000,
-    priceFrom: 15000,
-    description: "Moteur 174 ch, caméra 360° et toit panoramique pour voyager avec sérénité.",
+    deposit: 50000,
+    priceFrom: 7500,
+    description: "Grand coffre de 520 L et confort routier avec la Fiat Tipo pour la famille ou les affaires.",
   },
   {
     id: "utilitaire",
@@ -60,18 +49,18 @@ export const categories: Category[] = [
     slug: "crossover",
     minAge: 21,
     licenceYears: 2,
-    deposit: 50000,
-    priceFrom: 17000,
-    description: "Position haute, modularité allemande et sécurité optimale sur tous les axes routiers.",
+    deposit: 45000,
+    priceFrom: 7000,
+    description: "Livan X3 Pro surélevé, pratique en ville comme sur rocade avec boîte automatique.",
   },
   {
-    id: "premium",
-    name: "Premium",
-    slug: "premium",
-    minAge: 25,
-    licenceYears: 3,
-    deposit: 150000,
-    priceFrom: 22000,
-    description: "Boîte S-Tronic, finitions soignées et technologies de pointe pour vos rendez-vous.",
+    id: "suv",
+    name: "SUV",
+    slug: "suv",
+    minAge: 23,
+    licenceYears: 2,
+    deposit: 70000,
+    priceFrom: 8000,
+    description: "Dacia Duster 2024+ et Volkswagen T-Cross : espace généreux, hauteur de caisse et confort sur route.",
   },
 ];

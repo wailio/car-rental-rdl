@@ -58,7 +58,7 @@ export function IosLocationDropdown({
         <span className="text-[11px] font-semibold uppercase tracking-wider text-white/50">
           Point de retrait
         </span>
-        <span className="text-[10px] text-[#0B7584] font-medium">
+        <span className="text-[10px] text-[#FC0001] font-medium">
           Remise 24h/24
         </span>
       </div>
@@ -78,14 +78,14 @@ export function IosLocationDropdown({
               }}
               className={`w-full flex items-center justify-between px-3.5 py-2.5 rounded-xl text-left transition-all duration-200 cursor-pointer ${
                 isSelected
-                  ? 'bg-[#0B7584]/20 border border-[#0B7584]/40 text-white'
+                  ? 'bg-[#FC0001]/20 border border-[#FC0001]/40 text-white'
                   : 'text-white/85 hover:bg-white/10 hover:text-white border border-transparent'
               }`}
             >
               <div className="flex items-center gap-2.5 min-w-0">
                 <div
                   className={`w-7 h-7 rounded-lg flex items-center justify-center shrink-0 ${
-                    isSelected ? 'bg-[#0B7584] text-white' : 'bg-white/10 text-white/70'
+                    isSelected ? 'bg-[#FC0001] text-white' : 'bg-white/10 text-white/70'
                   }`}
                 >
                   <MapPin size={14} />
@@ -101,7 +101,7 @@ export function IosLocationDropdown({
               </div>
 
               {isSelected && (
-                <div className="w-5 h-5 rounded-full bg-[#0B7584] flex items-center justify-center text-white shrink-0 ml-2 shadow-sm">
+                <div className="w-5 h-5 rounded-full bg-[#FC0001] flex items-center justify-center text-white shrink-0 ml-2 shadow-sm">
                   <Check size={12} strokeWidth={3} />
                 </div>
               )}

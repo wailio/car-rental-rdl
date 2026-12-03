@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { LabGrid } from "./LabGrid";
 
 export const metadata: Metadata = {
-  title: "Lab — IZEM MOTORS",
+  title: "Lab — Location voiture RDL",
   robots: { index: false, follow: false },
 };
 

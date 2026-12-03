@@ -190,7 +190,7 @@ export default function MotionLabPage() {
             marginBottom: "4rem",
           }}
         >
-          {["Audi A3", "MG 7", "T-Cross", "Coolray", "Sonet", "MG 5", "GX3 Pro"].map((name, i) => (
+          {["Duster 2024+", "T-Cross", "Skoda Fabia", "SEAT Ibiza", "Fiat Tipo", "Livan X3 Pro", "Fiat 500"].map((name, i) => (
             <div
               key={`${name}-${key}`}
               style={{

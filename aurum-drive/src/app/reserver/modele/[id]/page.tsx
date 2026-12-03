@@ -80,7 +80,7 @@ function Stepper({ current }: { current: 1 | 2 | 3 }) {
                   done
                     ? "bg-emerald-600 text-white shadow-sm"
                     : active
-                    ? "bg-[#0B7584] text-white shadow-md shadow-[#0B7584]/25"
+                    ? "bg-[#FC0001] text-white shadow-md shadow-[#FC0001]/25"
                     : "bg-gray-100 text-gray-400"
                 }`}
               >
@@ -88,7 +88,7 @@ function Stepper({ current }: { current: 1 | 2 | 3 }) {
               </div>
               <span
                 className={`text-[10px] sm:text-xs font-bold truncate transition-colors ${
-                  active ? "text-[#0B7584]" : done ? "text-emerald-700" : "text-gray-400"
+                  active ? "text-[#FC0001]" : done ? "text-emerald-700" : "text-gray-400"
                 }`}
               >
                 {label}
@@ -98,7 +98,7 @@ function Stepper({ current }: { current: 1 | 2 | 3 }) {
             <div className="h-1 rounded-full bg-gray-100 overflow-hidden">
               <div
                 className={`h-full transition-all duration-500 ${
-                  done ? "w-full bg-emerald-600" : active ? "w-full bg-[#0B7584]" : "w-0"
+                  done ? "w-full bg-emerald-600" : active ? "w-full bg-[#FC0001]" : "w-0"
                 }`}
               />
             </div>
@@ -225,7 +225,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
           <Link
             href={`${ROUTES.fleet}?pickup_at=${pickupAt}&return_at=${returnAt}`}
             aria-label="Changer de véhicule ou de dates"
-            className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-gray-500 hover:text-[#0B7584] transition-colors"
+            className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-gray-500 hover:text-[#FC0001] transition-colors"
           >
             <ArrowLeft size={14} aria-hidden="true" />
             Changer de véhicule ou de dates
@@ -246,7 +246,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
             {/* ── Shape 1: Vehicle Summary Card ── */}
             <div className="relative rounded-3xl p-5 sm:p-6 bg-white border border-gray-200 shadow-[0_14px_36px_-8px_rgba(0,0,0,0.08),0_4px_12px_-2px_rgba(0,0,0,0.04)] overflow-hidden">
               {/* Top luxury orange highlight line */}
-              <div className="absolute top-0 left-0 right-0 h-[2.5px] bg-gradient-to-r from-transparent via-[#0B7584] to-transparent pointer-events-none" />
+              <div className="absolute top-0 left-0 right-0 h-[2.5px] bg-gradient-to-r from-transparent via-[#FC0001] to-transparent pointer-events-none" />
 
               <div className="space-y-4">
                 <div className="flex items-center gap-4 min-w-0">
@@ -303,8 +303,8 @@ function ReserveContent({ modelId }: { modelId: string }) {
                     <h2 className="font-sora text-xl font-black text-gray-950 tracking-tight leading-tight mb-1 truncate">
                       {vehicle.name}
                     </h2>
-                    <div className="inline-flex items-center gap-1.5 py-0.5 px-2 rounded-lg bg-cyan-50/90 border border-cyan-200/70">
-                      <span className="text-xs font-extrabold text-[#0B7584] tracking-tight">
+                    <div className="inline-flex items-center gap-1.5 py-0.5 px-2 rounded-lg bg-red-50/90 border border-red-200/70">
+                      <span className="text-xs font-extrabold text-[#FC0001] tracking-tight">
                         {rentalDays} jour{rentalDays > 1 ? "s" : ""} · {vehicle.pricePerDay.toLocaleString("fr-DZ")} DA/j
                       </span>
                     </div>
@@ -317,7 +317,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
                     <span className="text-[10px] font-bold uppercase tracking-wider text-gray-400 block">
                       Total estimé
                     </span>
-                    <div className="font-sora text-2xl sm:text-3xl font-black text-[#0B7584] tracking-tight mt-0.5">
+                    <div className="font-sora text-2xl sm:text-3xl font-black text-[#FC0001] tracking-tight mt-0.5">
                       {totalEstimated.toLocaleString("fr-DZ")}{" "}
                       <span className="text-xs font-bold text-gray-600">DA</span>
                     </div>
@@ -334,7 +334,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
             <div className="rounded-2xl p-3 sm:p-4 bg-white border border-gray-200 shadow-[0_8px_24px_-8px_rgba(0,0,0,0.06),0_2px_6px_-2px_rgba(0,0,0,0.03)] space-y-2.5">
               {/* Dates capsule */}
               <div className="flex items-center gap-3 p-3 rounded-xl bg-[#F8FAFC] border border-gray-200/80 shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)]">
-                <div className="w-8 h-8 rounded-lg bg-cyan-50 border border-cyan-200/60 flex items-center justify-center shrink-0 text-[#0B7584]">
+                <div className="w-8 h-8 rounded-lg bg-red-50 border border-red-200/60 flex items-center justify-center shrink-0 text-[#FC0001]">
                   <Calendar size={15} />
                 </div>
                 <div className="min-w-0">
@@ -349,7 +349,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
 
               {/* Location capsule */}
               <div className="flex items-center gap-3 p-3 rounded-xl bg-[#F8FAFC] border border-gray-200/80 shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)]">
-                <div className="w-8 h-8 rounded-lg bg-cyan-50 border border-cyan-200/60 flex items-center justify-center shrink-0 text-[#0B7584]">
+                <div className="w-8 h-8 rounded-lg bg-red-50 border border-red-200/60 flex items-center justify-center shrink-0 text-[#FC0001]">
                   <MapPin size={15} />
                 </div>
                 <div className="min-w-0">
@@ -364,8 +364,8 @@ function ReserveContent({ modelId }: { modelId: string }) {
             </div>
 
             {/* ── Shape 3: Conditions banner ── */}
-            <div className="flex items-start gap-3 rounded-2xl p-3.5 sm:p-4 bg-cyan-50/80 border border-cyan-200/80 shadow-sm text-xs sm:text-sm text-gray-700">
-              <div className="w-7 h-7 rounded-lg bg-white border border-cyan-200 flex items-center justify-center shrink-0 text-[#0B7584] shadow-sm mt-0.5">
+            <div className="flex items-start gap-3 rounded-2xl p-3.5 sm:p-4 bg-red-50/80 border border-red-200/80 shadow-sm text-xs sm:text-sm text-gray-700">
+              <div className="w-7 h-7 rounded-lg bg-white border border-red-200 flex items-center justify-center shrink-0 text-[#FC0001] shadow-sm mt-0.5">
                 <Shield size={14} />
               </div>
               <p className="m-0 leading-relaxed font-medium">
@@ -394,7 +394,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
 
                   <div className="space-y-1.5">
                     <label htmlFor="fullname" className="text-[11px] uppercase tracking-wider font-bold text-gray-500 block">
-                      Nom et prénom <span className="text-[#0B7584]">*</span>
+                      Nom et prénom <span className="text-[#FC0001]">*</span>
                     </label>
                     <input
                       id="fullname"
@@ -404,14 +404,14 @@ function ReserveContent({ modelId }: { modelId: string }) {
                       placeholder="Karim Benali"
                       value={fullName}
                       onChange={(e) => setFullName(e.target.value)}
-                      className="w-full rounded-xl px-4 py-3 bg-[#F8FAFC] border border-gray-200 focus:border-[#0B7584] focus:ring-2 focus:ring-[#0B7584]/20 text-xs sm:text-sm font-semibold text-gray-900 outline-none transition-all shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)]"
+                      className="w-full rounded-xl px-4 py-3 bg-[#F8FAFC] border border-gray-200 focus:border-[#FC0001] focus:ring-2 focus:ring-[#FC0001]/20 text-xs sm:text-sm font-semibold text-gray-900 outline-none transition-all shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)]"
                     />
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div className="space-y-1.5">
                       <label htmlFor="phone" className="text-[11px] uppercase tracking-wider font-bold text-gray-500 block">
-                        Téléphone <span className="text-[#0B7584]">*</span>
+                        Téléphone <span className="text-[#FC0001]">*</span>
                       </label>
                       <input
                         id="phone"
@@ -421,14 +421,14 @@ function ReserveContent({ modelId }: { modelId: string }) {
                         placeholder="0555 12 34 56"
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
-                        className="w-full rounded-xl px-4 py-3 bg-[#F8FAFC] border border-gray-200 focus:border-[#0B7584] focus:ring-2 focus:ring-[#0B7584]/20 text-xs sm:text-sm font-semibold text-gray-900 outline-none transition-all shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)]"
+                        className="w-full rounded-xl px-4 py-3 bg-[#F8FAFC] border border-gray-200 focus:border-[#FC0001] focus:ring-2 focus:ring-[#FC0001]/20 text-xs sm:text-sm font-semibold text-gray-900 outline-none transition-all shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)]"
                       />
                       <p className="text-[11px] text-gray-400 font-medium">L&apos;agence vous appelle pour confirmer l&apos;heure du départ.</p>
                     </div>
 
                     <div className="space-y-1.5">
                       <label htmlFor="email" className="text-[11px] uppercase tracking-wider font-bold text-gray-500 block">
-                        E-mail <span className="text-[#0B7584]">*</span>
+                        E-mail <span className="text-[#FC0001]">*</span>
                       </label>
                       <input
                         id="email"
@@ -438,7 +438,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
                         placeholder="nom@exemple.dz"
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
-                        className="w-full rounded-xl px-4 py-3 bg-[#F8FAFC] border border-gray-200 focus:border-[#0B7584] focus:ring-2 focus:ring-[#0B7584]/20 text-xs sm:text-sm font-semibold text-gray-900 outline-none transition-all shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)]"
+                        className="w-full rounded-xl px-4 py-3 bg-[#F8FAFC] border border-gray-200 focus:border-[#FC0001] focus:ring-2 focus:ring-[#FC0001]/20 text-xs sm:text-sm font-semibold text-gray-900 outline-none transition-all shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)]"
                       />
                       <p className="text-[11px] text-gray-400 font-medium">L&apos;acceptation vous parvient par écrit.</p>
                     </div>
@@ -447,7 +447,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
                   <div className="flex justify-end pt-3">
                     <button
                       type="submit"
-                      className="flex items-center gap-2 py-3.5 px-7 rounded-full font-sora font-bold text-xs sm:text-sm bg-[#0B7584] hover:bg-[#085A66] text-white shadow-lg shadow-[#0B7584]/25 hover:shadow-xl hover:shadow-[#0B7584]/35 transition-all hover:scale-[1.02] active:scale-[0.98]"
+                      className="flex items-center gap-2 py-3.5 px-7 rounded-full font-sora font-bold text-xs sm:text-sm bg-[#FC0001] hover:bg-[#D40001] text-white shadow-lg shadow-[#FC0001]/25 hover:shadow-xl hover:shadow-[#FC0001]/35 transition-all hover:scale-[1.02] active:scale-[0.98]"
                       aria-label="Continuer vers l'étape 2 : permis de conduire"
                     >
                       <span>Continuer</span>
@@ -467,7 +467,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div className="space-y-1.5">
                       <label htmlFor="licence-date" className="text-[11px] uppercase tracking-wider font-bold text-gray-500 block">
-                        Date de délivrance <span className="text-[#0B7584]">*</span>
+                        Date de délivrance <span className="text-[#FC0001]">*</span>
                       </label>
                       <input
                         id="licence-date"
@@ -477,14 +477,14 @@ function ReserveContent({ modelId }: { modelId: string }) {
                         value={licenseDate}
                         max={new Date().toISOString().split("T")[0]}
                         onChange={(e) => setLicenseDate(e.target.value)}
-                        className="w-full rounded-xl px-4 py-3 bg-[#F8FAFC] border border-gray-200 focus:border-[#0B7584] focus:ring-2 focus:ring-[#0B7584]/20 text-xs sm:text-sm font-semibold text-gray-900 outline-none transition-all shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)] cursor-pointer"
+                        className="w-full rounded-xl px-4 py-3 bg-[#F8FAFC] border border-gray-200 focus:border-[#FC0001] focus:ring-2 focus:ring-[#FC0001]/20 text-xs sm:text-sm font-semibold text-gray-900 outline-none transition-all shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)] cursor-pointer"
                       />
                       <p className="text-[11px] text-gray-400 font-medium">Ancienneté minimale : {category.licenceYears} an{category.licenceYears > 1 ? "s" : ""}</p>
                     </div>
 
                     <div className="space-y-1.5">
                       <label htmlFor="birth-date" className="text-[11px] uppercase tracking-wider font-bold text-gray-500 block">
-                        Date de naissance <span className="text-[#0B7584]">*</span>
+                        Date de naissance <span className="text-[#FC0001]">*</span>
                       </label>
                       <input
                         id="birth-date"
@@ -494,7 +494,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
                         value={birthDate}
                         max={new Date().toISOString().split("T")[0]}
                         onChange={(e) => setBirthDate(e.target.value)}
-                        className="w-full rounded-xl px-4 py-3 bg-[#F8FAFC] border border-gray-200 focus:border-[#0B7584] focus:ring-2 focus:ring-[#0B7584]/20 text-xs sm:text-sm font-semibold text-gray-900 outline-none transition-all shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)] cursor-pointer"
+                        className="w-full rounded-xl px-4 py-3 bg-[#F8FAFC] border border-gray-200 focus:border-[#FC0001] focus:ring-2 focus:ring-[#FC0001]/20 text-xs sm:text-sm font-semibold text-gray-900 outline-none transition-all shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)] cursor-pointer"
                       />
                       <p className="text-[11px] text-gray-400 font-medium">Âge minimum : {category.minAge} ans</p>
                     </div>
@@ -510,7 +510,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
                       placeholder="16/123456"
                       value={licenseNumber}
                       onChange={(e) => setLicenseNumber(e.target.value)}
-                      className="w-full rounded-xl px-4 py-3 bg-[#F8FAFC] border border-gray-200 focus:border-[#0B7584] focus:ring-2 focus:ring-[#0B7584]/20 text-xs sm:text-sm font-semibold text-gray-900 outline-none transition-all shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)]"
+                      className="w-full rounded-xl px-4 py-3 bg-[#F8FAFC] border border-gray-200 focus:border-[#FC0001] focus:ring-2 focus:ring-[#FC0001]/20 text-xs sm:text-sm font-semibold text-gray-900 outline-none transition-all shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)]"
                     />
                   </div>
 
@@ -533,7 +533,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
                             Catégories accessibles pour vous :{" "}
                             {eligibleCategories.map((c, i) => (
                               <span key={c.id}>
-                                <Link href={`${ROUTES.fleet}?category=${c.id}`} className="text-[#0B7584] underline font-bold">
+                                <Link href={`${ROUTES.fleet}?category=${c.id}`} className="text-[#FC0001] underline font-bold">
                                   {c.name}
                                 </Link>
                                 {i < eligibleCategories.length - 1 && ", "}
@@ -566,7 +566,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
                     <button
                       type="submit"
                       disabled={!!(licenseDate && birthDate && !eligibility.eligible)}
-                      className="flex items-center gap-2 py-3.5 px-7 rounded-full font-sora font-bold text-xs sm:text-sm bg-[#0B7584] hover:bg-[#085A66] text-white shadow-lg shadow-[#0B7584]/25 hover:shadow-xl hover:shadow-[#0B7584]/35 transition-all hover:scale-[1.02] active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed"
+                      className="flex items-center gap-2 py-3.5 px-7 rounded-full font-sora font-bold text-xs sm:text-sm bg-[#FC0001] hover:bg-[#D40001] text-white shadow-lg shadow-[#FC0001]/25 hover:shadow-xl hover:shadow-[#FC0001]/35 transition-all hover:scale-[1.02] active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed"
                       aria-label="Continuer vers l'étape 3 : lieu et envoi"
                     >
                       <span>Continuer</span>
@@ -598,14 +598,14 @@ function ReserveContent({ modelId }: { modelId: string }) {
                   {/* Agency selector */}
                   <div className="space-y-1.5">
                     <label htmlFor="agency" className="text-[11px] uppercase tracking-wider font-bold text-gray-500 block">
-                      Lieu de prise en charge <span className="text-[#0B7584]">*</span>
+                      Lieu de prise en charge <span className="text-[#FC0001]">*</span>
                     </label>
                     <select
                       id="agency"
                       value={agencyId}
                       onChange={(e) => setAgencyId(e.target.value)}
                       style={{ colorScheme: "light" }}
-                      className="w-full rounded-xl px-4 py-3 bg-[#F8FAFC] border border-gray-200 focus:border-[#0B7584] focus:ring-2 focus:ring-[#0B7584]/20 text-xs sm:text-sm font-semibold text-gray-900 outline-none transition-all shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)] cursor-pointer"
+                      className="w-full rounded-xl px-4 py-3 bg-[#F8FAFC] border border-gray-200 focus:border-[#FC0001] focus:ring-2 focus:ring-[#FC0001]/20 text-xs sm:text-sm font-semibold text-gray-900 outline-none transition-all shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)] cursor-pointer"
                     >
                       {agencies.map((a) => (
                         <option key={a.id} value={a.id}>{a.name} — {a.address}</option>
@@ -615,7 +615,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
 
                   {/* Exact model guarantee */}
                   <div className="flex items-start gap-3 p-4 rounded-2xl bg-[#F8FAFC] border border-gray-200/90 text-xs sm:text-sm text-gray-700 shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)]">
-                    <Car size={18} className="text-[#0B7584] shrink-0 mt-0.5" />
+                    <Car size={18} className="text-[#FC0001] shrink-0 mt-0.5" />
                     <p className="m-0 leading-relaxed font-medium">
                       <strong className="text-gray-950 font-bold">Véhicule réservé : {vehicle.name}.</strong>{" "}
                       Ce modèle précis vous est réservé, sous réserve de confirmation écrite.
@@ -633,7 +633,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
                       value={clientNote}
                       onChange={(e) => setClientNote(e.target.value)}
                       placeholder="Besoins spécifiques, heure de vol, siège enfant…"
-                      className="w-full rounded-xl px-4 py-3 bg-[#F8FAFC] border border-gray-200 focus:border-[#0B7584] focus:ring-2 focus:ring-[#0B7584]/20 text-xs sm:text-sm font-semibold text-gray-900 outline-none transition-all shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)] resize-vertical"
+                      className="w-full rounded-xl px-4 py-3 bg-[#F8FAFC] border border-gray-200 focus:border-[#FC0001] focus:ring-2 focus:ring-[#FC0001]/20 text-xs sm:text-sm font-semibold text-gray-900 outline-none transition-all shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)] resize-vertical"
                     />
                   </div>
 
@@ -648,7 +648,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
                       required
                       checked={confirmTerms}
                       onChange={(e) => setConfirmTerms(e.target.checked)}
-                      className="rounded w-4 h-4 accent-[#0B7584] cursor-pointer mt-0.5 shrink-0"
+                      className="rounded w-4 h-4 accent-[#FC0001] cursor-pointer mt-0.5 shrink-0"
                     />
                     <span>
                       Je confirme l&apos;exactitude de ces informations et j&apos;accepte d&apos;être contacté par téléphone et par e-mail au sujet de cette demande.
@@ -670,7 +670,7 @@ function ReserveContent({ modelId }: { modelId: string }) {
                       <button
                         type="submit"
                         disabled={isSubmitting || !confirmTerms}
-                        className="flex items-center gap-2 py-3.5 px-8 rounded-full font-sora font-bold text-xs sm:text-sm bg-[#0B7584] hover:bg-[#085A66] text-white shadow-lg shadow-[#0B7584]/25 hover:shadow-xl hover:shadow-[#0B7584]/35 transition-all hover:scale-[1.02] active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed"
+                        className="flex items-center gap-2 py-3.5 px-8 rounded-full font-sora font-bold text-xs sm:text-sm bg-[#FC0001] hover:bg-[#D40001] text-white shadow-lg shadow-[#FC0001]/25 hover:shadow-xl hover:shadow-[#FC0001]/35 transition-all hover:scale-[1.02] active:scale-[0.98] disabled:opacity-50 disabled:cursor-not-allowed"
                         aria-label="Envoyer ma demande de réservation"
                         aria-busy={isSubmitting}
                       >

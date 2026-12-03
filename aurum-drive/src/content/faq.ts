@@ -1,4 +1,4 @@
-// ─── IZEM MOTORS · FAQ Register ────────────────────────────────────────────────
+// ─── Location voiture RDL · FAQ Register ───────────────────────────────────────
 // Governed by docs/redesign/03-BRAND-AND-CONTENT.md
 // Authentic, helpful answers in clear French.
 

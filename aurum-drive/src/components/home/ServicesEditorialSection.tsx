@@ -79,7 +79,7 @@ export function ServicesEditorialSection() {
   }, []);
 
   const whatsappUrl = `https://wa.me/${BRAND.whatsapp}?text=${encodeURIComponent(
-    "Bonjour IZEM MOTORS, j'ai une question concernant vos prestations de location."
+    "Bonjour Location voiture RDL, j'ai une question concernant vos prestations de location."
   )}`;
 
   return (
@@ -102,7 +102,7 @@ export function ServicesEditorialSection() {
         className="absolute top-0 right-0 w-[500px] h-[500px] rounded-full pointer-events-none"
         style={{
           background:
-            "radial-gradient(circle at top right, rgba(11, 117, 132, 0.06) 0%, transparent 70%)",
+            "radial-gradient(circle at top right, rgba(252, 0, 1, 0.06) 0%, transparent 70%)",
         }}
       />
 
@@ -111,7 +111,7 @@ export function ServicesEditorialSection() {
         <div className="mb-4 md:mb-5">
           <div
             data-pop="badge"
-            className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10.5px] font-bold tracking-[0.08em] uppercase bg-[#0B7584]/[0.08] text-[#0B7584] mb-2"
+            className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10.5px] font-bold tracking-[0.08em] uppercase bg-[#FC0001]/[0.08] text-[#FC0001] mb-2"
           >
             Nos Prestations
           </div>
@@ -131,7 +131,7 @@ export function ServicesEditorialSection() {
         {/* ── 2. Compact Rounded Grid Container (Radius 20px, max 1000px, Dark-Cyan Dividers & Center Dot) ── */}
         <div
           data-pop="scale"
-          className="w-full rounded-[18px] md:rounded-[20px] bg-white border border-[#0B7584]/[0.14] shadow-[0_1px_2px_rgba(15,23,42,0.04),0_20px_40px_-20px_rgba(15,23,42,0.12)] overflow-hidden relative"
+          className="w-full rounded-[18px] md:rounded-[20px] bg-white border border-[#FC0001]/[0.14] shadow-[0_1px_2px_rgba(15,23,42,0.04),0_20px_40px_-20px_rgba(15,23,42,0.12)] overflow-hidden relative"
         >
           {/* Top edge highlight with dark-cyan fading gradient */}
           <div
@@ -139,7 +139,7 @@ export function ServicesEditorialSection() {
             className="absolute top-0 left-0 right-0 h-[1px] pointer-events-none z-20"
             style={{
               background:
-                "linear-gradient(90deg, transparent 0%, rgba(11, 117, 132, 0.5) 50%, transparent 100%)",
+                "linear-gradient(90deg, transparent 0%, rgba(252, 0, 1, 0.5) 50%, transparent 100%)",
             }}
           />
 
@@ -149,7 +149,7 @@ export function ServicesEditorialSection() {
             className="hidden md:block absolute left-0 right-0 top-1/2 h-[1px] pointer-events-none z-10"
             style={{
               background:
-                "linear-gradient(90deg, transparent 0%, rgba(11, 117, 132, 0.45) 18%, rgba(11, 117, 132, 0.45) 82%, transparent 100%)",
+                "linear-gradient(90deg, transparent 0%, rgba(252, 0, 1, 0.45) 18%, rgba(252, 0, 1, 0.45) 82%, transparent 100%)",
               transformOrigin: "center",
               transform: isRevealed ? "translateY(-50%) scaleX(1)" : "translateY(-50%) scaleX(0)",
               transition: "transform 900ms cubic-bezier(0.22, 1, 0.36, 1) 150ms",
@@ -162,7 +162,7 @@ export function ServicesEditorialSection() {
             className="hidden md:block absolute top-0 bottom-0 left-1/2 w-[1px] pointer-events-none z-10"
             style={{
               background:
-                "linear-gradient(180deg, transparent 0%, rgba(11, 117, 132, 0.45) 18%, rgba(11, 117, 132, 0.45) 82%, transparent 100%)",
+                "linear-gradient(180deg, transparent 0%, rgba(252, 0, 1, 0.45) 18%, rgba(252, 0, 1, 0.45) 82%, transparent 100%)",
               transformOrigin: "center",
               transform: isRevealed ? "translateX(-50%) scaleY(1)" : "translateX(-50%) scaleY(0)",
               transition: "transform 900ms cubic-bezier(0.22, 1, 0.36, 1) 150ms",
@@ -174,8 +174,8 @@ export function ServicesEditorialSection() {
             aria-hidden="true"
             className="hidden md:block absolute top-1/2 left-1/2 w-1.5 h-1.5 rounded-full pointer-events-none z-20"
             style={{
-              backgroundColor: "#0B7584",
-              boxShadow: "0 0 0 5px rgba(11, 117, 132, 0.12)",
+              backgroundColor: "#FC0001",
+              boxShadow: "0 0 0 5px rgba(252, 0, 1, 0.12)",
               transformOrigin: "center",
               transform: isRevealed
                 ? "translate(-50%, -50%) scale(1)"
@@ -195,7 +195,7 @@ export function ServicesEditorialSection() {
                 <React.Fragment key={svc.num}>
                   <Link
                     href={svc.href}
-                    className="group relative flex flex-col justify-start text-left outline-none transition-colors duration-250 cursor-pointer focus-visible:ring-2 focus-visible:ring-[#0B7584] focus-visible:ring-inset hover:bg-[#0B7584]/[0.035] active:bg-[#0B7584]/[0.06] p-[16px_18px] md:p-[20px_26px]"
+                    className="group relative flex flex-col justify-start text-left outline-none transition-colors duration-250 cursor-pointer focus-visible:ring-2 focus-visible:ring-[#FC0001] focus-visible:ring-inset hover:bg-[#FC0001]/[0.035] active:bg-[#FC0001]/[0.06] p-[16px_18px] md:p-[20px_26px]"
                     style={{
                       opacity: isRevealed ? 1 : 0,
                       transform: isRevealed ? "translateY(0)" : "translateY(16px)",
@@ -206,15 +206,15 @@ export function ServicesEditorialSection() {
                   >
                     {/* Top row: 36px icon tile + Accent Number */}
                     <div className="flex items-center justify-between w-full">
-                      <div className="w-8 h-8 md:w-9 md:h-9 rounded-[9px] md:rounded-[10px] bg-[#0B7584]/[0.08] group-hover:bg-[#0B7584] flex items-center justify-center transition-colors duration-250 shrink-0">
+                      <div className="w-8 h-8 md:w-9 md:h-9 rounded-[9px] md:rounded-[10px] bg-[#FC0001]/[0.08] group-hover:bg-[#FC0001] flex items-center justify-center transition-colors duration-250 shrink-0">
                         <Icon
                           size={17}
                           strokeWidth={1.5}
-                          className="text-[#0B7584] group-hover:text-white transition-colors duration-250"
+                          className="text-[#FC0001] group-hover:text-white transition-colors duration-250"
                         />
                       </div>
                       <span
-                        className="text-[12px] md:text-[12.5px] font-mono tabular-nums tracking-[0.12em] text-[#0B7584] font-semibold select-none"
+                        className="text-[12px] md:text-[12.5px] font-mono tabular-nums tracking-[0.12em] text-[#FC0001] font-semibold select-none"
                         style={{
                           opacity: isRevealed ? 1 : 0,
                           transition: `opacity 500ms ease ${300 + 4 * 70 + 80}ms`,
@@ -236,7 +236,7 @@ export function ServicesEditorialSection() {
 
                     {/* Value tag (margin-top 12px, height 24px) */}
                     <div className="mt-3 md:mt-3.5">
-                      <span className="h-[22px] md:h-[24px] px-2.5 rounded-full text-[11px] md:text-[11.5px] font-medium text-[#0B7584] bg-[#0B7584]/[0.08] inline-flex items-center border-0 select-none">
+                      <span className="h-[22px] md:h-[24px] px-2.5 rounded-full text-[11px] md:text-[11.5px] font-medium text-[#FC0001] bg-[#FC0001]/[0.08] inline-flex items-center border-0 select-none">
                         {svc.tag}
                       </span>
                     </div>
@@ -249,7 +249,7 @@ export function ServicesEditorialSection() {
                       className="md:hidden w-full h-[1px]"
                       style={{
                         background:
-                          "linear-gradient(90deg, transparent 0%, rgba(11, 117, 132, 0.45) 18%, rgba(11, 117, 132, 0.45) 82%, transparent 100%)",
+                          "linear-gradient(90deg, transparent 0%, rgba(252, 0, 1, 0.45) 18%, rgba(252, 0, 1, 0.45) 82%, transparent 100%)",
                       }}
                     />
                   )}
@@ -267,18 +267,18 @@ export function ServicesEditorialSection() {
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="group/wa relative text-[#0B7584] font-medium inline-flex items-center no-underline"
+            className="group/wa relative text-[#FC0001] font-medium inline-flex items-center no-underline"
           >
             <span>Écrire sur WhatsApp</span>
-            <span className="absolute bottom-0 left-0 w-full h-[1.5px] bg-[#0B7584] scale-x-0 group-hover/wa:scale-x-100 transition-transform duration-250 origin-left" />
+            <span className="absolute bottom-0 left-0 w-full h-[1.5px] bg-[#FC0001] scale-x-0 group-hover/wa:scale-x-100 transition-transform duration-250 origin-left" />
           </a>
           <span className="text-[#0F172A]/40">·</span>
           <a
             href={`tel:${BRAND.whatsapp ? `+${BRAND.whatsapp}` : "+213772233664"}`}
-            className="group/call relative text-[#0B7584] font-medium inline-flex items-center no-underline"
+            className="group/call relative text-[#FC0001] font-medium inline-flex items-center no-underline"
           >
             <span>Appeler</span>
-            <span className="absolute bottom-0 left-0 w-full h-[1.5px] bg-[#0B7584] scale-x-0 group-hover/call:scale-x-100 transition-transform duration-250 origin-left" />
+            <span className="absolute bottom-0 left-0 w-full h-[1.5px] bg-[#FC0001] scale-x-0 group-hover/call:scale-x-100 transition-transform duration-250 origin-left" />
           </a>
         </div>
       </div>

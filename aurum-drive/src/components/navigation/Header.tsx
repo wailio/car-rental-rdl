@@ -61,7 +61,7 @@ export function Header() {
   const navLinkStyle = (path: string): React.CSSProperties => ({
     fontFamily: "var(--font-body)",
     fontSize: "0.9375rem",
-    color: isActive(path) ? "#0B7584" : "#374151",
+    color: isActive(path) ? "#FC0001" : "#374151",
     fontWeight: isActive(path) ? 700 : 500,
     textDecoration: "none",
     padding: ".25rem 0",
@@ -134,7 +134,7 @@ export function Header() {
           {/* Logo */}
           <Link
             href={ROUTES.home}
-            aria-label="IZEM MOTORS — Accueil"
+            aria-label="Location voiture RDL — Accueil"
             style={{ display: "flex", alignItems: "center", textDecoration: "none", flexShrink: 0 }}
           >
             <IzemBrandLockup theme="light" size="sm" />

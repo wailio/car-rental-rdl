@@ -132,7 +132,7 @@ export function MobileMenuDrawer({ isOpen, onClose }: MobileMenuDrawerProps) {
                 />
                 <span className="flex-1">{item.label}</span>
                 {active && (
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#0B7584] shrink-0" />
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#FC0001] shrink-0" />
                 )}
               </Link>
             );
@@ -144,7 +144,7 @@ export function MobileMenuDrawer({ isOpen, onClose }: MobileMenuDrawerProps) {
           <Link
             href={ROUTES.fleet}
             onClick={onClose}
-            className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-[#0B7584] hover:bg-[#085A66] text-white text-xs font-bold shadow-xs transition-colors no-underline"
+            className="w-full flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl bg-[#FC0001] hover:bg-[#D40001] text-white text-xs font-bold shadow-xs transition-colors no-underline"
           >
             <span>Réserver un véhicule</span>
             <ArrowRight className="w-3.5 h-3.5" />

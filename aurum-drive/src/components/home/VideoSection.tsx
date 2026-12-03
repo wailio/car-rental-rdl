@@ -26,7 +26,7 @@ const HAS_VIDEO = false;
 
 // Only brands that are actually in the fleet
 const FLEET_BRANDS = [
-  "Volkswagen", "Peugeot", "Fiat", "Geely", "Seat", "Renault", "Opel",
+  "Dacia", "Volkswagen", "Skoda", "SEAT", "Fiat", "Livan",
 ] as const;
 
 export function VideoSection() {

@@ -33,7 +33,7 @@ export default function AboutPage() {
           <span className="italic font-normal" style={{ color: 'var(--gold)' }}>à Alger</span>.
         </h1>
         <p className="text-xs sm:text-base leading-relaxed font-light" style={{ color: 'var(--ivory-dim)' }}>
-          IZEM MOTORS est née d&apos;un principe simple : louer un véhicule à Alger doit être clair, rapide et rassurant. Sans frais cachés ni mauvaise surprise.
+          Location voiture RDL est née d&apos;un principe simple : louer un véhicule à Alger doit être clair, rapide et disponible à toute heure. Sans frais cachés ni mauvaise surprise.
         </p>
       </div>
 
@@ -48,8 +48,8 @@ export default function AboutPage() {
           }}
         >
           <Image
-            src={siteConfig.about_image || "/images/wee.png"}
-            alt="Flotte IZEM MOTORS Alger"
+            src={siteConfig.about_image || "/images/hero-fleet-poster.jpg"}
+            alt="Flotte Location voiture RDL Alger"
             fill
             sizes="(max-width: 1024px) 100vw, 50vw"
             className="object-cover"
@@ -69,10 +69,10 @@ export default function AboutPage() {
             La simplicité dès votre descente d&apos;avion
           </h2>
           <p className="text-sm leading-relaxed" style={{ color: 'var(--ivory-dim)' }}>
-            Nous avons supprimé les tracas habituels : finies les attentes interminables, les modèles modifiés au dernier moment ou les cautions floues. Chez IZEM MOTORS, vous conduisez le modèle que vous avez réservé, aux conditions convenues.
+            Nous avons supprimé les tracas habituels : finies les attentes interminables, les horaires rigides ou les cautions floues. Chez Location voiture RDL, vous conduisez le modèle réservé avec une équipe joignable 24h/24 et 7j/7.
           </p>
           <p className="text-sm leading-relaxed" style={{ color: 'var(--ivory-dim)' }}>
-            Nous livrons et reprenons les véhicules directement à l&apos;Aéroport d&apos;Alger Houari Boumediene sans supplément. Notre équipe est sur place 7j/7 pour vous remettre les clés dès votre atterrissage.
+            Basés à Gué de Constantine à Alger, nous livrons et reprenons les véhicules directement à l&apos;Aéroport d&apos;Alger Houari Boumediene sans supplément, même pour vos vols tardifs.
           </p>
 
           <div

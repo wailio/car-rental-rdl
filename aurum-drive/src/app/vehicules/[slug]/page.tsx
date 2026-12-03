@@ -81,8 +81,8 @@ export default function VehicleDetailPage({
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Accueil", item: "https://izem.autos/" },
-          { "@type": "ListItem", position: 2, name: "Véhicules", item: "https://izem.autos/vehicules" },
+          { "@type": "ListItem", position: 1, name: "Accueil", item: "/" },
+          { "@type": "ListItem", position: 2, name: "Véhicules", item: "/vehicules" },
           { "@type": "ListItem", position: 3, name: vehicle.name },
         ],
       },
@@ -122,14 +122,14 @@ export default function VehicleDetailPage({
         >
           <Link
             href={ROUTES.home}
-            className="hover:text-[#0B7584] transition-colors"
+            className="hover:text-[#FC0001] transition-colors"
           >
             Accueil
           </Link>
           <ChevronRight size={13} className="text-gray-400 shrink-0" />
           <Link
             href={ROUTES.fleet}
-            className="hover:text-[#0B7584] transition-colors"
+            className="hover:text-[#FC0001] transition-colors"
           >
             Véhicules
           </Link>
@@ -138,14 +138,14 @@ export default function VehicleDetailPage({
               <ChevronRight size={13} className="text-gray-400 shrink-0" />
               <Link
                 href={`${ROUTES.fleet}?category=${category.id}`}
-                className="hover:text-[#0B7584] transition-colors"
+                className="hover:text-[#FC0001] transition-colors"
               >
                 {category.name}
               </Link>
             </>
           )}
           <ChevronRight size={13} className="text-gray-400 shrink-0" />
-          <span className="text-[#0B7584] font-bold">
+          <span className="text-[#FC0001] font-bold">
             {vehicle.name}
           </span>
         </nav>
@@ -209,17 +209,17 @@ export default function VehicleDetailPage({
               {/* Expand badge */}
               <div
                 aria-hidden="true"
-                className="absolute bottom-4 right-4 z-20 w-10 h-10 rounded-full bg-white/95 backdrop-blur-md border border-gray-200 shadow-md flex items-center justify-center text-gray-800 group-hover:text-[#0B7584] group-hover:scale-110 transition-all"
+                className="absolute bottom-4 right-4 z-20 w-10 h-10 rounded-full bg-white/95 backdrop-blur-md border border-gray-200 shadow-md flex items-center justify-center text-gray-800 group-hover:text-[#FC0001] group-hover:scale-110 transition-all"
               >
                 <Maximize2 size={16} />
               </div>
 
               {/* Viewfinder corners */}
               <div className="absolute inset-4 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                <div className="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-[#0B7584]" />
-                <div className="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-[#0B7584]" />
-                <div className="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-[#0B7584]" />
-                <div className="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-[#0B7584]" />
+                <div className="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-[#FC0001]" />
+                <div className="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-[#FC0001]" />
+                <div className="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-[#FC0001]" />
+                <div className="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-[#FC0001]" />
               </div>
             </div>
 
@@ -242,7 +242,7 @@ export default function VehicleDetailPage({
                       aria-pressed={isActive}
                       className={`relative w-24 h-16 sm:w-28 sm:h-20 rounded-2xl overflow-hidden shrink-0 border-2 transition-all cursor-pointer ${
                         isActive
-                          ? "border-[#0B7584] shadow-md shadow-[#0B7584]/20 scale-105"
+                          ? "border-[#FC0001] shadow-md shadow-[#FC0001]/20 scale-105"
                           : "border-gray-200 opacity-60 hover:opacity-100 bg-[#F8FAFC]"
                       }`}
                     >
@@ -327,7 +327,7 @@ export default function VehicleDetailPage({
                         key={i}
                         className="flex items-center gap-2.5 text-xs sm:text-sm font-semibold text-gray-800 p-2.5 rounded-xl bg-[#F8FAFC] border border-gray-200/60"
                       >
-                        <div className="w-5 h-5 rounded-full bg-cyan-50 text-[#0B7584] flex items-center justify-center shrink-0 border border-cyan-200/60">
+                        <div className="w-5 h-5 rounded-full bg-red-50 text-[#FC0001] flex items-center justify-center shrink-0 border border-red-200/60">
                           <Check size={12} strokeWidth={3} />
                         </div>
                         <span>{feat}</span>
@@ -343,12 +343,12 @@ export default function VehicleDetailPage({
           <div className="lg:col-span-5 sticky top-24">
             <div className="relative rounded-3xl p-6 sm:p-7 bg-white border border-gray-200 shadow-[0_16px_40px_-10px_rgba(0,0,0,0.09),0_4px_16px_-4px_rgba(0,0,0,0.04)] space-y-5 overflow-hidden">
               {/* Luxury Top Orange Hairline */}
-              <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-transparent via-[#0B7584] to-transparent" />
+              <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-transparent via-[#FC0001] to-transparent" />
 
               {/* Header: Brand & Name & Vehicle Line-Art */}
               <div>
                 <div className="flex items-center justify-between mb-1.5">
-                  <span className="text-[11px] font-black uppercase tracking-[0.16em] text-[#0B7584]">
+                  <span className="text-[11px] font-black uppercase tracking-[0.16em] text-[#FC0001]">
                     {vehicle.brand}
                   </span>
                   <span className="text-xs font-bold text-gray-400 capitalize">
@@ -363,15 +363,15 @@ export default function VehicleDetailPage({
                 {/* Specs Inset Badges */}
                 <div className="flex flex-wrap gap-2">
                   <div className="flex items-center gap-1.5 py-1.5 px-3 rounded-xl bg-[#F8FAFC] border border-gray-200 text-xs font-bold text-gray-700 shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)]">
-                    <Users size={13} className="text-[#0B7584]" />
+                    <Users size={13} className="text-[#FC0001]" />
                     <span>{vehicle.specs.seats} places</span>
                   </div>
                   <div className="flex items-center gap-1.5 py-1.5 px-3 rounded-xl bg-[#F8FAFC] border border-gray-200 text-xs font-bold text-gray-700 shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)]">
-                    <Gauge size={13} className="text-[#0B7584]" />
+                    <Gauge size={13} className="text-[#FC0001]" />
                     <span>{vehicle.specs.gearbox}</span>
                   </div>
                   <div className="flex items-center gap-1.5 py-1.5 px-3 rounded-xl bg-[#F8FAFC] border border-gray-200 text-xs font-bold text-gray-700 shadow-[inset_0_1px_2px_rgba(0,0,0,0.02)]">
-                    <Fuel size={13} className="text-[#0B7584]" />
+                    <Fuel size={13} className="text-[#FC0001]" />
                     <span>{vehicle.specs.fuel}</span>
                   </div>
                 </div>
@@ -386,7 +386,7 @@ export default function VehicleDetailPage({
                     </p>
                     <div className="font-sora text-3xl font-black text-gray-950 tracking-tight mt-0.5">
                       {vehicle.pricePerDay.toLocaleString("fr-DZ")}{" "}
-                      <span className="text-xs font-bold text-[#0B7584]">
+                      <span className="text-xs font-bold text-[#FC0001]">
                         DA / jour
                       </span>
                     </div>
@@ -415,8 +415,8 @@ export default function VehicleDetailPage({
 
               {/* Category conditions */}
               {category && (
-                <div className="rounded-2xl p-3.5 sm:p-4 bg-cyan-50/70 border border-cyan-200/80 space-y-2 text-xs">
-                  <div className="flex items-center gap-2 font-bold text-[#0B7584]">
+                <div className="rounded-2xl p-3.5 sm:p-4 bg-red-50/70 border border-red-200/80 space-y-2 text-xs">
+                  <div className="flex items-center gap-2 font-bold text-[#FC0001]">
                     <Shield size={14} className="shrink-0" />
                     <span>Conditions · {category.name}</span>
                   </div>
@@ -444,7 +444,7 @@ export default function VehicleDetailPage({
                     htmlFor="pickup-date"
                     className="flex items-center gap-1.5 text-[10px] uppercase font-bold text-gray-500 tracking-wider mb-1"
                   >
-                    <Calendar size={12} className="text-[#0B7584]" /> Départ
+                    <Calendar size={12} className="text-[#FC0001]" /> Départ
                   </label>
                   <input
                     id="pickup-date"
@@ -461,7 +461,7 @@ export default function VehicleDetailPage({
                     htmlFor="return-date"
                     className="flex items-center gap-1.5 text-[10px] uppercase font-bold text-gray-500 tracking-wider mb-1"
                   >
-                    <Calendar size={12} className="text-[#0B7584]" /> Retour
+                    <Calendar size={12} className="text-[#FC0001]" /> Retour
                   </label>
                   <input
                     id="return-date"
@@ -480,7 +480,7 @@ export default function VehicleDetailPage({
                   <p className="text-[10px] uppercase tracking-wider font-bold text-gray-500">
                     Total estimé
                   </p>
-                  <p className="text-xs font-extrabold text-[#0B7584] mt-0.5">
+                  <p className="text-xs font-extrabold text-[#FC0001] mt-0.5">
                     {rentalDays}&nbsp;jour{rentalDays > 1 ? "s" : ""}
                   </p>
                 </div>
@@ -493,7 +493,7 @@ export default function VehicleDetailPage({
               <div className="space-y-2.5 pt-2">
                 <Link
                   href={ROUTES.reserve(vehicle.id, pickupAt, returnAt)}
-                  className="w-full flex items-center justify-center gap-2 py-3.5 px-6 rounded-full font-sora font-bold text-xs sm:text-sm bg-[#0B7584] hover:bg-[#085A66] text-white shadow-lg shadow-[#0B7584]/25 hover:shadow-xl hover:shadow-[#0B7584]/35 transition-all hover:scale-[1.02] active:scale-[0.98]"
+                  className="w-full flex items-center justify-center gap-2 py-3.5 px-6 rounded-full font-sora font-bold text-xs sm:text-sm bg-[#FC0001] hover:bg-[#D40001] text-white shadow-lg shadow-[#FC0001]/25 hover:shadow-xl hover:shadow-[#FC0001]/35 transition-all hover:scale-[1.02] active:scale-[0.98]"
                   aria-label={`Réserver ${vehicle.name}`}
                 >
                   <span>Réserver ce véhicule</span>
@@ -528,7 +528,7 @@ export default function VehicleDetailPage({
               </h2>
               <Link
                 href={ROUTES.fleet}
-                className="text-xs sm:text-sm font-bold text-[#0B7584] hover:text-[#085A66] flex items-center gap-1 transition-colors"
+                className="text-xs sm:text-sm font-bold text-[#FC0001] hover:text-[#D40001] flex items-center gap-1 transition-colors"
               >
                 <span>Toute la flotte</span>
                 <ArrowUpRight size={14} />
@@ -541,7 +541,7 @@ export default function VehicleDetailPage({
                   key={sim.id}
                   href={ROUTES.vehicle(sim.slug)}
                   aria-label={`Voir ${sim.name} — ${sim.pricePerDay.toLocaleString("fr-DZ")} DA/j`}
-                  className="group block rounded-3xl overflow-hidden bg-white border border-gray-200 shadow-[0_8px_24px_-8px_rgba(0,0,0,0.06),0_2px_6px_-2px_rgba(0,0,0,0.03)] hover:-translate-y-1.5 hover:shadow-[0_20px_40px_-12px_rgba(0,0,0,0.12)] hover:border-[#0B7584]/40 transition-all duration-300"
+                  className="group block rounded-3xl overflow-hidden bg-white border border-gray-200 shadow-[0_8px_24px_-8px_rgba(0,0,0,0.06),0_2px_6px_-2px_rgba(0,0,0,0.03)] hover:-translate-y-1.5 hover:shadow-[0_20px_40px_-12px_rgba(0,0,0,0.12)] hover:border-[#FC0001]/40 transition-all duration-300"
                 >
                   <div className="relative h-44 sm:h-48 w-full bg-[#F8FAFC] overflow-hidden">
                     <Image
@@ -584,7 +584,7 @@ export default function VehicleDetailPage({
 
                   <div className="p-4 sm:p-5 flex justify-between items-center">
                     <div>
-                      <h3 className="font-sora text-base font-bold text-gray-950 group-hover:text-[#0B7584] transition-colors">
+                      <h3 className="font-sora text-base font-bold text-gray-950 group-hover:text-[#FC0001] transition-colors">
                         {sim.name}
                       </h3>
                       <p className="text-[11px] font-semibold text-gray-400 capitalize">
@@ -594,7 +594,7 @@ export default function VehicleDetailPage({
                     <div className="text-right">
                       <p className="font-sora text-lg font-black text-gray-950 tabular-nums">
                         {sim.pricePerDay.toLocaleString("fr-DZ")}{" "}
-                        <span className="text-[10px] font-bold text-[#0B7584]">DA/j</span>
+                        <span className="text-[10px] font-bold text-[#FC0001]">DA/j</span>
                       </p>
                     </div>
                   </div>
@@ -644,7 +644,7 @@ export default function VehicleDetailPage({
                   aria-current={selectedImageIndex === idx}
                   className={`h-2 rounded-full transition-all cursor-pointer ${
                     selectedImageIndex === idx
-                      ? "w-7 bg-[#0B7584]"
+                      ? "w-7 bg-[#FC0001]"
                       : "w-2 bg-white/40 hover:bg-white/70"
                   }`}
                 />

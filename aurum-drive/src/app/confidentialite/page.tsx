@@ -39,7 +39,7 @@ export default function ConfidentialitePage() {
         <section>
           <h2 style={H2}>3. Vos Droits</h2>
           <p style={S}>
-            Vous disposez d&apos;un droit d&apos;accès, de rectification et de suppression de vos données personnelles sur simple demande par e-mail adressée à {BRAND.email}.
+            Vous disposez d&apos;un droit d&apos;accès, de rectification et de suppression de vos données personnelles sur simple demande par téléphone/WhatsApp au {BRAND.phone}{BRAND.email ? ` ou par e-mail à ${BRAND.email}` : ""}.
           </p>
         </section>
       </div>

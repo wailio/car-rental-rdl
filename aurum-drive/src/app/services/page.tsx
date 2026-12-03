@@ -13,7 +13,7 @@ export default function ServicesPage() {
     {
       title: siteConfig.service_1_title || "Livraison & retour à l'Aéroport d'Alger",
       tagline: siteConfig.service_1_tagline || "Vos clés vous attendent à l'arrivée au terminal.",
-      image: siteConfig.service_1_image || "/cars/audi-a3-sportback.jpg",
+      image: siteConfig.service_1_image || "/cars/duster.jpg",
       description:
         siteConfig.service_1_desc ||
         "Finie l'attente après le vol. Dès votre sortie du terminal de l'Aéroport Houari Boumediene, notre équipe vous remet le véhicule réservé avec les papiers prêts. Au retour, nous récupérons la voiture au même endroit. Service gratuit 24h/24 et 7j/7.",
@@ -27,7 +27,7 @@ export default function ServicesPage() {
     {
       title: siteConfig.service_2_title || "Location courte, moyenne et longue durée",
       tagline: siteConfig.service_2_tagline || "Des formules souples avec tarifs dégressifs transparents.",
-      image: siteConfig.service_2_image || "/cars/volkswagen-t-cross.jpg",
+      image: siteConfig.service_2_image || "/cars/vw.png",
       description:
         siteConfig.service_2_desc ||
         "Que vous restiez quelques jours pour affaires ou plusieurs semaines en famille, profitez de tarifs dégressifs clairs. Pas de frais cachés, un kilométrage adapté et une transparence totale sur le dépôt de garantie.",
@@ -41,7 +41,7 @@ export default function ServicesPage() {
     {
       title: siteConfig.service_3_title || "Assistance routière 24h/24 et 7j/7",
       tagline: siteConfig.service_3_tagline || "Une équipe locale joignable à tout moment.",
-      image: siteConfig.service_3_image || "/cars/geely-coolray.jpg",
+      image: siteConfig.service_3_image || "/cars/fabia.jpg",
       description:
         siteConfig.service_3_desc ||
         "Parce qu'un imprévu peut arriver sur la route, notre assistance téléphonique et WhatsApp reste active 24h/24 et 7j/7. Nous coordonnons rapidement l'aide nécessaire pour que vous puissiez poursuivre votre trajet sereinement.",
@@ -55,7 +55,7 @@ export default function ServicesPage() {
     {
       title: siteConfig.service_4_title || "Véhicules pour événements et déplacements familiaux",
       tagline: siteConfig.service_4_tagline || "Des voitures impeccables pour vos moments importants.",
-      image: siteConfig.service_4_image || "/cars/mg-7.png",
+      image: siteConfig.service_4_image || "/cars/fiat500.png",
       description:
         siteConfig.service_4_desc ||
         "Nos SUV et berlines récents sont minutieusement nettoyés et contrôlés pour vos fêtes de famille, cortèges ou rendez-vous importants. Contactez-nous pour réserver les modèles de votre choix.",
@@ -91,7 +91,7 @@ export default function ServicesPage() {
           <span className="italic font-normal" style={{ color: 'var(--gold)' }}>vos trajets</span>
         </h1>
         <p className="text-xs sm:text-sm leading-relaxed" style={{ color: 'var(--ivory-dim)' }}>
-          IZEM MOTORS vous accompagne à chaque étape de votre voyage en Algérie, avec livraison aéroport gratuite et assistance continue.
+          Location voiture RDL vous accompagne à chaque étape de votre voyage en Algérie, avec livraison aéroport gratuite et disponibilité 24h/24, 7j/7.
         </p>
       </div>
 

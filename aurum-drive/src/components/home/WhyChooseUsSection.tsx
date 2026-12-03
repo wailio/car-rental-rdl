@@ -48,22 +48,22 @@ export function WhyChooseUsSection() {
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
         {/* Left: Asymmetric Photo Collage */}
         <div data-pop="left" className="relative h-[420px] sm:h-[500px] lg:h-[540px] flex items-center">
-          {/* Left Photo: hfla (Wedding / Cortège Event Car) */}
+          {/* Left Photo: ba (Agency welcome & quick contract setup) */}
           <div className="absolute left-0 top-6 sm:top-8 w-[56%] sm:w-[58%] h-[78%] sm:h-[84%] rounded-2xl sm:rounded-3xl overflow-hidden border border-gray-200/90 shadow-xl bg-gray-100 z-0">
             <Image
-              src="/images/hfla.png"
-              alt="Véhicule de cortège et événementiel IZEM MOTORS"
+              src="/images/ba.jpg"
+              alt="Accueil et remise des documents à l'agence Location voiture RDL"
               fill
               sizes="(max-width: 1024px) 60vw, 30vw"
               className="object-cover object-center"
             />
           </div>
 
-          {/* Right Photo: bch (Tall Airport Handover & Contract) — Tall & Prominent */}
+          {/* Right Photo: ab (RDL Airport Fleet) */}
           <div className="absolute right-0 top-0 w-[50%] sm:w-[48%] h-full rounded-2xl sm:rounded-3xl overflow-hidden border-4 border-white shadow-2xl bg-gray-100 z-10">
             <Image
-              src="/images/bch.jpg"
-              alt="Contrat de location et remise des clés à l'Aéroport d'Alger - IZEM MOTORS"
+              src="/images/ab.jpg"
+              alt="Flotte Location voiture RDL à l'Aéroport d'Alger"
               fill
               sizes="(max-width: 1024px) 60vw, 30vw"
               className="object-cover object-center"
@@ -73,14 +73,14 @@ export function WhyChooseUsSection() {
 
           {/* Airport Delivery Floating Badge */}
           <div data-pop="badge" className="absolute left-2 sm:left-4 bottom-1 sm:bottom-2 bg-white/95 backdrop-blur-md border border-gray-200/90 rounded-2xl p-3 sm:p-3.5 shadow-xl flex items-center gap-3 z-20">
-            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#0B7584]/10 text-[#0B7584] flex items-center justify-center shrink-0">
+            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#FC0001]/10 text-[#FC0001] flex items-center justify-center shrink-0">
               <Plane size={19} />
             </div>
             <div>
               <p className="text-xs sm:text-sm font-bold text-gray-950 m-0 leading-tight">
                 Livraison Aéroport
               </p>
-              <p className="text-[11px] sm:text-xs font-semibold text-[#0B7584] m-0 mt-0.5">
+              <p className="text-[11px] sm:text-xs font-semibold text-[#FC0001] m-0 mt-0.5">
                 Gratuite · 24h/24, 7j/7
               </p>
             </div>
@@ -90,7 +90,7 @@ export function WhyChooseUsSection() {
         {/* Right: Content & Feature Cards */}
         <div data-pop="right" className="space-y-6">
           <div>
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold tracking-wide uppercase bg-[#0B7584]/10 text-[#0B7584] mb-3">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold tracking-wide uppercase bg-[#FC0001]/10 text-[#FC0001] mb-3">
               Pourquoi nous choisir
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-950 tracking-tight leading-tight">
@@ -117,10 +117,10 @@ export function WhyChooseUsSection() {
                     background: "#FFFFFF",
                     borderRadius: "clamp(14px, 1.8vw, 20px)",
                     border: isActive
-                      ? "1px solid rgba(11, 117, 132, 0.35)"
+                      ? "1px solid rgba(252, 0, 1, 0.35)"
                       : "1px solid rgba(15, 23, 42, 0.08)",
                     boxShadow: isActive
-                      ? "0 20px 40px -10px rgba(15, 23, 42, 0.12), 0 8px 24px -4px rgba(11, 117, 132, 0.14), 0 2px 6px rgba(0, 0, 0, 0.04)"
+                      ? "0 20px 40px -10px rgba(15, 23, 42, 0.12), 0 8px 24px -4px rgba(252, 0, 1, 0.14), 0 2px 6px rgba(0, 0, 0, 0.04)"
                       : "0 8px 22px -6px rgba(15, 23, 42, 0.06), 0 2px 6px -1px rgba(0, 0, 0, 0.03)",
                     transform: isActive ? "translateY(-4px)" : "translateY(0)",
                     transition: "all 0.28s cubic-bezier(0.16, 1, 0.3, 1)",
@@ -137,7 +137,7 @@ export function WhyChooseUsSection() {
                       right: "15%",
                       height: 1,
                       background: isActive
-                        ? "linear-gradient(90deg, transparent 0%, rgba(11, 117, 132, 0.35) 50%, transparent 100%)"
+                        ? "linear-gradient(90deg, transparent 0%, rgba(252, 0, 1, 0.35) 50%, transparent 100%)"
                         : "linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.04) 50%, transparent 100%)",
                       transition: "background 0.3s ease",
                     }}
@@ -151,17 +151,17 @@ export function WhyChooseUsSection() {
                         height: "clamp(34px, 3.2vw, 42px)",
                         borderRadius: 12,
                         background: isActive
-                          ? "linear-gradient(135deg, rgba(11, 117, 132, 0.12) 0%, rgba(18, 135, 149, 0.06) 100%)"
-                          : "rgba(11, 117, 132, 0.06)",
+                          ? "linear-gradient(135deg, rgba(252, 0, 1, 0.12) 0%, rgba(255, 46, 47, 0.06) 100%)"
+                          : "rgba(252, 0, 1, 0.06)",
                         border: isActive
-                          ? "1px solid rgba(11, 117, 132, 0.25)"
-                          : "1px solid rgba(11, 117, 132, 0.12)",
-                        color: "#0B7584",
+                          ? "1px solid rgba(252, 0, 1, 0.25)"
+                          : "1px solid rgba(252, 0, 1, 0.12)",
+                        color: "#FC0001",
                         display: "flex",
                         alignItems: "center",
                         justifyContent: "center",
                         marginBottom: "clamp(8px, 1.2vw, 14px)",
-                        boxShadow: isActive ? "0 4px 12px rgba(11, 117, 132, 0.16)" : "none",
+                        boxShadow: isActive ? "0 4px 12px rgba(252, 0, 1, 0.16)" : "none",
                         transition: "all 0.25s ease",
                       }}
                     >
@@ -207,17 +207,17 @@ export function WhyChooseUsSection() {
                         width: "100%",
                         height: "100%",
                         filter: isActive
-                          ? "drop-shadow(0 -1px 2px rgba(11, 117, 132, 0.4))"
+                          ? "drop-shadow(0 -1px 2px rgba(252, 0, 1, 0.4))"
                           : "none",
                       }}
                     >
                       <defs>
                         <linearGradient id={`why-laser-${i}`} x1="0%" y1="0%" x2="100%" y2="0%">
-                          <stop offset="0%" stopColor="#0B7584" stopOpacity="0" />
-                          <stop offset="20%" stopColor="#085A66" stopOpacity="0.8" />
-                          <stop offset="50%" stopColor="#128795" stopOpacity="0.95" />
-                          <stop offset="80%" stopColor="#085A66" stopOpacity="0.8" />
-                          <stop offset="100%" stopColor="#0B7584" stopOpacity="0" />
+                          <stop offset="0%" stopColor="#FC0001" stopOpacity="0" />
+                          <stop offset="20%" stopColor="#D40001" stopOpacity="0.8" />
+                          <stop offset="50%" stopColor="#FF2E2F" stopOpacity="0.95" />
+                          <stop offset="80%" stopColor="#D40001" stopOpacity="0.8" />
+                          <stop offset="100%" stopColor="#FC0001" stopOpacity="0" />
                         </linearGradient>
                       </defs>
                       <path d="M 0 2 Q 50 0 100 2 Q 50 4 0 2 Z" fill={`url(#why-laser-${i})`} />

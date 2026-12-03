@@ -1,4 +1,4 @@
-// ─── IZEM MOTORS · Single Source of Truth: Site Facts Register ─────────────────
+// ─── Location voiture RDL · Single Source of Truth: Site Facts Register ────────
 // Governed by docs/redesign/03-BRAND-AND-CONTENT.md
 // Rule: Only facts marked 'verified' can be rendered as claims in production.
 
@@ -14,30 +14,30 @@ export interface Fact<T> {
 export const facts = {
   // ── Verified Facts ─────────────────────────────────────────────────────────
   name: {
-    value: 'IZEM MOTORS',
+    value: 'Location voiture RDL',
     status: 'verified',
     source: 'Google Maps listing & social media profiles',
   },
   seoName: {
-    value: 'IZEM MOTORS | Location de voitures Aéroport Alger',
+    value: "Location voiture RDL | Location de voitures Alger & Aéroport",
     status: 'verified',
-    source: 'Google Maps listing',
+    source: 'Google Maps, TikTok & Instagram profiles',
   },
   shortName: {
-    value: 'IZEM',
+    value: 'RDL',
     status: 'verified',
-    source: 'Social media handles',
+    source: 'Brand logo & social handles',
   },
   airportDelivery: {
     value: "Livraison et retour gratuits à l'aéroport d'Alger",
     status: 'verified',
-    source: 'Google Maps listing & social media',
-    note: 'Core superpower of the brand — make it the hero promise',
+    source: 'TikTok @location_voiture_rdl_dz & Instagram @location_voiture_rdl',
+    note: 'Core superpower of the brand — highlighted in all bios',
   },
   assistance247: {
-    value: 'Assistance routière 24h/24, 7j/7',
+    value: 'Service disponible 24h/24, 7j/7',
     status: 'verified',
-    source: 'Social media profiles',
+    source: 'Google Maps listing (Ouvert 24h/24 lundi–dimanche) & bios H24',
   },
   insurance: {
     value: 'Assurance tous risques',
@@ -48,83 +48,92 @@ export const facts = {
   recentCars: {
     value: 'Véhicules récents, automatiques ou manuels',
     status: 'verified',
-    source: 'Social media profiles',
+    source: 'TikTok & Instagram fleet reels',
   },
   reliableService: {
     value: 'Location simple, rapide et fiable',
     status: 'verified',
-    source: 'Social media profiles',
+    source: 'Google Maps reviews',
   },
   tiktokHandle: {
-    value: 'https://www.tiktok.com/@izem.motors/',
+    value: 'https://www.tiktok.com/@location_voiture_rdl_dz',
     status: 'verified',
-    source: 'TikTok profile @izem.motors',
+    source: 'TikTok profile @location_voiture_rdl_dz',
   },
   instagramHandle: {
-    value: 'https://www.instagram.com/izem_motors',
+    value: 'https://www.instagram.com/location_voiture_rdl/',
     status: 'verified',
-    source: 'Instagram profile @izem_motors',
+    source: 'Instagram profile @location_voiture_rdl',
   },
   facebookHandle: {
-    value: 'https://www.facebook.com/profile.php?id=61593687483158',
-    status: 'verified',
-    source: 'Facebook profile',
+    value: 'https://www.facebook.com',
+    status: 'from-site',
+    source: 'Client placeholder until Facebook page is created',
   },
 
-  // ── From-Site Facts (To be confirmed by client) ───────────────────────────
+  // ── Verified Contact Facts ────────────────────────────────────────────────
   phone: {
-    value: '0772 23 36 64',
+    value: '0556 58 43 07',
     status: 'verified',
-    source: 'Google search results',
+    source: 'Google Maps, TikTok bio, Instagram bio',
     note: 'Primary contact number',
   },
   phoneAlt: {
-    value: '0675 40 25 41',
-    status: 'verified',
-    source: 'Google search results',
-    note: 'Secondary contact number',
+    value: '',
+    status: 'unknown',
+    source: 'TODO:CLIENT Confirm optional secondary line',
   },
   phoneFormatted: {
-    value: '+213 772 23 36 64',
+    value: '+213 556 58 43 07',
     status: 'verified',
-    source: 'Google search results',
+    source: 'Google Maps, TikTok bio, Instagram bio',
   },
   whatsapp: {
-    value: '213772233664',
+    value: '213556584307',
     status: 'verified',
-    source: 'Phone number formatted for WhatsApp',
+    source: 'Instagram bio direct link wa.me/213556584307',
   },
   email: {
-    value: 'izemmotors@gmail.com',
-    status: 'from-site',
-    source: 'TODO:CLIENT Confirm official email',
-    note: 'Placeholder until client confirms',
+    value: '',
+    status: 'unknown',
+    source: 'TODO:CLIENT Confirm official email address',
+    note: 'No email published on Maps/TikTok/Instagram yet',
   },
   domain: {
-    value: 'https://izem.autos',
-    status: 'from-site',
-    source: 'Google search results — official website',
+    value: '',
+    status: 'unknown',
+    source: 'TODO:CLIENT Confirm official domain',
   },
   vehicleCount: {
     value: 7,
-    status: 'verified',
-    source: 'Flotte officielle IZEM MOTORS (7 véhicules)',
+    status: 'from-site',
+    source: 'Base catalog fleet entries (to be updated with full RDL fleet)',
   },
   openingHours: {
-    value: '7j/7 de 09h00 à 19h00',
+    value: 'Ouvert 24h/24, 7j/7',
     status: 'verified',
-    source: 'Google search results',
+    source: 'Google Maps schedule (lundi–dimanche 24h/24) & TikTok/IG bios (H24)',
   },
   agencyAddress: {
-    value: "Aéroport Houari Boumediene, Alger",
+    value: "Gué de Constantine, Alger",
     status: 'verified',
-    source: 'Google Maps listing',
-    note: 'Primary hub at the airport',
+    source: 'Google Maps listing (P34P+64H, Gué de Constantine)',
+    note: 'Agency showroom + free Alger airport delivery',
   },
   googleMaps: {
-    value: 'https://maps.app.goo.gl/saDFSFHJhSa3pBCD7',
+    value: 'https://maps.app.goo.gl/7mbGkfLYRNN7jgAQ6',
     status: 'verified',
     source: 'Client provided Google Maps link',
+  },
+  googleRating: {
+    value: '4,4',
+    status: 'verified',
+    source: 'Google Maps listing (4,4 / 5)',
+  },
+  googleReviewCount: {
+    value: 9,
+    status: 'verified',
+    source: 'Google Maps listing (9 avis)',
   },
 
   // ── Conflicting / Unknown Facts ───────────────────────────────────────────
@@ -163,11 +172,9 @@ export function claim<K extends FactKey>(key: K, fallback?: string): string {
     if (fact.status === 'verified') {
       return String(fact.value ?? '');
     }
-    // Return safe fallback or neutral value
     return fallback !== undefined ? fallback : (fact.value !== null ? String(fact.value) : '');
   }
 
-  // Development mode: return value with note if unverified
   return fact.value !== null ? String(fact.value) : (fallback ?? '');
 }
 
@@ -181,9 +188,9 @@ export function buildWhatsAppLink(options?: { car?: string; from?: string; to?: 
   }
   if (options?.car) {
     const text = options.from && options.to
-      ? `Bonjour, je souhaite réserver la ${options.car} du ${options.from} au ${options.to}. Livraison à l'aéroport d'Alger ?`
-      : `Bonjour, je souhaite avoir des renseignements sur la ${options.car}.`;
+      ? `Bonjour Location voiture RDL, je souhaite réserver la ${options.car} du ${options.from} au ${options.to}. Livraison à l'aéroport d'Alger ?`
+      : `Bonjour Location voiture RDL, je souhaite avoir des renseignements sur la ${options.car}.`;
     return `${base}?text=${encodeURIComponent(text)}`;
   }
-  return `${base}?text=${encodeURIComponent("Bonjour IZEM MOTORS, je voudrais louer une voiture à l'aéroport d'Alger.")}`;
+  return `${base}?text=${encodeURIComponent("Bonjour Location voiture RDL, je voudrais louer une voiture à Alger.")}`;
 }

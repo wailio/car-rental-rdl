@@ -1,0 +1,11 @@
+node_modules
+.next
+.vercel
+.env*
+.chrome-tmp*
+scratch
+*.tsbuildinfo
+next-env.d.ts
+AGENTS.md
+CLAUDE.md
+docs
